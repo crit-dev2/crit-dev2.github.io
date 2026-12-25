@@ -900,7 +900,7 @@ function __wbg_get_imports() {
             const ret = result;
             return ret;
         },
-        __wbg_invoke_5b06501a2024c754: function() { return handleError(function (arg0, arg1, arg2) {
+        __wbg_invoke_16a42a476ab174b9: function() { return handleError(function (arg0, arg1, arg2) {
             const ret = window.__TAURI__.core.invoke(getStringFromWasm0(arg0, arg1), arg2);
             return ret;
         }, arguments); },
@@ -946,7 +946,7 @@ function __wbg_get_imports() {
             const ret = arg0.length;
             return ret;
         },
-        __wbg_listen_c91ea7387dd98380: function() { return handleError(function (arg0, arg1, arg2) {
+        __wbg_listen_b614d82e21bc0894: function() { return handleError(function (arg0, arg1, arg2) {
             const ret = window.__TAURI__.event.listen(getStringFromWasm0(arg0, arg1), arg2);
             return ret;
         }, arguments); },

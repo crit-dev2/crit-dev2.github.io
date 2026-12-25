@@ -1,0 +1,173 @@
+/* The small things: what an icon does when you point at it, what slides instead of jumping, how things leave.
+   Each happens once, for the person, and only moves and fades. */
+
+/* ── Icons ──────────────────────────────────────────────────────── */
+
+:is(button, a, .drop):is(:hover, :focus-visible) > .ic { --go: 1; }
+.ic path, .ic circle, .ic rect, .ic line { transform-box: view-box; transform-origin: 12px 12px; }
+.ic { transition: rotate 320ms var(--ease), translate 200ms var(--ease), scale 200ms var(--ease); }
+
+:is(button, a):is(:hover, :focus-visible) > :is(.i-refresh-cw, .i-rotate-cw, .i-repeat):not(.spin) { animation: ic-round 620ms var(--ease); }
+:is(button, a):is(:hover, :focus-visible) > :is(.i-rotate-ccw, .i-history, .i-undo-2):not(.spin) { animation: ic-back 520ms var(--ease); }
+button:is(:hover, :focus-visible) > :is(.i-settings, .i-plus) { rotate: 90deg; }
+button:is(:hover, :focus-visible) > .i-x { rotate: 90deg; }
+button:is(:hover, :focus-visible) > .i-crosshair { rotate: 90deg; }
+button:is(:hover, :focus-visible) > .i-dices { animation: ic-dice 560ms var(--ease); }
+button:is(:hover, :focus-visible) > .i-heart { animation: ic-beat 520ms var(--ease); }
+button.on > .i-heart { animation: ic-pop 420ms cubic-bezier(0.3, 1.8, 0.5, 1); }
+button:is(:hover, :focus-visible) > :is(.i-bookmark, .i-pin) { animation: ic-drop 420ms var(--ease); }
+button:is(:hover, :focus-visible) > .i-download :is(path:nth-child(1), path:nth-child(3)) { animation: ic-down 480ms var(--ease); }
+button:is(:hover, :focus-visible) > .i-upload :is(path:nth-child(1), path:nth-child(2)) { animation: ic-up 480ms var(--ease); }
+button:is(:hover, :focus-visible) > .i-external-link :is(path:nth-child(1), path:nth-child(2)) { animation: ic-out 460ms var(--ease); }
+button:is(:hover, :focus-visible) > .i-play { animation: ic-nudge 380ms var(--ease); }
+button:is(:hover, :focus-visible) > .i-trash-2 :is(path:nth-child(4), path:nth-child(5)) { transform-origin: 3px 6px; animation: ic-lid 520ms var(--ease); }
+button:is(:hover, :focus-visible) > :is(.i-pencil, .i-palette, .i-brush-cleaning, .i-eraser, .i-wrench) { animation: ic-wag 480ms var(--ease); }
+button:is(:hover, :focus-visible) > .i-search { animation: ic-look 560ms var(--ease); }
+button:is(:hover, :focus-visible) > .i-folder-open { transform-origin: 50% 90%; animation: ic-open 420ms var(--ease); }
+button:is(:hover, :focus-visible) > .i-copy rect { animation: ic-out-r 440ms var(--ease); }
+button:is(:hover, :focus-visible) > .i-share-2 circle { transform-box: fill-box; transform-origin: 50% 50%; animation: ic-dot 460ms var(--ease) both; }
+.i-share-2 circle:nth-child(1) { animation-delay: 60ms; } .i-share-2 circle:nth-child(3) { animation-delay: 120ms; }
+button:is(:hover, :focus-visible) > .i-ellipsis circle { animation: ic-hop 420ms var(--ease); }
+.i-ellipsis circle:nth-child(1) { animation-delay: 60ms !important; } .i-ellipsis circle:nth-child(2) { animation-delay: 120ms !important; }
+button:is(:hover, :focus-visible) > .i-zap { animation: ic-jolt 420ms var(--ease); }
+button:is(:hover, :focus-visible) > .i-camera circle { transform-origin: 12px 13px; animation: ic-shut 420ms var(--ease); }
+button:is(:hover, :focus-visible) > .i-image circle { animation: ic-sun 520ms var(--ease); }
+button:is(:hover, :focus-visible) > :is(.i-clock, .i-timer) :is(path, line):last-of-type { animation: ic-round 700ms var(--ease); }
+button:is(:hover, :focus-visible) > .i-gift :is(path:nth-child(3), rect) { transform-origin: 3px 11px; animation: ic-lid 520ms var(--ease); }
+button:is(:hover, :focus-visible) > .i-sliders-horizontal { animation: ic-slide 460ms var(--ease); }
+button:is(:hover, :focus-visible) > .i-volume-2 path:not(:first-child) { transform-origin: 11px 12px; animation: ic-wave 520ms var(--ease); }
+button:is(:hover, :focus-visible) > .i-wifi path:not(:first-child) { transform-origin: 12px 20px; animation: ic-wave 520ms var(--ease); }
+button:is(:hover, :focus-visible) > :is(.i-sparkles, .i-wand-sparkles, .i-star) { animation: ic-spark 560ms var(--ease); }
+button:is(:hover, :focus-visible) > :is(.i-eye, .i-eye-off) { animation: ic-blink 380ms var(--ease); }
+button:is(:hover, :focus-visible) > .i-rocket { animation: ic-fly 520ms var(--ease); }
+button:is(:hover, :focus-visible) > .i-scissors { animation: ic-snip 420ms var(--ease); }
+button:is(:hover, :focus-visible) > :is(.i-smartphone, .i-gamepad-2, .i-monitor) { animation: ic-buzz 420ms linear; }
+button:is(:hover, :focus-visible) > .i-power { animation: ic-press 360ms var(--ease); } button:is(:hover, :focus-visible) > .i-save { animation: ic-press 360ms var(--ease); }
+button:is(:hover, :focus-visible) > .i-moon { animation: ic-wag 620ms var(--ease); }
+button:is(:hover, :focus-visible) > .i-arrow-right, button:is(:hover, :focus-visible) > .i-chevron-right { translate: calc(3px * var(--x)) 0; }
+button:is(:hover, :focus-visible) > .i-arrow-left, button:is(:hover, :focus-visible) > .i-chevron-left { translate: calc(-3px * var(--x)) 0; }
+button:is(:hover, :focus-visible) > .i-shuffle { animation: ic-slide 460ms var(--ease); }
+button:is(:hover, :focus-visible) > .i-layers path:first-child { animation: ic-hop 460ms var(--ease); }
+
+@keyframes ic-round { from { transform: rotate(0); } to { transform: rotate(360deg); } }
+@keyframes ic-back { 40% { transform: rotate(-60deg); } }
+@keyframes ic-dice { 25% { transform: rotate(-22deg) translateY(-2px); } 60% { transform: rotate(16deg) translateY(-1px); } }
+@keyframes ic-beat { 25% { transform: scale(1.22); } 45% { transform: scale(0.96); } 65% { transform: scale(1.12); } }
+@keyframes ic-pop { from { transform: scale(0.4); } }
+@keyframes ic-drop { 35% { transform: translateY(-3px); } 65% { transform: translateY(1.5px); } }
+@keyframes ic-down { 45% { transform: translateY(3px); } }
+@keyframes ic-up { 45% { transform: translateY(-3px); } }
+@keyframes ic-out { 45% { transform: translate(2px, -2px); } }
+@keyframes ic-out-r { 45% { transform: translate(1.6px, 1.6px); } }
+@keyframes ic-nudge { 45% { transform: translateX(3px) scale(1.06); } }
+@keyframes ic-lid { 40% { transform: rotate(-16deg) translateY(-1.5px); } }
+@keyframes ic-wag { 30% { transform: rotate(-14deg); } 65% { transform: rotate(9deg); } }
+@keyframes ic-look { 35% { transform: translate(-2px, -2px) rotate(-10deg); } 70% { transform: translate(1.5px, 0) rotate(4deg); } }
+@keyframes ic-open { 45% { transform: scaleY(0.86) translateY(1px); } }
+@keyframes ic-dot { 40% { transform: scale(1.4); } }
+@keyframes ic-hop { 45% { transform: translateY(-3px); } }
+@keyframes ic-jolt { 20% { transform: translate(-1px, 2px) scale(0.94); } 45% { transform: translate(1px, -2px) scale(1.14); } }
+@keyframes ic-shut { 40% { transform: scale(0.45); } }
+@keyframes ic-sun { from { transform: translateY(5px); opacity: 0; } }
+@keyframes ic-slide { 35% { transform: translateX(-2px); } 70% { transform: translateX(2px); } }
+@keyframes ic-wave { 0% { transform: scale(0.6); opacity: 0.2; } }
+@keyframes ic-spark { 40% { transform: rotate(24deg) scale(1.2); } }
+@keyframes ic-blink { 45% { transform: scaleY(0.15); } }
+@keyframes ic-fly { 45% { transform: translate(3px, -3px); } }
+@keyframes ic-snip { 25%, 75% { transform: rotate(-9deg); } 50% { transform: rotate(6deg); } }
+@keyframes ic-buzz { 20%, 60% { transform: rotate(-7deg); } 40%, 80% { transform: rotate(7deg); } }
+@keyframes ic-press { 45% { transform: scale(0.82); } }
+
+/* A check draws itself. */
+.i-check path, .i-circle-check path, .i-shield-check path:last-child { stroke-dasharray: 26; }
+:is(.toast, .btn, .icon-btn, .dropdown-list button.on, .menu-item, .tag, .st-foot, .picked) :is(.i-check path, .i-circle-check path) { animation: ic-draw 380ms 90ms ease-out both; }
+@keyframes ic-draw { from { stroke-dashoffset: 26; } to { stroke-dashoffset: 0; } }
+
+/* ── Under a press ──────────────────────────────────────────────── */
+
+.btn, .icon-btn, .chip, .list-tab, .seg button, .tag { transition-property: transform, background, border-color, box-shadow, color, opacity, filter; transition-duration: 160ms; }
+:is(.btn, .icon-btn, .chip, .list-tab, .search-pill, .dropdown-btn, .st-dot, .lk-go):active:not(:disabled) { transform: scale(0.955); transition-duration: 60ms; }
+:is(.btn, .icon-btn, .chip, .list-tab, .search-pill, .dropdown-btn):not(:active) { transition-timing-function: cubic-bezier(0.3, 1.6, 0.5, 1), ease-out, ease-out, ease-out, ease-out, ease-out, ease-out; }
+.btn.primary:hover:not(:disabled):not(:active) { transform: translateY(-1px); }
+
+/* The knob stretches while you hold it, and lands with a little weight. */
+.switch { transition: background 180ms ease-out, border-color 180ms ease-out, box-shadow 220ms ease-out; }
+.switch .knob { transition: transform 300ms cubic-bezier(0.34, 1.5, 0.5, 1), width 160ms var(--ease), background 140ms; }
+.switch:hover:not(:disabled) { border-color: var(--line-3); } .switch.on:hover:not(:disabled) { filter: brightness(1.08); }
+.switch:active:not(:disabled) .knob { width: 25px; } .switch.on:active:not(:disabled) .knob { transform: translateX(calc(13px * var(--x))); }
+
+input.range::-webkit-slider-thumb { transition: transform 220ms cubic-bezier(0.34, 1.6, 0.5, 1), box-shadow 160ms; }
+input.range:active::-webkit-slider-thumb { transform: scale(1.32); box-shadow: 0 0 0 7px var(--a-soft), 0 2px 8px rgba(0, 0, 0, 0.5); }
+input.range::-webkit-slider-runnable-track { transition: height 160ms var(--ease); }
+
+/* ── What's chosen slides over instead of jumping ───────────────── */
+
+@supports (anchor-scope: --x) {
+  .seg { position: relative; anchor-scope: --seg; }
+  .seg button { position: relative; z-index: 1; } .seg button.on { anchor-name: --seg; background: none; box-shadow: none; }
+  .seg::before { content: ""; position: absolute; position-anchor: --seg; left: anchor(left, 0); top: anchor(top, 0); width: anchor-size(width, 0); height: anchor-size(height, 0); border-radius: var(--pill); background: rgba(255, 255, 255, 0.17); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14), 0 3px 10px -4px rgba(0, 0, 0, 0.6); transition: left 340ms cubic-bezier(0.3, 1.25, 0.5, 1), top 340ms cubic-bezier(0.3, 1.25, 0.5, 1), width 260ms var(--ease); }
+  .seg:not(:has(button.on))::before { opacity: 0; }
+
+  .st-tabs { position: relative; anchor-scope: --stt; }
+  .st-tabs button { position: relative; z-index: 1; } .st-tabs button.on { anchor-name: --stt; background: none !important; box-shadow: none !important; }
+  .st-tabs::before { content: ""; position: absolute; position-anchor: --stt; left: anchor(left, 0); top: anchor(top, 0); width: anchor-size(width, 0); height: anchor-size(height, 0); border-radius: var(--r); background: var(--fill, var(--grad)); box-shadow: var(--fill-edge, inset 0 1px 0 rgba(255, 255, 255, 0.35)); transition: left 380ms cubic-bezier(0.3, 1.2, 0.5, 1), width 300ms var(--ease); }
+
+  .menu { anchor-scope: --mi; }
+  .menu-item { position: relative; z-index: 1; } .menu-item:focus { anchor-name: --mi; background: none; }
+  .menu::before { content: ""; position: absolute; position-anchor: --mi; left: anchor(left, 6px); top: anchor(top, 40%); width: anchor-size(width, 0); height: anchor-size(height, 0); border-radius: var(--r-sm); background: var(--bg-4); opacity: 0; transition: top 180ms var(--ease), height 180ms var(--ease), opacity 140ms; }
+  .menu:has(.menu-item:focus)::before { opacity: 1; }
+
+  .pal-list { position: relative; anchor-scope: --pal; }
+  .pal-item { position: relative; z-index: 1; } .pal-item.on { anchor-name: --pal; background: none; }
+  .pal-list:has(.pal-item.on)::before { content: ""; position: absolute; position-anchor: --pal; left: anchor(left, 0); top: anchor(top, 0); width: anchor-size(width, 0); height: anchor-size(height, 0); border-radius: var(--r); background: var(--bg-4); transition: top 150ms var(--ease); }
+}
+
+/* ── Tips ───────────────────────────────────────────────────────── */
+
+.tip { position: fixed; z-index: 120; left: 0; top: 0; display: flex; align-items: center; gap: 5px; width: max-content; max-width: 320px; padding: 8px 12px; border-radius: min(var(--r), 12px); font: 650 13px/1.35 var(--ui); color: var(--text); background: color-mix(in oklab, var(--pop) 92%, #fff); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.12), 0 14px 34px -10px #000; pointer-events: none; opacity: 0; visibility: hidden; scale: 0.94; transition: opacity 110ms ease-out, scale 160ms var(--ease), visibility 0s 110ms; }
+.tip.up { opacity: 1; visibility: visible; scale: 1; transition: opacity 120ms ease-out, scale 220ms cubic-bezier(0.3, 1.5, 0.5, 1), visibility 0s; }
+.tip[data-from="top"] { transform-origin: 50% 0; } .tip[data-from="bottom"] { transform-origin: 50% 100%; } .tip[data-from="left"] { transform-origin: 0 50%; } .tip[data-from="right"] { transform-origin: 100% 50%; }
+.tip kbd { padding: 3px 6px; font-size: 11px; } .tip kbd + kbd { margin-left: 2px; } .tip .keys { margin: 0 0 0 7px; } [dir="rtl"] .tip .keys { margin: 0 7px 0 0; }
+
+/* ── Covers lean toward the pointer ─────────────────────────────── */
+
+.strip-game:hover .strip-art { transform: perspective(620px) scale(1) translateY(-4px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); transition-duration: 150ms; }
+.strip-game.on:hover .strip-art { transform: perspective(620px) scale(1.03) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); }
+.lk-go:hover { transform: perspective(700px) translateY(-3px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); }
+
+/* ── The controller's ring ──────────────────────────────────────── */
+
+.ring { position: fixed; z-index: 110; left: 0; top: 0; pointer-events: none; opacity: 0; transition: opacity 120ms ease-out; padding: 3px; background: linear-gradient(135deg, #fff, var(--a2) 45%, var(--a1)); mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); filter: drop-shadow(0 0 9px var(--lit)); }
+.ring.on { opacity: 1; }
+.app.by-pad :focus, body:has(.app.by-pad) .studio :focus { outline: none; }
+.app.by-pad .card:focus .card-art, .app.by-pad .strip-game:focus .strip-art { box-shadow: 0 22px 44px -16px rgba(0, 0, 0, 0.9); }
+
+/* ── A heart that means it ──────────────────────────────────────── */
+
+.sparks { position: fixed; z-index: 100; width: 0; height: 0; pointer-events: none; }
+.sparks i { position: absolute; left: -3px; top: -3px; width: 6px; height: 6px; border-radius: 50%; background: var(--a2); animation: spark 560ms cubic-bezier(0.15, 0.8, 0.4, 1) both; }
+.sparks i:nth-child(even) { background: var(--a1); width: 4px; height: 4px; }
+@keyframes spark { 0% { transform: rotate(var(--a)) translateX(6px) scale(1); } 60% { opacity: 1; } 100% { transform: rotate(var(--a)) translateX(30px) scale(0); opacity: 0; } }
+
+/* ── Leaving ────────────────────────────────────────────────────── */
+
+.leaving { pointer-events: none !important; animation: ghost 170ms cubic-bezier(0.4, 0, 0.9, 0.6) both !important; }
+.leaving *, .leaving *::before, .leaving *::after { animation: none !important; transition: none !important; }
+@keyframes ghost { to { opacity: 0; scale: 0.975; translate: 0 6px; } }
+.scrim.leaving { animation-name: fade-out !important; } .palette.leaving { translate: 0; } .toast.leaving { animation-name: ghost-up !important; }
+@keyframes ghost-up { to { opacity: 0; translate: 0 -16px; } }
+.studio.leaving { animation: ghost-side 180ms cubic-bezier(0.4, 0, 0.9, 0.6) both !important; } @keyframes ghost-side { to { opacity: 0; translate: calc(50px * var(--x)) 0; } }
+.dock.leaving { animation: ghost-down 190ms cubic-bezier(0.4, 0, 0.9, 0.6) both !important; } @keyframes ghost-down { to { opacity: 0; translate: 0 50px; } }
+
+/* ── Arriving ───────────────────────────────────────────────────── */
+
+/* Deeper pages come from ahead, going back brings the last one from behind. */
+.page-in[data-way="in"] { animation-name: page-ahead; } .page-in[data-way="back"] { animation-name: page-behind; }
+@keyframes page-ahead { from { opacity: 0; transform: translateX(calc(26px * var(--x))); } }
+@keyframes page-behind { from { opacity: 0; transform: translateX(calc(-22px * var(--x))); } }
+/* A menu's lines follow each other in. */
+.menu > .menu-item { animation: item-in 200ms var(--ease) backwards; }
+.menu > .menu-item:nth-of-type(n + 2) { animation-delay: 18ms; } .menu > .menu-item:nth-of-type(n + 5) { animation-delay: 36ms; } .menu > .menu-item:nth-of-type(n + 9) { animation-delay: 54ms; }
+.dropdown-list > button { animation: item-in 180ms var(--ease) backwards; } .dropdown-list > button:nth-child(n + 3) { animation-delay: 20ms; } .dropdown-list > button:nth-child(n + 6) { animation-delay: 40ms; }
+@keyframes item-in { from { opacity: 0; transform: translateY(-5px); } }
+.art > img { animation: img-in 320ms ease-out both; } @keyframes img-in { from { opacity: 0; scale: 1.04; } }

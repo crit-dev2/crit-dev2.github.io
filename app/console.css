@@ -1,0 +1,160 @@
+/* Console mode: made to be read from the sofa. Everything is sized from the screen's height (`em`), so a TV, a monitor
+   and a wide screen show the same picture. Only transforms and opacity move. */
+
+.app.on-console :is(.rail, .titlebar, .dock, .recap, .pad-hints) { visibility: hidden; }
+.app.on-console > .page { content-visibility: hidden; visibility: hidden; }
+.app.on-console .behind-shade { background: linear-gradient(180deg, rgb(var(--c-bg) / 0.78), rgb(var(--c-bg) / 0.4) 9%, transparent 19%), linear-gradient(0deg, rgb(var(--c-bg)) 3%, rgb(var(--c-bg) / 0.74) 26%, rgb(var(--c-bg) / 0.12) 58%, transparent 76%), linear-gradient(calc(90deg * var(--x)), rgb(var(--c-bg) / 0.86), rgb(var(--c-bg) / 0.42) 34%, transparent 62%), linear-gradient(180deg, rgb(var(--c-bg) / 0.62), transparent 17%) !important; transition: opacity 600ms; }
+.app.on-console:has(.co-grid) .behind-shade { background: linear-gradient(180deg, rgb(var(--c-bg) / 0.82), rgb(var(--c-bg) / 0.9)) !important; }
+
+.co { --pad: 4.4em; position: fixed; inset: 0; z-index: 48; font-size: clamp(9px, 1.55vh, 34px); overflow: clip; outline: none; animation: fade-in 420ms ease-out both; }
+.co button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; } .co button:focus { outline: none; }
+.app.by-pad .co, .app.by-pad .co * { cursor: none; }
+.co[data-bump]:not(.aside) :is(.co-row, .co-all-games), .co[data-bump].aside :is(.co-lines, .co-keys, .co-found) { animation: bump 190ms ease-out; }
+@keyframes bump { 40% { translate: var(--bx, 0) var(--by, 0); } }
+.co[data-bump="right"] { --bx: -0.55em; } .co[data-bump="left"] { --bx: 0.55em; } .co[data-bump="down"] { --by: -0.55em; } .co[data-bump="up"] { --by: 0.55em; }
+
+/* The bar at the top */
+.co-top { position: absolute; z-index: 3; inset-inline: 0; top: 0; display: flex; align-items: center; gap: 2em; padding: 2em var(--pad) 0; }
+.co-mark { width: 2.5em; } .co-mark svg { width: 100%; height: auto; display: block; filter: drop-shadow(0 0.2em 0.8em rgba(0, 0, 0, 0.6)); }
+.co-tabs { display: flex; align-items: center; gap: 0.4em; min-width: 0; overflow: hidden; margin-block: -1em; padding-block: 1em; }
+.co-tab { position: relative; padding: 0.55em 1em !important; font: 700 1.36em/1.2 var(--display) !important; letter-spacing: -0.01em; color: rgba(255, 255, 255, 0.62) !important; white-space: nowrap; transition: color 160ms; text-shadow: 0 0.1em 0.8em rgba(0, 0, 0, 0.6); }
+.co-tab:hover { color: #fff !important; } .co-tab.on { color: #fff !important; }
+.co-tab::after { content: ""; position: absolute; inset-inline: 1em; bottom: 0.1em; height: 0.17em; border-radius: 1em; background: var(--grad); scale: 0 1; opacity: 0; transition: scale 300ms cubic-bezier(0.3, 1.3, 0.5, 1), opacity 160ms; }
+.co-tab.on::after { scale: 1 1; opacity: 1; box-shadow: 0 0 1em var(--lit); }
+.co-turn { opacity: 0.85; }
+.co-clock { margin-inline-start: auto; font: 700 1.6em/1 var(--display); font-variant-numeric: tabular-nums; text-shadow: 0 0.1em 0.8em rgba(0, 0, 0, 0.7); }
+
+/* Buttons as they are on the controller */
+.gl { display: inline-grid; place-items: center; min-width: 1.75em; height: 1.75em; border-radius: 99px; font: 800 0.95em/1 var(--ui-plain, "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif); color: #fff; background: rgba(12, 13, 18, 0.72); box-shadow: inset 0 0 0 0.11em rgba(255, 255, 255, 0.3), 0 0.2em 0.5em rgba(0, 0, 0, 0.35); }
+.gl svg { width: 1.05em; height: 1.05em; display: block; }
+.gl-side { min-width: 2.5em; padding: 0 0.5em; border-radius: 0.55em; } .gl-small { min-width: 2.1em; border-radius: 0.75em; }
+.xb.gl-a { color: #7ddc5a; } .xb.gl-b { color: #ff6a5e; } .xb.gl-x { color: #5fb0ff; } .xb.gl-y { color: #ffd34a; }
+.ps.gl-a { color: #8fb8ff; } .ps.gl-b { color: #ff8a80; } .ps.gl-x { color: #f3a6d8; } .ps.gl-y { color: #7fe0c4; }
+.gl-key { padding: 0.34em 0.6em !important; font-size: 0.86em !important; min-width: 0; border-radius: 0.5em !important; white-space: nowrap; }
+
+/* What the buttons do, in the window */
+.pad-hints { position: fixed; z-index: 38; inset-inline-start: 106px; bottom: 16px; display: flex; align-items: center; gap: 18px; padding: 9px 16px 9px 12px; border-radius: var(--pill); font-size: 13px; font-weight: 650; color: var(--text-2); background: rgb(var(--c-panel)); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.09), 0 16px 34px -14px #000; animation: hints-in 380ms var(--ease) both; pointer-events: none; }
+.pad-hints > span { display: inline-flex; align-items: center; gap: 7px; } .pad-hints .gl { font-size: 11px; }
+.pad-hints .pad-console { padding-inline-start: 18px; border-inline-start: 1px solid var(--line-2); color: var(--text); }
+/* What's under it fades out before it, and what gets picked never stops behind it */
+.pad-hints::before { content: ""; position: absolute; z-index: -1; inset: -46px -120px -16px; background: linear-gradient(transparent, rgb(var(--c-base) / 0.92) 62%); pointer-events: none; mask: linear-gradient(90deg, transparent, #000 90px, #000 calc(100% - 90px), transparent); }
+.app:has(.pad-hints) .page { scroll-padding-block: 24px 92px; }
+.app:has(.pad-hints) .page-in { padding-bottom: 86px; }
+.app:has(.pad-hints):has(.dock):not(:has(.dock.folded)) .page { scroll-padding-block: 24px 178px; } .app:has(.pad-hints):has(.dock):not(:has(.dock.folded)) .page-in { padding-bottom: 170px; }
+@keyframes hints-in { from { opacity: 0; transform: translateY(24px); } }
+[data-menu="bottom"] .pad-hints { inset-inline-start: 20px; bottom: 96px; } [data-menu="right"] .pad-hints { inset-inline-start: 20px; }
+.app:has(.dock):not(:has(.dock.folded)) .pad-hints, .app:has(.games-bar, .pick-bar) .pad-hints { bottom: 104px; }
+@media (max-width: 1180px) { .pad-hints { gap: 12px; } .pad-hints .pad-console { padding-inline-start: 12px; } }
+
+/* Home: the picked game over its own picture, and the row under it */
+.co-home { position: absolute; inset: 0; }
+.co-about { position: absolute; inset-inline-start: var(--pad); bottom: 30.9em; max-width: min(58em, 62vw); animation: co-in 460ms var(--ease) both; }
+@keyframes co-in { from { opacity: 0; transform: translateX(calc(2.6em * var(--x))); } }
+.co-about h1 { font: 800 5.4em/0.98 var(--display); letter-spacing: -0.035em; text-wrap: balance; text-shadow: 0 0.06em 0.5em rgba(0, 0, 0, 0.6); margin: 0; }
+[data-face="pixel"] .co-about h1, [data-face="space"] .co-about h1 { font-size: 4.2em; letter-spacing: 0; }
+.co-logo { display: block; max-width: 34em; max-height: 13em; object-fit: contain; object-position: var(--start) bottom; zoom: 1.12; }
+.co-facts { display: flex; flex-wrap: wrap; align-items: center; margin: 1.3em 0 0; font-size: 1.3em; font-weight: 650; color: rgba(255, 255, 255, 0.86); text-shadow: 0 0.06em 0.7em rgba(0, 0, 0, 0.9); }
+.co-facts span + span::before { content: "·"; margin: 0 0.6em; opacity: 0.6; } .co-live { color: var(--ok); font-weight: 750; }
+
+.co-row { --w: 12.6em; --step: 14.2em; position: absolute; inset-inline-start: var(--pad); bottom: 6.4em; width: var(--w); height: 18.9em; }
+.co-game { display: block; position: absolute; top: 0; inset-inline-start: 0; width: var(--w); transform: translateX(calc(var(--x) * (var(--n) - var(--at)) * var(--step))); transition: transform 340ms cubic-bezier(0.22, 0.9, 0.26, 1), opacity 260ms; animation: fade-in 500ms ease-out both; animation-delay: calc(min(var(--n), 9) * 34ms + 80ms); }
+.co-row .co-game.after, .co-row .co-all:not(.on) { transform: translateX(calc(var(--x) * ((var(--n) - var(--at)) * var(--step) + 2.9em))); }
+.co-row .co-game:not(.after):not(.on):not(.co-all) { opacity: 0.4; }
+.co-art { display: grid; position: relative; aspect-ratio: 2 / 3; border-radius: min(calc(var(--r-lg) * 1.1), 1.3em); overflow: hidden; background: var(--bg-3); transform-origin: 0 100%; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.12), 0 1.2em 2em -1em rgba(0, 0, 0, 0.9); transition: transform 340ms cubic-bezier(0.22, 0.9, 0.26, 1), box-shadow 260ms ease-out; }
+[dir="rtl"] .co-art { transform-origin: 100% 100%; }
+.co-art .art { position: absolute; inset: 0; }
+.co-game.on .co-art { transform: scale(1.19); box-shadow: 0 0 0 0.2em #fff, 0 0 0 0.42em var(--a1), 0 1.6em 4em -0.8em var(--lit); }
+.co-row .co-name { display: none; }
+.co-all .co-art { place-items: center; background: rgba(255, 255, 255, 0.09); } .co-all .ic { width: 3em; height: 3em; }
+.co-on { position: absolute; z-index: 1; top: 0.8em; inset-inline-end: 0.8em; width: 1em; height: 1em; border-radius: 50%; background: var(--ok); box-shadow: 0 0 0 0.3em rgba(0, 0, 0, 0.5); }
+.co-heart { position: absolute; z-index: 1; bottom: 0.7em; inset-inline-end: 0.7em; display: grid; place-items: center; width: 2em; height: 2em; border-radius: 50%; color: #fff; background: rgba(8, 9, 14, 0.66); } .co-heart .ic { width: 1em; height: 1em; fill: currentColor; }
+
+/* Every game */
+.co-grid { --gap: 1.7em; --w: calc((100vw - 2 * var(--pad) - (var(--cols) - 1) * var(--gap)) / var(--cols)); --rh: calc(var(--w) * 1.5 + 3.7em); position: absolute; inset: 7.2em var(--pad) 0; mask-image: linear-gradient(transparent 0.9em, #000 2.5em, #000 calc(100% - 9.6em), transparent calc(100% - 5em)); overflow: clip; overflow-clip-margin: 1.4em; animation: fade-in 260ms ease-out both; margin: 0 -1.4em; padding: 0 1.4em; }
+.co-all-games { position: absolute; top: 2.2em; inset-inline-start: 1.4em; transform: translateY(calc(var(--row) * var(--rh) * -1)); transition: transform 360ms cubic-bezier(0.22, 0.9, 0.26, 1); }
+.co-grid .co-game { top: calc(var(--r) * var(--rh)); inset-inline-start: calc(var(--c) * (var(--w) + var(--gap))); transform: none; animation-duration: 240ms; animation-delay: 0ms; text-align: start; }
+.co-grid .co-art { transform-origin: 50% 60%; } .co-grid .co-game.on { z-index: 2; } .co-grid .co-game.on .co-art { transform: scale(1.055); }
+.co-grid .co-name { display: block; margin-top: 0.95em; padding: 0 0.15em; font-size: 1.05em; font-weight: 700; color: rgba(255, 255, 255, 0.6); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; transition: color 160ms, translate 260ms var(--ease); }
+.co-grid .co-game.on .co-name { color: #fff; translate: 0 0.35em; white-space: normal; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; text-wrap: balance; }
+.co-count { margin-inline-start: auto; font-size: 1.04em; font-weight: 650; color: rgba(255, 255, 255, 0.6); font-variant-numeric: tabular-nums; }
+
+/* One step down from a game: the covers go up and away, and its cards come up from under them */
+.co-row { transition: transform 380ms cubic-bezier(0.22, 0.9, 0.26, 1), opacity 220ms ease-out; } .co-home.deep .co-row { transform: translateY(-5em); opacity: 0; pointer-events: none; }
+.co-cards { position: absolute; inset-inline-start: var(--pad); bottom: 6.4em; display: flex; gap: 1.5em; height: 17em; transform: translateX(calc(var(--x) * -1 * var(--along))); transition: transform 340ms cubic-bezier(0.22, 0.9, 0.26, 1); }
+.co-card { flex: none; border-radius: min(calc(var(--r-lg) * 1.1), 1.3em) !important; text-align: start; } .co-cards .co-card { height: 100%; animation: co-up 460ms calc(var(--n) * 45ms) cubic-bezier(0.2, 0.9, 0.25, 1) both; }
+@keyframes co-up { from { opacity: 0; transform: translateY(9em); } }
+.co-card > span { transition: transform 300ms cubic-bezier(0.22, 0.9, 0.26, 1), box-shadow 240ms ease-out; } .co-card.on > span { transform: scale(1.035); box-shadow: 0 0 0 0.2em #fff, 0 0 0 0.42em var(--a1), 0 1.6em 4em -0.8em var(--lit); }
+.co-shot { position: relative; display: block; width: 100%; height: 100%; border-radius: inherit; overflow: hidden; background: var(--bg-3); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.12), 0 1.2em 2em -1em rgba(0, 0, 0, 0.9); }
+.co-shot :is(img, video) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; } .co-shot video { opacity: 0; transition: opacity 420ms ease-out; } .co-shot video.in { opacity: 1; }
+.co-shot::after { content: ""; position: absolute; inset: 40% 0 0; background: linear-gradient(transparent, rgba(5, 6, 10, 0.86)); }
+.co-shot em { position: absolute; z-index: 1; top: 0.8em; inset-inline-end: 0.8em; padding: 0.25em 0.6em; border-radius: 99px; font-style: normal; font-weight: 700; font-variant-numeric: tabular-nums; background: rgba(8, 9, 14, 0.72); }
+.co-shot-name { position: absolute; z-index: 1; inset: auto 1.2em 0.95em; display: grid; gap: 0.1em; } .co-shot-name :is(b, small) { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .co-shot-name b { font-size: 1.2em; font-weight: 750; } .co-shot-name small { font-size: 1em; color: rgba(255, 255, 255, 0.76); }
+.co-fact { display: flex; flex-direction: column; height: 100%; padding: 1.4em 1.6em 1.3em; border-radius: inherit; background: rgb(var(--c-panel) / 0.9); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.12), 0 1.2em 2em -1em rgba(0, 0, 0, 0.9); font-weight: 650; }
+.co-fact small { font-size: 1.05em; color: var(--text-2); } .co-fact b { font: 750 3.6em/1.1 var(--display); letter-spacing: -0.04em; margin-top: 0.06em; } .co-fact u { font-size: 0.42em; text-decoration: none; letter-spacing: 0; color: var(--text-2); }
+.co-fact > span { font-size: 1.08em; color: var(--text-2); } .co-fact .faster { color: var(--ok); } .co-fact .slower { color: var(--warn); }
+.co-bars { flex: 1; display: flex; align-items: flex-end; gap: 0.35em; min-height: 0; margin-top: 1em; } .co-bars i { flex: 1; height: calc(max(0.06, var(--v)) * 100%); border-radius: 0.3em; background: rgba(255, 255, 255, 0.2); transform-origin: 50% 100%; animation: co-bar 520ms 160ms var(--ease) both; } .co-bars i:last-child { background: var(--grad); }
+@keyframes co-bar { from { transform: scaleY(0); } }
+
+/* Clips */
+.co-reel { --rh: calc(var(--w) * 0.5625 + var(--gap)); } .co-reel .co-card { width: var(--w); height: calc(var(--w) * 0.5625); } .co-reel .co-card.on { z-index: 2; }
+.co-watch { position: absolute; z-index: 8; inset: 0; display: grid; place-items: center; background: #000; animation: fade-in 260ms ease-out both; } .co-watch > :is(video, img) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; animation: fade-in 300ms ease-out both; }
+.co-watch-bar { position: absolute; inset: auto 0 0; display: grid; gap: 0.35em; padding: 9em var(--pad) 2.2em; background: linear-gradient(transparent, rgba(0, 0, 0, 0.82)); transition: opacity 300ms ease-out, transform 380ms var(--ease); } .co-watch.still .co-watch-bar { opacity: 0; transform: translateY(1.6em); } .co-watch.still { cursor: none; }
+.co-watch-bar > b { font: 750 2.1em/1.2 var(--display); letter-spacing: -0.02em; } .co-watch-bar > small { font-size: 1.15em; color: rgba(255, 255, 255, 0.78); }
+.co-line-at { display: block; height: 0.42em; margin: 1em 0 0.8em; border-radius: 1em; background: rgba(255, 255, 255, 0.24); overflow: hidden; } .co-line-at i { display: block; height: 100%; background: var(--grad); transform-origin: 0 50%; }
+.co-watch-keys { display: flex; align-items: center; gap: 2em; font-size: 1.08em; font-weight: 650; } .co-watch-keys > span { display: inline-flex; align-items: center; gap: 0.55em; } .co-watch-keys em { margin-inline-start: auto; font-style: normal; font-variant-numeric: tabular-nums; }
+.co-bat { display: inline-flex; align-items: center; gap: 0.35em; margin-inline-end: 1.1em; vertical-align: 0.02em; opacity: 0.86; } .co-bat .ic { width: 0.95em; height: 0.95em; } .co-bat i { position: relative; width: 1.35em; height: 0.66em; border-radius: 0.2em; box-shadow: inset 0 0 0 0.09em currentColor; } .co-bat i::before { content: ""; position: absolute; inset: 0.16em; border-radius: 0.08em; background: currentColor; transform: scaleX(var(--v)); transform-origin: var(--start) 50%; } .co-bat i::after { content: ""; position: absolute; top: 0.19em; inset-inline-start: calc(100% + 0.06em); width: 0.1em; height: 0.28em; border-radius: 0.1em; background: currentColor; } .co-bat.low { color: var(--warn); opacity: 1; }
+.gl-cross { background: none !important; box-shadow: none !important; min-width: 1.7em; } .gl-cross svg { width: 1.7em; height: 1.7em; }
+
+/* What the buttons do */
+.co-hints { position: absolute; z-index: 6; inset-inline: calc(var(--pad) - 0.35em) var(--pad); bottom: 1.5em; display: flex; align-items: center; gap: 0.6em; font-size: 1.06em; font-weight: 650; }
+.co-hints button { display: inline-flex; align-items: center; gap: 0.6em; padding: 0.35em 0.9em 0.35em 0.35em; border-radius: 99px; color: rgba(255, 255, 255, 0.84); transition: background 140ms; } .co-hints button:hover { background: rgba(255, 255, 255, 0.1); }
+
+/* The panel at the side */
+.co-scrim { position: absolute; z-index: 4; inset: 0; background: rgba(3, 4, 8, 0.5); animation: fade-in 220ms ease-out both; }
+.co-panel { position: absolute; z-index: 5; inset-block: 0; inset-inline-end: 0; width: 34em; display: flex; flex-direction: column; padding: 0 2.2em 5.4em; background: rgb(var(--c-panel) / 0.97); box-shadow: -2em 0 5em rgba(0, 0, 0, 0.5), inset 1px 0 0 rgba(255, 255, 255, 0.08); animation: co-side 340ms cubic-bezier(0.2, 0.9, 0.25, 1) both; }
+@keyframes co-side { from { transform: translateX(calc(60% * var(--x))); opacity: 0; } }
+.co-panel.quick { padding-top: 5em; }
+.co-panel-top { position: relative; height: 15em; margin: 0 -2.2em; flex: none; } .co-panel-top .art { position: absolute; inset: 0; } .co-panel-top::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgb(var(--c-panel)), transparent 70%); }
+.co-panel h2 { position: relative; margin: -1.6em 0 0; font: 800 2.1em/1.15 var(--display); letter-spacing: -0.02em; text-wrap: balance; } .co-panel.quick h2 { margin: 0 0 1em; font-size: 2em; }
+.co-panel > p { margin: 0.6em 0 1.6em; color: var(--text-2); font-size: 1.05em; }
+.co-lines { display: flex; flex-direction: column; gap: 0.35em; margin: 0 -0.9em; overflow-y: auto; scrollbar-width: none; }
+.co-line { display: flex; align-items: center; gap: 1em; min-height: 3.5em; padding: 0.3em 1.1em !important; border-radius: min(calc(var(--r) * 1.1), 1.2em); font-size: 1.16em !important; font-weight: 700 !important; text-align: start; color: rgba(255, 255, 255, 0.82) !important; transition: background 140ms, color 140ms, transform 200ms var(--ease); }
+.co-line .ic { width: 1.35em; height: 1.35em; flex: none; } .co-line > span:first-of-type { flex: 1; }
+.co-line.on { color: #0b0c10 !important; background: #fff !important; transform: scale(1.02); }
+.co-switch { flex: none; width: 3em; height: 1.7em; border-radius: 2em; background: rgba(140, 144, 158, 0.42); box-shadow: inset 0 0 0 1px rgba(140, 144, 158, 0.5); transition: background 180ms; } .co-switch.on { background: var(--a1); }
+.co-switch b { display: block; width: 1.3em; height: 1.3em; margin: 0.2em; border-radius: 50%; background: #fff; box-shadow: 0 0.1em 0.3em rgba(0, 0, 0, 0.45); } .co-switch.on b { margin-inline-start: 1.5em; }
+.co-loud { flex: 0 0 10em !important; height: 1.8em; display: grid; align-items: center; } .co-loud i { display: block; height: 0.55em; border-radius: 1em; background: linear-gradient(var(--grad)) var(--start) / calc(var(--v) * 1%) 100% no-repeat, rgba(140, 144, 158, 0.4); background: linear-gradient(calc(90deg * var(--x)), var(--a1), var(--a2)) var(--start) / calc(var(--v) * 1%) 100% no-repeat rgba(140, 144, 158, 0.4); }
+.co-line em { width: 2em; font-style: normal; text-align: end; font-variant-numeric: tabular-nums; }
+
+/* Search */
+.co-find { position: absolute; z-index: 5; inset: 0; display: grid; grid-template: auto auto / 47em 1fr; align-content: center; justify-content: center; gap: 1.6em 4.4em; padding: 7em var(--pad) 5.6em; background: rgb(var(--c-bg) / 0.8); animation: fade-in 200ms ease-out both; }
+.co :is(.co-home, .co-grid, .co-tabs) { transition: opacity 240ms ease-out; } .co:has(> .co-find) :is(.co-home, .co-grid, .co-tabs) { opacity: 0; }
+.co-typed { grid-column: 1; display: flex; align-items: center; gap: 0.6em; font: 750 2.3em/1.3 var(--display); min-height: 1.5em; } .co-typed .ic { width: 0.9em; height: 0.9em; color: var(--a-text); } .co-typed .none { color: rgba(255, 255, 255, 0.42); } .co-typed span { white-space: pre; overflow: hidden; }
+.co-typed i { width: 0.08em; height: 1em; margin-inline-start: -0.45em; background: var(--a2); }
+.co-keys { grid-column: 1; display: grid; gap: 0.6em; align-content: start; animation: co-in 340ms var(--ease) both; } .co-keys > div { display: flex; gap: 0.6em; }
+.co-key { flex: 1; display: grid; place-items: center; height: 3.3em; border-radius: min(var(--r), 1em) !important; font-size: 1.24em !important; font-weight: 700 !important; background: rgba(255, 255, 255, 0.085) !important; transition: background 120ms, color 120ms, transform 180ms var(--ease); } .co-key .ic { width: 1.4em; height: 1.4em; transform: none !important; scale: none; }
+.co-key:hover { background: rgba(255, 255, 255, 0.16) !important; } .co-key.on { color: #0b0c10 !important; background: #fff !important; transform: scale(1.07); box-shadow: 0 0 0 0.17em var(--a1); } .co-key.wide.on { transform: scale(1.02); } .co-key:active { transform: scale(0.95); }
+.co-found { grid-area: 1 / 2 / span 2; width: 100%; max-width: 40em; display: flex; flex-direction: column; gap: 0.5em; animation: co-in 380ms 50ms var(--ease) both; } .co-found p { font-size: 1.3em; color: var(--text-2); }
+.co-hit { display: flex; align-items: center; gap: 1.2em; padding: 0.6em 1.4em 0.6em 0.6em !important; border-radius: min(calc(var(--r-lg)), 1.3em); text-align: start; transition: background 140ms, color 140ms, transform 200ms var(--ease); }
+.co-hit-art { flex: none; position: relative; width: 3.7em; aspect-ratio: 2 / 3; border-radius: 0.6em; overflow: hidden; } .co-hit-art .art { position: absolute; inset: 0; }
+.co-hit b { display: block; font-size: 1.3em; font-weight: 750; } .co-hit small { font-size: 1em; opacity: 0.66; } .co-hit > span:nth-child(2) { flex: 1; min-width: 0; } .co-hit > .ic { width: 1.7em; height: 1.7em; opacity: 0; fill: currentColor; }
+.co-hit.on { color: #0b0c10 !important; background: #fff !important; transform: scale(1.02); } .co-hit.on > .ic { opacity: 1; }
+
+/* A game on its way: everything steps back and its picture has the screen */
+.co.busy :is(.co-row, .co-cards, .co-hints, .co-tabs, .co-panel, .co-scrim, .co-grid, .co-find, .co-facts) { opacity: 0; transition: opacity 420ms ease-out; pointer-events: none; }
+.app.on-console:has(.co.busy) .behind-shade { opacity: 0.55; } .co .co-about { transition: translate 700ms cubic-bezier(0.2, 0.8, 0.2, 1); } .co.busy .co-about { translate: 0 14em; }
+.co-start { position: absolute; z-index: 6; inset-inline-start: var(--pad); bottom: 5.4em; width: 30em; display: grid; gap: 0.8em; animation: fade-in 420ms 240ms ease-out both; }
+.co-start b { font: 750 1.7em/1.2 var(--display); } .co-start span { color: rgba(255, 255, 255, 0.74); font-size: 1.1em; }
+.co-start i { height: 0.28em; border-radius: 1em; background: rgba(255, 255, 255, 0.2); overflow: hidden; } .co-start i::before { content: ""; display: block; height: 100%; border-radius: inherit; background: var(--grad); transform-origin: var(--start) 50%; animation: co-load 14s cubic-bezier(0.1, 0.7, 0.2, 1) both; }
+@keyframes co-load { from { transform: scaleX(0.02); } to { transform: scaleX(0.94); } }
+
+/* Nobody's here */
+.co-ambient { position: absolute; z-index: 9; inset: 0; background: #000; animation: fade-in 1200ms ease-out both; cursor: none; }
+.co-ambient .art { position: absolute; inset: 0; animation: fade-in 1400ms ease-out both; } .co-ambient::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(0, 0, 0, 0.72), transparent 46%); }
+.co-time { position: absolute; z-index: 1; inset-inline-start: 0.6em; bottom: 0.45em; font: 750 7.6em/1 var(--display); letter-spacing: -0.04em; font-variant-numeric: tabular-nums; text-shadow: 0 0.04em 0.4em rgba(0, 0, 0, 0.6); }
+@keyframes fade-in { from { opacity: 0; } }
+.co-panel.leaving, .co-find.leaving { font-size: clamp(9px, 1.55vh, 34px); } .co-panel.leaving { position: fixed; z-index: 49; animation: ghost-side 190ms cubic-bezier(0.4, 0, 0.9, 0.6) both !important; } .co-find.leaving { display: none; }
+
+/* A message in console mode: big enough for a sofa, and away from the sections. */
+.app.on-console .toasts { inset-inline: auto var(--co-pad, 44px); top: auto; bottom: 5.6vh; align-items: flex-end; }
+.app.on-console .toast { min-height: 3.4em; max-width: 34em; font-size: clamp(15px, 0.95vw, 22px); } .app.on-console .toast-text { font-size: 1em; } .app.on-console .toast-detail { font-size: 0.86em; }

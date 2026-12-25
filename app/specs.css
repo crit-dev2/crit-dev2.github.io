@@ -1,0 +1,113 @@
+/* Specs: the PC taken apart. Colors, corners and curves come from app.css. */
+
+/* ── The picture (also in Rig and What's new) ── */
+.pc { position: absolute; inset: 0; overflow: hidden; container-type: size; border-radius: inherit; background: radial-gradient(60% 75% at 48% 54%, color-mix(in oklab, var(--a1) 30%, transparent), transparent 72%), radial-gradient(40% 60% at 88% 30%, color-mix(in oklab, var(--a2) 16%, transparent), transparent 70%), linear-gradient(180deg, #0d111c, #07090f); }
+/* All of it always fits: what shows is 100 wide and 44 tall; --u is a hundredth of its width. A pressed part (its middle at
+   --fx, --fy) comes to the left middle, --k times larger. */
+.pc-all { --W: min(100cqw, 218cqh); --u: calc(var(--W) / 100); position: absolute; left: 0; top: 0; width: var(--W); height: calc(var(--W) / 2); transform-origin: 0 0; transform: translate(calc((100cqw - var(--W)) / 2), calc((100cqh - var(--W) * 0.44) / 2)); transition: transform 760ms cubic-bezier(0.3, 0.9, 0.25, 1); direction: ltr; }
+.pc:not(.named) .pc-all { --W: min(118cqw, 236cqh); transform: translate(calc((100cqw - var(--W)) / 2), calc((100cqh - var(--W) / 2) / 2)); }
+.pc.near .pc-all { transform: translate(calc(31cqw - var(--fx) * var(--k) * var(--u)), calc(46cqh - var(--fy) * var(--k) * var(--u))) scale(var(--k)); }
+.pt { position: absolute; display: block; text-align: start; transition: opacity 420ms var(--ease); }
+.pt-pic { position: relative; display: block; container-type: inline-size; transition: transform 320ms var(--ease); animation: pc-float 7s ease-in-out infinite; }
+.pt-pic > img { display: block; width: 100%; height: auto; }
+@keyframes pc-float { 50% { translate: 0 -2.4%; } }
+.pt.ram { left: calc(var(--u) * 3); top: calc(var(--u) * 3); width: calc(var(--u) * 21); } .pt.ram .pt-pic { aspect-ratio: 820 / 459; animation-delay: -2s; }
+.pt.ssd { left: calc(var(--u) * 3); top: calc(var(--u) * 27); width: calc(var(--u) * 21); } .pt.ssd .pt-pic { aspect-ratio: 820 / 492; animation-delay: -4.4s; }
+.pt.cpu { left: calc(var(--u) * 35.5); top: calc(var(--u) * 0.6); width: calc(var(--u) * 15); } .pt.cpu .pt-pic { aspect-ratio: 760 / 578; animation-delay: -5.6s; }
+.pt.gpu { left: calc(var(--u) * 26); top: calc(var(--u) * 14); width: calc(var(--u) * 40); } .pt.gpu .pt-pic { aspect-ratio: 1360 / 816; }
+.pt.display { left: calc(var(--u) * 70); top: calc(var(--u) * 7); width: calc(var(--u) * 28); } .pt.display .pt-pic { aspect-ratio: 900 / 612; animation-delay: -3.2s; }
+button.pt:hover .pt-pic { transform: scale(1.045); }
+/* Its own light, in the app's color: brighter the harder it works. */
+.pt-light { position: absolute; inset: 0; background: linear-gradient(120deg, var(--a1) 30%, color-mix(in oklab, var(--a1) 55%, var(--a2))); opacity: calc(0.7 + var(--w) * 0.3); transition: opacity 900ms ease-out; mask: 0 0 / 100% 100% no-repeat luminance; }
+.gpu .pt-light { mask-image: url("scenes/pc-gpu-light.webp"); } .cpu .pt-light { mask-image: url("scenes/pc-cpu-light.webp"); } .ram .pt-light { mask-image: url("scenes/pc-ram-light.webp"); } .ssd .pt-light { mask-image: url("scenes/pc-ssd-light.webp"); }
+.pt-flat { position: absolute; aspect-ratio: 1; }
+.pt-fan { width: 100%; height: 100%; animation: pc-turn 1.9s linear infinite reverse; }
+@keyframes pc-turn { to { transform: rotate(360deg); } }
+.pt-lid { display: grid; place-items: center; color: #171a22; font: 700 13cqw/1 var(--display); letter-spacing: -0.04em; font-variant-numeric: tabular-nums; }
+.pt-glass { position: absolute; left: 4.55%; top: 2.85%; width: 90.9%; height: 74.75%; overflow: hidden; }
+.pt-glass .art, .pt-glass > img { position: absolute; inset: 0; width: 100%; height: 100%; border-radius: 0; object-fit: cover; }
+.pt-glass .art img { width: 100%; height: 100%; object-fit: cover; }
+/* The light that runs from part to part. */
+.pc-run { position: absolute; overflow: hidden; border-radius: 1em; background: rgba(255, 255, 255, 0.09); transition: opacity 300ms var(--ease); }
+.pc-run i { position: absolute; inset: 0; background: linear-gradient(90deg, transparent, var(--a2) 70%, #fff); animation: pc-run 1.8s linear infinite; }
+.pc-run.a { left: calc(var(--u) * 12.6); top: calc(var(--u) * 21.4); width: calc(var(--u) * 13); height: max(2px, calc(var(--u) * 0.26)); transform: rotate(-90deg); }
+.pc-run.b { left: calc(var(--u) * 24.4); top: calc(var(--u) * 7.4); width: calc(var(--u) * 10.6); height: max(2px, calc(var(--u) * 0.26)); }
+.pc-run.c { left: calc(var(--u) * 40.6); top: calc(var(--u) * 13.7); width: calc(var(--u) * 4.6); height: max(2px, calc(var(--u) * 0.26)); transform: rotate(90deg); }
+.pc-run.d { left: calc(var(--u) * 65.4); top: calc(var(--u) * 20.6); width: calc(var(--u) * 5.2); height: max(2px, calc(var(--u) * 0.26)); }
+.pc-run.b i { animation-delay: -1.35s; } .pc-run.c i { animation-delay: -0.9s; } .pc-run.d i { animation-delay: -0.45s; }
+@keyframes pc-run { from { transform: translateX(-100%); } to { transform: translateX(100%); } }
+.pc.away :is(.pt-pic, .pt-fan, .pc-run i) { animation-play-state: paused; }
+/* What it is and how hard it works. */
+.pt-say { position: absolute; top: calc(100% + var(--u) * 0.5); left: calc(var(--u) * 0.8); display: flex; align-items: center; gap: calc(var(--u) * 1); white-space: nowrap; transition: opacity 240ms var(--ease); }
+.pt-say em { font: 700 max(22px, calc(var(--u) * 2.9))/1 var(--display); letter-spacing: -0.04em; font-variant-numeric: tabular-nums; } .pt-say em small { font: 700 max(12px, calc(var(--u) * 1.1))/1 var(--ui); letter-spacing: 0; margin-left: 0.25em; }
+.pt-say span small { display: flex; align-items: center; gap: 6px; color: var(--text-2); font-size: max(12px, calc(var(--u) * 1.02)); font-weight: 600; line-height: 1.25; } .pt-say .ic { width: 14px; height: 14px; color: var(--warn); }
+.pt-say b { display: block; unicode-bidi: plaintext; font-weight: 700; font-size: max(13px, calc(var(--u) * 1.18)); line-height: 1.25; }
+.cpu .pt-say { left: calc(100% + var(--u) * 0.6); top: 22%; }
+.gpu .pt-say { left: calc(var(--u) * 8); top: calc(100% + var(--u) * 0.2); } .gpu .pt-say em { font-size: max(34px, calc(var(--u) * 4.6)); } .gpu .pt-say b { font-size: max(15px, calc(var(--u) * 1.5)); }
+.display .pt-say { left: calc(var(--u) * 1.4); }
+.pc.near .pt-say { opacity: 0; }
+.pc.near .pt:not(.on) { opacity: 0.16; pointer-events: none; }
+.pc.near .pc-run { opacity: 0; }
+
+.specs-bar { display: flex; align-items: center; justify-content: flex-end; gap: 14px; height: 46px; margin-top: -74px; margin-bottom: 28px; margin-inline-start: 480px; }
+.specs-bar h2 { font-size: 21px; letter-spacing: -0.02em; white-space: nowrap; color: var(--a-text); }
+.specs-who { color: var(--text-2); font-size: 14px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.specs-bar .grow { display: none; } .specs-bar :is(.btn, .icon-btn) { flex: none; }
+@media (max-width: 1280px) { .specs-who { display: none; } }
+
+/* ── The page ── */
+.rv { display: flex; flex-direction: column; gap: 14px; }
+.rv-view { position: relative; flex: 1; min-height: 0; border-radius: var(--r-lg); overflow: hidden; box-shadow: 0 0 0 1px var(--line), 0 24px 60px rgba(0, 0, 0, 0.4); background: #0b0f18; }
+/* While a part is open, the others are one press away. */
+.rv-tabs { position: absolute; inset-inline-start: 18px; bottom: 18px; display: flex; gap: 8px; animation: rv-in 420ms var(--ease) both; }
+.rv-tabs .on { color: var(--a-ink); background: linear-gradient(calc(135deg * var(--x)), var(--a1), var(--a2)); }
+.rv-more { position: absolute; inset-inline-end: 0; top: 0; bottom: 0; width: clamp(370px, 38%, 480px); padding: clamp(20px, 3.6vh, 34px) clamp(20px, 2.2vw, 32px); display: flex; flex-direction: column; background: rgb(8, 11, 18); animation: rv-in 420ms var(--ease) both; }
+@keyframes rv-in { from { opacity: 0; transform: translateX(calc(40px * var(--x))); } }
+/* The picture melts into the panel instead of ending at a line. */
+.rv-more::before { content: ""; position: absolute; inset-inline-end: 100%; top: 0; bottom: 0; width: 170px; background: linear-gradient(calc(90deg * var(--x)), transparent, rgb(8, 11, 18)); pointer-events: none; }
+.rv-out { position: absolute; inset-inline-end: 14px; top: 14px; }
+.rv-more h2 { font-size: clamp(22px, 2vw, 29px); letter-spacing: -0.02em; line-height: 1.1; padding-inline-end: 44px; text-wrap: balance; }
+.rv-more p { margin-top: 9px; color: var(--text-2); font-size: 15px; line-height: 1.45; text-wrap: pretty; }
+.rv-more dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px 18px; margin: 18px 0 0; }
+.rv-more dt { color: var(--text-2); font-size: 13px; }
+.rv-more dd { margin: 1px 0 0; font: 700 clamp(18px, 1.6vw, 23px)/1.2 var(--display); letter-spacing: -0.02em; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.part-side { position: relative; flex: 1; min-height: 0; min-width: 0; display: flex; margin-top: 18px; }
+@media (max-height: 800px) { .rv-more dl { margin-top: 12px; gap: 8px 16px; } .part-side { margin-top: 12px; } }
+
+.minute { flex: 1; display: flex; flex-direction: column; gap: 10px; min-height: 0; }
+.minute.none { visibility: hidden; }
+.minute-head { display: flex; justify-content: space-between; color: var(--text-2); font-size: 13px; font-weight: 600; padding-inline-end: 48px; }
+.minute-head b { color: var(--text); font-variant-numeric: tabular-nums; }
+.minute-plot { position: relative; flex: 1; min-height: 0; margin-block: 4px 6px; margin-inline: 0 48px; background: linear-gradient(var(--line-2), var(--line-2)) 0 0 / 100% 1px no-repeat, linear-gradient(var(--line), var(--line)) 0 50% / 100% 1px no-repeat, linear-gradient(var(--line-2), var(--line-2)) 0 100% / 100% 1px no-repeat; }
+.minute-plot svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.minute-plot .under { fill: url(#minute-light); }
+.minute-plot stop { stop-color: var(--a1); stop-opacity: 0.8; }
+.minute-plot stop + stop { stop-opacity: 0.08; }
+.minute-plot .line { fill: none; stroke: var(--a2); stroke-width: 3px; vector-effect: non-scaling-stroke; stroke-linejoin: round; stroke-linecap: round; }
+.minute-plot em { position: absolute; inset-inline-start: calc(100% + 14px); top: 0; transform: translateY(-50%); font: 600 12px/1 var(--ui); color: var(--text-3); }
+.minute-plot em:nth-of-type(2) { top: 50%; } .minute-plot em:nth-of-type(3) { top: 100%; }
+.minute-now { position: absolute; inset: 0; pointer-events: none; }
+.minute-now i { position: absolute; inset-inline-end: -7px; top: -7px; width: 14px; height: 14px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 4px color-mix(in oklab, var(--a1) 60%, transparent), 0 0 24px 6px var(--lit); }
+
+.part-drives { flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; justify-content: safe center; gap: clamp(14px, 2.6vh, 26px); }
+.part-drive { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: baseline; gap: 9px 16px; }
+.part-drive b { font: 700 17px/1.2 var(--display); }
+.part-drive small { margin-inline-start: 10px; color: var(--text-2); font: 600 13px/1 var(--ui); }
+.part-drive > span { color: var(--text-2); font-variant-numeric: tabular-nums; }
+.tube { grid-column: 1 / -1; height: 16px; border-radius: var(--pill); overflow: hidden; background: rgba(255, 255, 255, 0.07); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.12), inset 0 3px 6px rgba(0, 0, 0, 0.4); }
+.tube i { display: block; height: 100%; border-radius: inherit; background: linear-gradient(180deg, rgba(255, 255, 255, 0.45), transparent 45%), linear-gradient(calc(90deg * var(--x)), var(--a1), var(--a2)); }
+.part-drive.hot > span { color: var(--warn); }
+.part-drive.hot .tube i { background: linear-gradient(180deg, rgba(255, 255, 255, 0.45), transparent 45%), var(--warn); }
+
+.part-side:has(.part-screens) { container-type: size; }
+.part-screens { flex: 1; min-width: 0; display: flex; align-items: flex-end; align-self: center; justify-content: center; gap: clamp(20px, 2.6vw, 44px); }
+/* As tall as the panel allows, and never wider than its share. */
+.part-screen { flex: 0 1 auto; width: calc(var(--k) * min(52cqw, (100cqh - 58px) * var(--r))); min-width: 0; display: flex; flex-direction: column; gap: 10px; font-size: 13px; color: var(--text-2); white-space: nowrap; }
+.part-screen > span b { display: block; color: var(--text); font-size: 14px; }
+.mon { position: relative; aspect-ratio: var(--r); display: grid; place-items: center; border-radius: var(--r); color: #fff; background: linear-gradient(145deg, #2a3042, #12151f); box-shadow: inset 0 0 0 5px #05060a, 0 0 0 1px rgba(255, 255, 255, 0.24); }
+.main .mon { color: var(--a-ink); background: radial-gradient(120% 130% at 20% 0%, #fff -30%, var(--a2) 26%, var(--a1) 84%); box-shadow: inset 0 0 0 5px #05060a, 0 0 0 1px rgba(255, 255, 255, 0.24), 0 14px 50px -8px var(--lit); }
+.mon b { font: 700 clamp(24px, 2.6vw, 38px)/1 var(--display); letter-spacing: -0.04em; }
+.mon small { font: 700 13px/1 var(--ui); letter-spacing: 0; margin-inline-start: 4px; }
+.part-fix { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; margin-top: clamp(12px, 2.4vh, 24px); font-weight: 650; font-size: 15px; }
+.part-fix .ic { color: var(--warn); }
+.part-fix span { display: block; }

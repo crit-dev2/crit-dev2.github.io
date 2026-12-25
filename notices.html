@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open-source notices · Crit</title>
+<meta name="description" content="The open-source components, icons and fonts inside Crit and their licences.">
+<meta name="theme-color" content="#07080c">
+<link rel="canonical" href="https://crit-dev2.github.io/notices.html">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32">
+<link rel="icon" href="img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script src="site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top" id="top">
+  <a class="brand" href="./"><img src="img/mark.svg" alt="" width="26" height="26">Crit</a>
+  <nav class="nav" aria-label="Pages"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="notices.html">Notices</a><a href="about.html">About</a></nav>
+  <a class="btn small" href="./#download">Download</a>
+</header>
+<main id="main" class="doc">
+<h1>Built on open source</h1>
+<p class="stamp">Crit 2.0.0 · the same licences ship in the <code>licences</code> folder beside Crit.exe</p>
+<p>Crit is written in Rust and stands on the open-source work below. We thank every author. Crit's own code is not open source; its use is governed by the <a href="terms.html">terms of use</a>.</p>
+<h2>Main components</h2>
+<div class="table"><table>
+<tr><th>Component</th><th>What it does here</th><th>Licence</th></tr>
+<tr><td>Rust standard library</td><td>The language's own building blocks</td><td>MIT or Apache 2.0</td></tr>
+<tr><td>Tauri</td><td>The app's window, tray and installer</td><td>MIT or Apache 2.0</td></tr>
+<tr><td>Leptos</td><td>The interface</td><td>MIT · <a href='licences/Leptos-MIT.txt'>licence</a></td></tr>
+<tr><td>webview2-com</td><td>Talking to Windows' web view</td><td>MIT · <a href='licences/webview2-rs-MIT.txt'>licence</a></td></tr>
+<tr><td>windows-rs</td><td>Talking to Windows</td><td>MIT or Apache 2.0</td></tr>
+<tr><td>Serde, serde_json</td><td>Reading and writing settings</td><td>MIT or Apache 2.0</td></tr>
+<tr><td>sysinfo, nvml-wrapper</td><td>Reading processor, memory and graphics load</td><td>MIT; MIT or Apache 2.0</td></tr>
+<tr><td>xcap</td><td>Screenshots</td><td>Apache 2.0</td></tr>
+<tr><td>ureq, rustls</td><td>Secure web reads</td><td>MIT or Apache 2.0; Apache 2.0, ISC or MIT</td></tr>
+<tr><td>notify</td><td>Noticing new games</td><td>CC0 1.0</td></tr>
+</table></div>
+<p>Every crate in the app, with its version, licence and full licence text, is listed in <a href="licences/Rust-crates.txt">Rust crates</a>.</p>
+<h2>Icons and fonts</h2>
+<div class="table"><table>
+<tr><th>Name</th><th>Used in</th><th>Licence</th></tr>
+<tr><td>Lucide icons</td><td>App and website</td><td>ISC · <a href='licences/Lucide-icons-ISC.txt'>licence</a></td></tr>
+<tr><td>Simple Icons (store marks)</td><td>App</td><td>CC0 1.0 · <a href='licences/Simple-Icons-CC0-1.0.txt'>licence</a></td></tr>
+<tr><td>Material Design Icons (Xbox mark)</td><td>App</td><td>Apache 2.0 · <a href='licences/Material-Design-Icons-Apache-2.0.txt'>licence</a></td></tr>
+<tr><td>3D models and textures from Poly Haven</td><td>App and website (crosshair scenes)</td><td>CC0 1.0 · <a href='licences/Poly-Haven-models-CC0-1.0.txt'>licence</a></td></tr>
+<tr><td>Sound recordings from Freesound</td><td>App</td><td>CC0 1.0 · <a href='licences/Sound-recordings-CC0-1.0.txt'>licence</a></td></tr>
+<tr><td>Space Grotesk</td><td>App and website (headings and numbers)</td><td>SIL Open Font License 1.1 · <a href='licences/Space-Grotesk-OFL-1.1.txt'>licence</a></td></tr>
+<tr><td>Manrope</td><td>App and website (text)</td><td>SIL Open Font License 1.1 · <a href='licences/Manrope-OFL-1.1.txt'>licence</a></td></tr>
+<tr><td>Chakra Petch</td><td>App (a font to pick in Customize)</td><td>SIL Open Font License 1.1 · <a href='licences/Chakra-Petch-OFL-1.1.txt'>licence</a></td></tr>
+<tr><td>Cinzel</td><td>App (a font to pick in Customize)</td><td>SIL Open Font License 1.1 · <a href='licences/Cinzel-OFL-1.1.txt'>licence</a></td></tr>
+<tr><td>Nunito</td><td>App (a font to pick in Customize)</td><td>SIL Open Font License 1.1 · <a href='licences/Nunito-OFL-1.1.txt'>licence</a></td></tr>
+<tr><td>Orbitron</td><td>App (a font to pick in Customize)</td><td>SIL Open Font License 1.1 · <a href='licences/Orbitron-OFL-1.1.txt'>licence</a></td></tr>
+<tr><td>Press Start 2P</td><td>App (a font to pick in Customize)</td><td>SIL Open Font License 1.1 · <a href='licences/Press-Start-2P-OFL-1.1.txt'>licence</a></td></tr>
+<tr><td>Russo One</td><td>App (a font to pick in Customize)</td><td>SIL Open Font License 1.1 · <a href='licences/Russo-One-OFL-1.1.txt'>licence</a></td></tr>
+</table></div>
+<h2>Services</h2>
+<p>Steam, the Epic Games Store, Cloudflare's speed test and Amazon's cloud regions are online services the app talks to, not software it includes. Their own terms apply; the <a href="privacy.html">privacy policy</a> says what is sent. Store names and marks belong to their owners and are shown only to say where a game is from.</p>
+
+</main>
+<footer>
+  <div class="wrap">
+    <span>Crit</span>
+    <nav aria-label="Pages"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="notices.html">Open-source notices</a><a href="about.html">About and contact</a></nav>
+  </div>
+</footer>
+</body>
+</html>

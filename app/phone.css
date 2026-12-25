@@ -1,0 +1,64 @@
+/* Phone: Crit's page on the person's phone. */
+.ph { display: grid; grid-template-columns: minmax(260px, 0.8fr) minmax(0, 1.2fr); gap: clamp(28px, 5vw, 76px); align-items: center; max-width: 1080px; width: 100%; margin-inline: auto; }
+.ph-show { display: grid; place-items: center; height: 100%; min-height: 0; container-type: size; }
+.ph-show .ph-face { height: min(100cqh, 600px, 200cqw); }
+.ph-side { display: flex; flex-direction: column; gap: 18px; min-width: 0; max-height: 100%; overflow-y: auto; padding: 4px; }
+.ph-side h2 { font-size: clamp(24px, 2.3vw, 32px); }
+.ph-side p { color: var(--text-2); }
+
+/* The phone itself. Everything on its screen grows with it. */
+.ph-face { position: relative; aspect-ratio: 9 / 18.6; container-type: size; border-radius: 13% / 6.3%; background: #1a1c24; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.24), 0 40px 80px -30px #000, 0 0 90px -30px var(--lit); }
+.ph-screen { position: absolute; inset: 2cqh 2cqh; border-radius: 4.6cqh; overflow: hidden; background: #08090d; direction: ltr; }
+.ph-screen > :first-child:not(.ph-on) { position: absolute; inset: 0 0 auto; width: 100%; height: 56%; border-radius: 0; aspect-ratio: auto; }
+.ph-screen > :first-child:not(.ph-on) img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
+.ph-on { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: flex-end; gap: 1.8cqh; padding: 3cqh; color: #f5f2ed; background: linear-gradient(180deg, rgba(8, 9, 13, 0.3), rgba(8, 9, 13, 0.12) 18%, rgba(8, 9, 13, 0.8) 42%, #08090d 56%); }
+.ph-game { font: 650 3cqh/1.15 var(--display); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ph-fps { font: 700 14cqh/0.8 var(--display); letter-spacing: -0.05em; }
+.ph-fps span { font-size: 2.6cqh; letter-spacing: 0; margin-inline-start: 1cqh; }
+.ph-line { width: calc(100% + 6cqh); height: 6cqh; margin-inline: -3cqh; }
+.ph-line path { fill: none; stroke: var(--a2); stroke-width: 2.4; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+.ph-reads { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.6cqh; }
+.ph-read { display: grid; justify-items: center; gap: 0.7cqh; } .ph-read small { font-size: 1.8cqh; line-height: 1.3; font-weight: 700; color: #a9adb9; }
+.ph-read b { position: relative; width: 11cqh; aspect-ratio: 1; display: grid; place-content: center; font: 650 2.4cqh/1 var(--display); } .ph-read svg { position: absolute; inset: 0; rotate: -90deg; overflow: visible; }
+.ph-read circle { fill: none; stroke: #22252f; stroke-width: 8; stroke-linecap: round; } .ph-read circle + circle { stroke: var(--a2); stroke-dasharray: var(--p) 100; } .ph-read:first-child circle + circle { stroke: var(--a1); }
+.ph-keys { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2cqh; } .ph-keys > * { height: 7.6cqh; border-radius: 2.2cqh; background: #1c1f28; display: grid; place-content: center; } .ph-keys .ic { width: 2.9cqh; height: 2.9cqh; }
+.ph-keys .ph-clip { grid-column: span 2; display: flex; align-items: center; justify-content: center; gap: 1.2cqh; background: var(--grad); color: var(--a-ink); font-weight: 750; font-size: 2.3cqh; white-space: nowrap; }
+
+.ph-off, .ph-ask { display: flex; flex-direction: column; align-items: flex-start; gap: 18px; }
+.ph-off ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; font-size: 16px; font-weight: 600; }
+.ph-off li { display: flex; align-items: center; gap: 14px; }
+.ph-off li .ic { width: 20px; height: 20px; color: var(--a-text); }
+.ph-row { display: flex; flex-wrap: wrap; gap: 10px; }
+.ph-bell { width: 72px; height: 72px; border-radius: var(--r-xl); display: grid; place-items: center; background: var(--grad); color: var(--a-ink); animation: ph-in 420ms var(--ease); }
+.ph-bell .ic { width: 34px; height: 34px; }
+@keyframes ph-in { from { scale: 0.7; opacity: 0; } }
+
+.ph-scan { display: flex; align-items: center; gap: 28px; }
+.ph-scan > div { min-width: 0; display: grid; gap: 10px; }
+.ph-code { flex: none; width: clamp(190px, 18vw, 236px); aspect-ratio: 1; border-radius: var(--r-lg); background: #fff; }
+.ph-code path { fill: #08090d; shape-rendering: crispEdges; }
+.ph-type { margin-top: 6px; font-size: 13px; }
+.ph-by-hand { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; font: 650 17px/1.3 var(--display); user-select: text; }
+.ph-by-hand span { font-size: 24px; letter-spacing: 0.06em; color: var(--a-text); }
+
+.ph-list { padding: 18px 20px; } .ph-list h3 { font-size: 17px; margin-bottom: 6px; }
+.ph-phone { display: flex; align-items: center; gap: 14px; padding-block: 10px; }
+.ph-phone + .ph-phone { border-top: 1px solid var(--line); }
+.ph-phone > div { flex: 1; min-width: 0; } .ph-phone small { display: block; font-size: 13px; color: var(--text-3); }
+.ph-phone.here > .ic, .ph-phone.here small { color: var(--ok); }
+.ph-forget { align-self: flex-start; font-size: 13px; color: var(--text-3); text-decoration: underline; text-underline-offset: 3px; }
+.ph-forget:hover { color: var(--text); }
+
+/* On My PC, the phone leans in from below. */
+.rig-big.tt-smartphone { --tc: #ff5c8a; }
+.rig-big.tt-smartphone .rig-art { background: radial-gradient(90% 90% at 84% 8%, #ff5c8a, transparent 72%), radial-gradient(80% 90% at 8% 0%, #7a3dff, transparent 70%), #1a0d24; }
+.rig-big.tt-smartphone .rig-text { background: linear-gradient(transparent, rgb(var(--c-bg) / 0.96) 34%); }
+.rig-art .ph-face { height: 320px; position: absolute; top: 20px; left: 50%; translate: -50%; rotate: 7deg; transition: transform 500ms var(--ease); }
+.rig-big:hover .rig-art .ph-face { transform: translateY(-8px); }
+
+@media (max-width: 1240px) {
+  .ph-scan { gap: 20px; } .ph-code { width: 180px; }
+  .rig-art .ph-face { height: 270px; }
+}
+
+/* What's new: the same phone, big, with the code beside it. */

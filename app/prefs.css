@@ -1,0 +1,109 @@
+/* Preferences: one part at a time in two columns, what it's about on the left, or everything a search found. */
+
+.prefs { max-width: 1240px; margin-inline: auto; }
+.prefs-top { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin: 6px 0 20px; }
+.prefs-top h1 { font-size: clamp(36px, 3.6vw, 52px); letter-spacing: -0.035em; }
+.prefs-find { display: flex; align-items: center; gap: 10px; height: 44px; padding: 0 14px; width: 300px; max-width: 34%; border-radius: var(--pill); background: rgb(var(--c-panel) / 0.7); box-shadow: inset 0 0 0 1px var(--line-2); color: var(--text-3); }
+.prefs-find:focus-within { box-shadow: inset 0 0 0 1.5px var(--a1); color: var(--text); }
+.prefs-find input { flex: 1; min-width: 0; height: 100%; background: none; border: 0; outline: 0; color: var(--text); font: 550 14px/1 var(--ui); }
+.prefs-find .ic { width: 17px; height: 17px; flex: none; }
+.prefs-nav { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 22px; }
+.prefs-nav button { display: flex; align-items: center; gap: 9px; height: 42px; padding-inline: 16px 18px; border-radius: var(--pill); color: var(--text-2); font-weight: 650; font-size: 14.5px; white-space: nowrap; transition: background 120ms, color 120ms; }
+.prefs-nav button .ic { width: 17px; height: 17px; }
+.prefs-nav button:hover { background: rgb(var(--c-panel) / 0.7); color: var(--text); }
+.prefs-nav button.on { background: var(--grad); color: var(--a-ink); }
+.pref-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--a1); } .on .pref-dot { background: currentColor; }
+
+.prefs-main { animation: w-up 220ms var(--ease) both; }
+.prefs-cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: start; }
+.prefs-list { display: flex; flex-direction: column; padding: 14px 26px; border-radius: var(--r-xl); }
+.prefs-list:not(:has(> :not(.prefs-group))) { display: none; }
+.prefs-group { margin: 12px 0 6px; font-size: 21px; }
+/* The two short groups beside it stand one under the other. */
+.prefs-list.tall { grid-row: span 2; }
+.prefs-list > .row { min-height: 80px; }
+.prefs-list > .row:first-child, .prefs-list > :not(.row, .folder) + .row { border-top: 0; }
+.prefs-list .row-title { font-size: 15.5px; }
+.prefs-list .row-detail { font-size: 13.5px; }
+.prefs-list .btn.sm { height: 38px; padding-inline: 16px; }
+
+
+/* What a search found: one list, easy to read down. */
+.prefs-cols.finding { grid-template-columns: minmax(0, 760px); justify-content: center; gap: 10px; }
+.finding .prefs-group { display: none; }
+.finding .prefs-list { padding-block: 4px; } .finding .prefs-feature { padding-block: 26px; }
+.prefs-none { display: none; flex-direction: column; align-items: center; gap: 6px; padding: 90px 20px; color: var(--text-2); }
+.prefs-none .ic { width: 30px; height: 30px; margin-bottom: 8px; color: var(--text-3); }
+.prefs-none b { font: 650 19px/1.2 var(--display); color: var(--text); }
+.prefs-cols:not(:has(.prefs-list > :not(.prefs-group))) .prefs-none { display: flex; }
+
+/* The left side: something to look at. */
+.prefs-feature { padding: 26px; }
+.look-now { display: flex; flex-direction: column; gap: 22px; height: 100%; }
+.look-head { display: flex; align-items: center; gap: 20px; }
+.look-dots { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; margin-inline: -8px; }
+.look-dots button { display: flex; flex-direction: column; align-items: center; gap: 9px; padding: 12px 2px 10px; border-radius: var(--r-lg); font-size: 13px; font-weight: 650; color: var(--text-2); transition: background 120ms; }
+.look-dots button:hover { background: rgba(255, 255, 255, 0.06); }
+.look-dots i { width: 36px; height: 36px; border-radius: 50%; background: linear-gradient(135deg, var(--x1), var(--x2)); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4); transition: transform 180ms var(--ease); }
+.look-dots button:hover i { transform: scale(1.1); }
+.look-dots .on { color: var(--text); }
+.look-dots .on i { box-shadow: 0 0 0 3px rgb(var(--c-panel)), 0 0 0 5px var(--x1); }
+
+.sample-look { position: relative; flex: 1; min-height: 210px; border-radius: var(--r-lg); overflow: hidden; background: rgb(var(--c-bg)); box-shadow: inset 0 0 0 1px var(--line-2); }
+.mini-back { position: absolute; inset: 0; } .mini-back > * { width: 100%; height: 100%; object-fit: cover; border-radius: 0; aspect-ratio: auto; }
+.mini-back::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgb(var(--c-bg)) 6%, rgb(var(--c-bg) / 0.1) 80%), linear-gradient(calc(90deg * var(--x)), rgb(var(--c-bg) / 0.8), transparent 60%), radial-gradient(60% 80% at 100% 0, color-mix(in oklab, var(--a1) 40%, transparent), transparent); }
+.mini-rail { position: absolute; inset-block: 0; inset-inline-start: 0; width: 38px; display: flex; flex-direction: column; align-items: center; gap: 13px; padding-top: 14px; background: rgb(var(--c-bg) / 0.6); }
+.mini-rail i { width: 18px; height: 11px; border-radius: var(--pill); background: rgba(255, 255, 255, 0.2); } .mini-rail .on { background: var(--grad); }
+.mini-in { position: absolute; z-index: 1; inset-inline: 56px 0; bottom: 16px; }
+.mini-in > b { display: block; font: 700 25px/1.1 var(--display); letter-spacing: -0.03em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mini-play { display: inline-flex; align-items: center; gap: 6px; height: 27px; margin: 9px 0 14px; padding-inline: 11px 15px; border-radius: var(--pill); background: var(--grad); color: var(--a-ink); font-size: 12.5px; font-weight: 750; }
+.mini-play .ic { width: 12px; height: 12px; }
+.mini-row { display: flex; gap: 8px; } .mini-row > * { position: relative; inset: auto; flex: none; width: 72px; height: 108px; border-radius: var(--r-sm); }
+
+.lib-card { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 22px; height: 100%; align-content: space-between; }
+.lib-count { display: flex; align-items: baseline; gap: 12px; }
+.lib-count b { font: 700 76px/0.9 var(--display); letter-spacing: -0.05em; }
+.lib-count span { font-size: 16px; color: var(--text-2); }
+.lib-card > .btn { grid-column: 1 / -1; justify-self: start; }
+.lib-stores { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.lib-store { display: flex; align-items: center; gap: 11px; height: 54px; padding: 0 16px; border-radius: var(--r-lg); background: rgba(255, 255, 255, 0.06); font-size: 15px; font-weight: 650; }
+.lib-store:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.lib-store svg { width: 19px; height: 19px; }
+.lib-store b { margin-inline-start: auto; font: 650 19px/1 var(--display); font-variant-numeric: tabular-nums; }
+
+.prefs-tip { display: flex; gap: 10px; margin: 6px 0 14px; color: var(--text-2); font-size: 13.5px; line-height: 1.5; }
+.prefs-tip .ic { flex: none; width: 17px; height: 17px; margin-top: 2px; color: var(--a-text); }
+.key-list div { display: flex; align-items: center; justify-content: space-between; min-height: 60px; font-size: 15.5px; font-weight: 650; }
+.key-list div + div { border-top: 1px solid var(--line); }
+.key-list div span { display: flex; gap: 5px; } .key-list kbd { font-size: 13px; padding: 7px 9px; }
+.prefs .key-field { height: 44px; min-width: 150px; border-radius: var(--r-lg); }
+.prefs .key-field kbd { font-size: 13px; padding: 7px 9px; color: var(--text); }
+
+.safe-card { display: grid; justify-items: start; gap: 18px; margin-bottom: 14px; padding: 24px; border-radius: var(--r-lg); background: linear-gradient(140deg, color-mix(in oklab, var(--ok) 26%, rgb(var(--c-pop))), rgb(var(--c-pop)) 72%); }
+.safe-card h3 { margin: 0 0 8px; font-size: 24px; }
+.safe-card p { margin: 0; font-size: 14.5px; line-height: 1.5; color: var(--text-2); }
+.safe-ic { display: grid; place-items: center; width: 54px; height: 54px; border-radius: 50%; color: #04160d; background: var(--ok); }
+.safe-ic .ic { width: 26px; height: 26px; stroke-width: 2.2; }
+
+.prefs-feature:has(> .about-card) { padding: 0; }
+.about-card { position: relative; isolation: isolate; overflow: hidden; display: flex; align-items: flex-end; gap: 18px; flex-wrap: wrap; align-content: flex-end; height: 100%; min-height: 330px; padding: 28px; border-radius: inherit; color: #fff; }
+.about-card > img { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 58%; }
+.about-card::before { content: ""; position: absolute; z-index: -1; inset: 0; background: linear-gradient(0deg, rgba(5, 6, 10, 0.86), rgba(5, 6, 10, 0) 70%); }
+.about-card .mark { color: #fff; flex: none; }
+.about-card > div { flex: 1; font-size: 14px; color: rgba(255, 255, 255, 0.86); }
+.about-name { font: 700 32px/1.1 var(--display); letter-spacing: -0.03em; margin-bottom: 4px; color: #fff; }
+.about-card .btn { background: rgba(10, 11, 16, 0.72); color: #fff; }
+
+@media (max-width: 1240px) {
+  .prefs-list { padding-inline: 20px; } .prefs-feature { padding: 20px; }
+  .prefs-nav button { padding-inline: 12px 14px; font-size: 14px; height: 40px; }
+  .look-dots span { display: none; } .look-dots i { width: 32px; height: 32px; }
+  /* Several choices go under their words when both don't fit. */
+  .prefs-list > .row:has(.seg) { flex-wrap: wrap; gap: 10px 20px; } .prefs-list > .row:has(.seg) .row-text { flex: 1 1 210px; }
+  .lib-card { gap: 16px; } .lib-count b { font-size: 58px; }
+}
+
+/* Where the search sent you. */
+.row { scroll-margin-block: 90px; }
+.row.found { animation: found 2600ms var(--ease) both; border-radius: var(--r); outline: 1.5px solid transparent; outline-offset: 7px; }
+@keyframes found { 0%, 60% { outline-color: var(--a2); } }

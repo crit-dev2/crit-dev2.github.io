@@ -1,0 +1,77 @@
+/* ── Setup window ───────────────────────────────────────────────────
+   Words and buttons on a plain dark side, and a poster beside them: the person's own games, or Crit's mark. */
+
+html.setup-window, html.setup-window body { overflow: hidden; }
+.setup { position: relative; height: 100vh; overflow: hidden; isolation: isolate; background: #0d0b0f; color: #fff; display: grid; grid-template-columns: 444px 1fr; }
+.setup-bar { position: absolute; z-index: 3; inset: 0 0 auto; height: 44px; display: flex; align-items: center; justify-content: flex-end; }
+.setup-bar .win-ctl { background: rgba(13, 11, 15, 0.55); border-end-start-radius: 14px; }
+.setup-bar .win-ctl button { height: 40px; color: #fff; }
+
+/* The words */
+.setup-side { position: relative; z-index: 1; display: flex; flex-direction: column; padding: 32px 24px 26px 44px; padding-inline: 44px 24px; }
+.setup-brand { display: flex; align-items: center; gap: 12px; font: 700 22px/1 var(--display); letter-spacing: -0.02em; }
+.setup-brand .mark { color: #ff5a30; }
+.setup-brand small { font: 600 13px/1 var(--ui); letter-spacing: 0; color: rgba(255, 255, 255, 0.55); padding-top: 5px; }
+.setup-step { margin-block: auto; animation: w-up 320ms var(--ease) both; }
+.setup-step h1 { font: 700 45px/1.03 var(--display); letter-spacing: -0.035em; text-wrap: balance; margin: 0; }
+.setup-step .setup-count { font-size: 108px; line-height: 0.9; font-variant-numeric: tabular-nums; }
+.setup-count small { font-size: 44px; margin-inline-start: 4px; color: #ff7a45; }
+.setup-lead { color: rgba(255, 255, 255, 0.76); font-size: 16px; line-height: 1.5; margin: 16px 0 26px; max-width: 40ch; text-wrap: pretty; }
+.setup-go { height: 56px; padding: 0 34px; font-size: 17px; white-space: nowrap; }
+.setup-go .ic { width: 20px; height: 20px; }
+.setup-row { display: flex; gap: 12px; }
+.setup-row .setup-go { padding: 0 26px; }
+.setup-remove:hover { background: var(--bad); color: #fff; }
+.setup-track { max-width: 330px; height: 8px; border-radius: 4px; background: rgba(255, 255, 255, 0.12); overflow: hidden; }
+.setup-track i { display: block; height: 100%; border-radius: 4px; background: linear-gradient(90deg, #ff4a2b, #ffb347); transform-origin: 0 50%; transition: transform 420ms var(--ease); }
+[dir="rtl"] .setup-track i { transform-origin: 100% 50%; }
+.setup-warn { display: flex; align-items: flex-start; gap: 8px; margin: 16px 0 0; font-size: 13.5px; line-height: 1.4; color: #ffd27a; }
+.setup-warn .ic { width: 16px; height: 16px; flex: none; margin-top: 1px; }
+.setup-foot { position: absolute; inset-inline: 32px 12px; bottom: 18px; display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 13px; color: rgba(255, 255, 255, 0.62); }
+.setup-terms { margin: 16px 0 0; font-size: 13px; color: rgba(255, 255, 255, 0.62); }
+.setup-terms .link { font-size: inherit; padding: 0; display: inline; color: #fff; }
+.setup-more { display: flex; align-items: center; gap: 8px; height: 36px; padding: 0 12px; border-radius: var(--pill); font-size: 13.5px; font-weight: 650; color: #fff; white-space: nowrap; }
+.setup-more:hover, .setup-more[aria-expanded="true"] { background: rgba(255, 255, 255, 0.12); }
+.setup-more .ic { width: 16px; height: 16px; }
+.setup-options { position: absolute; z-index: 4; inset-inline-start: 32px; bottom: 18px; width: 392px; padding: 6px 18px 18px; border-radius: 20px; background: #1b181f; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.12), 0 18px 50px rgba(0, 0, 0, 0.6); transform-origin: var(--start) 100%; animation: setup-open 200ms var(--ease) both; }
+@keyframes setup-open { from { opacity: 0; transform: scale(0.94) translateY(8px); } }
+.setup-option { display: flex; align-items: center; gap: 16px; width: 100%; padding: 14px 0; text-align: start; }
+.setup-options .setup-option + .setup-option { border-top: 1px solid rgba(255, 255, 255, 0.1); }
+.setup-option .grow { min-width: 0; }
+.setup-option b { display: block; font-weight: 650; font-size: 14.5px; }
+.setup-option .grow > span { display: block; font-size: 13px; color: rgba(255, 255, 255, 0.66); margin-top: 3px; line-height: 1.4; }
+.setup-options .grow > span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.setup-step > .setup-option { margin: -8px 0 22px; padding: 14px 0; border-block: 1px solid rgba(255, 255, 255, 0.12); }
+.setup-shut { width: 100%; margin-top: 4px; }
+
+/* The poster: Crit's own color, cut at a slant like the mark's strokes */
+.setup-poster { position: relative; overflow: hidden; margin-inline-start: -70px; clip-path: polygon(118px 0, 100% 0, 100% 100%, 0 100%); background: linear-gradient(150deg, #ff4424, #ff7a35 58%, #ffb347); }
+[dir="rtl"] .setup-poster { clip-path: polygon(0 0, calc(100% - 118px) 0, 100% 100%, 0 100%); }
+.setup-aim { position: absolute; left: 54%; top: 51%; width: 400px; height: 400px; margin: -200px; color: #fff; }
+.setup-aim .mark { overflow: visible; color: inherit; }
+.setup-aim .mark path { transform: translate(calc(var(--x) * var(--away)), calc(var(--y) * var(--away))); transition: transform 520ms var(--ease); }
+.setup-aim .mark path:nth-child(1) { --x: 16px; --y: -18px; }
+.setup-aim .mark path:nth-child(2) { --x: -18px; --y: -14px; }
+.setup-aim .mark path:nth-child(3) { --x: -17px; --y: 18px; }
+.setup-aim .mark path:nth-child(4) { --x: 18px; --y: 14px; }
+.setup[data-stage="done"] .setup-aim .mark path { transition-duration: 160ms; transition-timing-function: cubic-bezier(0.6, 0, 0.9, 0.4); }
+.setup[data-stage="done"] .setup-aim .mark { animation: setup-land 460ms 150ms var(--ease) both; }
+/* The app's dock and the welcome land their marks with this too. */
+@keyframes setup-land { 0% { transform: none; } 22% { transform: scale(1.12) rotate(-5deg); } 100% { transform: none; } }
+
+/* The person's own games: a wall that lights up as Crit goes in */
+.setup-wall { position: absolute; inset: -14% -12% -14% 2%; display: flex; gap: 14px; transform: rotate(9deg); }
+[dir="rtl"] .setup-wall { inset: -14% 2% -14% -12%; transform: rotate(-9deg); }
+.setup-col { flex: 1; display: flex; flex-direction: column; gap: 14px; animation: setup-drift 38s ease-in-out infinite alternate; }
+.setup-col:nth-child(2) { margin-top: -96px; animation-direction: alternate-reverse; }
+.setup-col:nth-child(3) { margin-top: -34px; }
+@keyframes setup-drift { from { transform: translateY(16px); } to { transform: translateY(-58px); } }
+.setup-col span { flex: none; aspect-ratio: 2 / 3; border-radius: 14px; overflow: hidden; background: rgba(0, 0, 0, 0.25); animation: setup-deal 520ms calc(var(--i) * 45ms) var(--ease) both; }
+@keyframes setup-deal { from { opacity: 0; transform: translateY(46px); } }
+.setup-col img { display: block; width: 100%; height: 100%; object-fit: cover; transition: opacity 420ms ease, transform 520ms var(--ease); }
+.setup[data-stage="working"] .setup-col span:not(.lit) img { opacity: 0.16; transform: scale(1.06); }
+
+@media (prefers-reduced-motion: reduce) {
+  .setup-col, .setup-col span, .setup-step, .setup-options { animation: none; }
+  .setup-aim .mark, .setup-aim .mark path, .setup-col img, .setup-track i { transition: none !important; animation: none !important; }
+}

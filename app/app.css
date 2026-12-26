@@ -87,7 +87,6 @@
 [data-density="compact"] .card-title { font-size: 13px; }
 [data-density="compact"] .panel { padding: 16px; }
 [data-density="compact"] .row { padding-block: 10px; }
-[data-density="compact"] .gauge-ring { width: 84px; height: 84px; }
 
 [data-motion="reduced"] *, [data-motion="reduced"] *::before, [data-motion="reduced"] *::after {
   animation-duration: 1ms !important; animation-delay: 0ms !important; animation-iteration-count: 1 !important; transition-duration: 1ms !important; transition-delay: 0ms !important; scroll-behavior: auto !important;
@@ -310,7 +309,7 @@ img[data-broken] { visibility: hidden; }
 .icon-btn.glass:hover:not(:disabled) { background: rgba(255, 255, 255, 0.22); }
 .icon-btn.on { color: var(--a2); }
 .icon-btn.on .ic { fill: currentColor; fill-opacity: 0.25; } .icon-btn.on .i-heart { fill-opacity: 1; }
-:is(.icon-btn, .tb-icon, .chip, .tab, .tool-tile, .news-tile, .seg button, .dropdown-btn, .list-tab):active:not(:disabled) { transform: scale(0.98); }
+:is(.icon-btn, .tb-icon, .chip, .tab, .news-tile, .seg button, .dropdown-btn, .list-tab):active:not(:disabled) { transform: scale(0.98); }
 .tb-icon { transition: background 120ms var(--ease), color 120ms var(--ease), transform 120ms var(--ease); }
 
 .link { display: inline-flex; align-items: center; gap: 4px; color: var(--text-2); font-weight: 650; font-size: 13px; padding: 4px 2px; border-radius: var(--r-sm); }

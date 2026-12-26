@@ -50,15 +50,9 @@
 .ph-forget:hover { color: var(--text); }
 
 /* On My PC, the phone leans in from below. */
-.rig-big.tt-smartphone { --tc: #ff5c8a; }
-.rig-big.tt-smartphone .rig-art { background: radial-gradient(90% 90% at 84% 8%, #ff5c8a, transparent 72%), radial-gradient(80% 90% at 8% 0%, #7a3dff, transparent 70%), #1a0d24; }
-.rig-big.tt-smartphone .rig-text { background: linear-gradient(transparent, rgb(var(--c-bg) / 0.96) 34%); }
-.rig-art .ph-face { height: 320px; position: absolute; top: 20px; left: 50%; translate: -50%; rotate: 7deg; transition: transform 500ms var(--ease); }
-.rig-big:hover .rig-art .ph-face { transform: translateY(-8px); }
 
 @media (max-width: 1240px) {
   .ph-scan { gap: 20px; } .ph-code { width: 180px; }
-  .rig-art .ph-face { height: 270px; }
 }
 
 /* What's new: the same phone, big, with the code beside it. */

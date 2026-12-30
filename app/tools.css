@@ -172,7 +172,7 @@
 /* ── Stats overlay ── */
 .hud-stage { position: relative; height: clamp(270px, 42vh, 420px); border-radius: var(--r-lg); margin-bottom: 16px; overflow: hidden; background: url("scenes/night.webp") 50% 60% / cover; box-shadow: 0 24px 60px -30px #000; }
 .hud-stage .art, .hud-stage .art > img { position: absolute; inset: 0; width: 100%; height: 100%; border-radius: 0; object-fit: cover; object-position: 50% 25%; }
-.hud-stage::after { content: attr(data-hint); position: absolute; inset: 0; z-index: 1; display: flex; align-items: flex-end; justify-content: center; padding-bottom: 16px; pointer-events: none; color: rgba(255, 255, 255, 0.92); font-size: 13px; font-weight: 700; text-shadow: 0 1px 6px #000; background: linear-gradient(180deg, rgba(4, 6, 12, 0.28), rgba(4, 6, 12, 0.12) 45%, rgba(4, 6, 12, 0.78)); }
+.hud-stage::after { content: attr(data-hint); unicode-bidi: plaintext; position: absolute; inset: 0; z-index: 1; display: flex; align-items: flex-end; justify-content: center; padding-bottom: 16px; pointer-events: none; color: rgba(255, 255, 255, 0.92); font-size: 13px; font-weight: 700; text-shadow: 0 1px 6px #000; background: linear-gradient(180deg, rgba(4, 6, 12, 0.28), rgba(4, 6, 12, 0.12) 45%, rgba(4, 6, 12, 0.78)); }
 .hud-spot { z-index: 2; pointer-events: none; }
 /* The hint moves over for a tall overlay. */
 .hud-stage:has(:is(.c-tl, .c-bl) > :is(.stack, .hud-card))::after { padding-inline-start: 38%; }
@@ -180,8 +180,6 @@
 .hud-cols .ticks { gap: 8px; }
 .hud-cols .tick { padding-block: 7px; padding-inline: 8px 12px; gap: 8px; font-size: 13px; }
 .hud-stage::after { text-align: center; }
-.hud-spot.c-tl, .hud-spot.c-tr { top: 14px; } .hud-spot.c-bl, .hud-spot.c-br { bottom: 14px; }
-.hud-spot.c-tl, .hud-spot.c-bl { inset-inline-start: 14px; } .hud-spot.c-tr, .hud-spot.c-br { inset-inline-end: 14px; }
 .corners { position: absolute; inset: 0; }
 .corner { position: absolute; width: 26%; height: 40%; display: grid; place-items: center; border-radius: var(--r); }
 .corner span { padding: 7px 13px; border-radius: var(--pill); background: rgba(5, 8, 14, 0.72); color: #fff; font-size: 13px; font-weight: 700; opacity: 0; transition: opacity 140ms var(--ease); }
@@ -191,7 +189,7 @@
 .corner.c-tl { inset-inline-start: 0; top: 0; } .corner.c-t { inset-inline-start: 37%; top: 0; } .corner.c-tr { inset-inline-end: 0; top: 0; } .corner.c-bl { inset-inline-start: 0; bottom: 0; } .corner.c-br { inset-inline-end: 0; bottom: 0; }
 .hud-spot { width: max-content; transform: scale(var(--fit, 1)); transform-origin: top left; }
 .hud-spot.c-tr { transform-origin: top right; } .hud-spot.c-bl { transform-origin: bottom left; } .hud-spot.c-br { transform-origin: bottom right; } .hud-spot.c-t { width: auto; transform-origin: top; }
-[dir="rtl"] .hud-spot.c-tl { transform-origin: top right; } [dir="rtl"] .hud-spot.c-tr { transform-origin: top left; } [dir="rtl"] .hud-spot.c-bl { transform-origin: bottom right; } [dir="rtl"] .hud-spot.c-br { transform-origin: bottom left; }
+.hud-sets { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; } .hud-sets .btn { height: 38px; padding-inline: 15px; font-size: 13.5px; }
 /* What it looks like stays in view on one side while the choices on the other side change it. */
 .hud-cols { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(330px, 1fr); gap: 16px; align-items: start; }
 .hud-left { position: sticky; top: 0; }

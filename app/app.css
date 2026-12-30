@@ -608,8 +608,8 @@ input:focus-visible + .check { outline: 2px solid var(--a2); outline-offset: 2px
 .spec .btn { margin-top: 12px; }
 
 .hud-spot { position: absolute; display: flex; }
-.hud-spot.c-tl { top: 8px; inset-inline-start: 8px; } .hud-spot.c-tr { top: 8px; inset-inline-end: 8px; } .hud-spot.c-t { top: 0; inset-inline-start: 0; inset-inline-end: 0; justify-content: center; }
-.hud-spot.c-bl { bottom: 8px; inset-inline-start: 8px; } .hud-spot.c-br { bottom: 8px; inset-inline-end: 8px; }
+.hud-spot.c-tl { top: 0; inset-inline-start: 0; } .hud-spot.c-tr { top: 0; inset-inline-end: 0; } .hud-spot.c-t { top: 0; inset-inline-start: 0; inset-inline-end: 0; justify-content: center; }
+.hud-spot.c-bl { bottom: 0; inset-inline-start: 0; } .hud-spot.c-br { bottom: 0; inset-inline-end: 0; }
 .ticks { margin-bottom: 16px; display: flex; flex-wrap: wrap; gap: 10px; }
 .tick { position: relative; display: flex; align-items: center; gap: 10px; padding-block: 9px; padding-inline: 10px 14px; border-radius: var(--pill); background: var(--bg-1); border: 1px solid var(--line); cursor: pointer; font-weight: 650; }
 .tick:has(:checked) { background: var(--a-soft); border-color: var(--a-line); }

@@ -900,7 +900,7 @@ function __wbg_get_imports() {
             const ret = result;
             return ret;
         },
-        __wbg_invoke_5805e316909174b3: function() { return handleError(function (arg0, arg1, arg2) {
+        __wbg_invoke_fa5fb8e65549100d: function() { return handleError(function (arg0, arg1, arg2) {
             const ret = window.__TAURI__.core.invoke(getStringFromWasm0(arg0, arg1), arg2);
             return ret;
         }, arguments); },
@@ -946,7 +946,7 @@ function __wbg_get_imports() {
             const ret = arg0.length;
             return ret;
         },
-        __wbg_listen_b584e37b1bbe308b: function() { return handleError(function (arg0, arg1, arg2) {
+        __wbg_listen_ffdaf56103eeaf0e: function() { return handleError(function (arg0, arg1, arg2) {
             const ret = window.__TAURI__.event.listen(getStringFromWasm0(arg0, arg1), arg2);
             return ret;
         }, arguments); },
@@ -1732,12 +1732,12 @@ function __wbg_get_imports() {
             return ret;
         },
         __wbindgen_generic_0000000000000002: function(arg0, arg1) {
-            // Cast intrinsic for `Closure(Closure { owned: true, function: Function { arguments: [Externref], shim_idx: 2348, ret: Unit, inner_ret: Some(Unit) }, mutable: true }) -> Externref`.
+            // Cast intrinsic for `Closure(Closure { owned: true, function: Function { arguments: [Externref], shim_idx: 2383, ret: Unit, inner_ret: Some(Unit) }, mutable: true }) -> Externref`.
             const ret = makeMutClosure(arg0, arg1, wasm_bindgen_6657f9442cf5e465___convert__closures_____invoke___wasm_bindgen_6657f9442cf5e465___JsValue______true__1_);
             return ret;
         },
         __wbindgen_generic_0000000000000003: function(arg0, arg1) {
-            // Cast intrinsic for `Closure(Closure { owned: true, function: Function { arguments: [Externref], shim_idx: 2448, ret: Result(Unit), inner_ret: Some(Result(Unit)) }, mutable: true }) -> Externref`.
+            // Cast intrinsic for `Closure(Closure { owned: true, function: Function { arguments: [Externref], shim_idx: 2482, ret: Result(Unit), inner_ret: Some(Result(Unit)) }, mutable: true }) -> Externref`.
             const ret = makeMutClosure(arg0, arg1, wasm_bindgen_6657f9442cf5e465___convert__closures_____invoke___wasm_bindgen_6657f9442cf5e465___JsValue__core_7d5f0a2ba6a62c33___result__Result_____wasm_bindgen_6657f9442cf5e465___JsError___true_);
             return ret;
         },
@@ -1747,7 +1747,7 @@ function __wbg_get_imports() {
             return ret;
         },
         __wbindgen_generic_0000000000000005: function(arg0, arg1) {
-            // Cast intrinsic for `Closure(Closure { owned: true, function: Function { arguments: [NamedExternref("Event")], shim_idx: 2348, ret: Unit, inner_ret: Some(Unit) }, mutable: true }) -> Externref`.
+            // Cast intrinsic for `Closure(Closure { owned: true, function: Function { arguments: [NamedExternref("Event")], shim_idx: 2383, ret: Unit, inner_ret: Some(Unit) }, mutable: true }) -> Externref`.
             const ret = makeMutClosure(arg0, arg1, wasm_bindgen_6657f9442cf5e465___convert__closures_____invoke___wasm_bindgen_6657f9442cf5e465___JsValue______true__1__15);
             return ret;
         },
@@ -1757,7 +1757,7 @@ function __wbg_get_imports() {
             return ret;
         },
         __wbindgen_generic_0000000000000007: function(arg0, arg1) {
-            // Cast intrinsic for `Closure(Closure { owned: true, function: Function { arguments: [], shim_idx: 2312, ret: Unit, inner_ret: Some(Unit) }, mutable: false }) -> Externref`.
+            // Cast intrinsic for `Closure(Closure { owned: true, function: Function { arguments: [], shim_idx: 2347, ret: Unit, inner_ret: Some(Unit) }, mutable: false }) -> Externref`.
             const ret = makeClosure(arg0, arg1, wasm_bindgen_6657f9442cf5e465___convert__closures_____invoke_______true__1_);
             return ret;
         },
@@ -1787,7 +1787,7 @@ function __wbg_get_imports() {
     };
     return {
         __proto__: null,
-        "./ag-ui_bg.js": import0,
+        "./crit-ui_bg.js": import0,
     };
 }
 
@@ -2195,7 +2195,7 @@ async function __wbg_init_once(module_or_path) {
     }
 
     if (module_or_path === undefined) {
-        module_or_path = new URL('ag-ui_bg.wasm', import.meta.url);
+        module_or_path = new URL('crit-ui_bg.wasm', import.meta.url);
     }
     const imports = __wbg_get_imports();
 

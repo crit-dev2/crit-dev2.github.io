@@ -120,33 +120,34 @@
 }
 
 /* The stats overlay's preview, the same as what's painted over games */
-.hud-face { --k: 1; display: flex; align-items: center; gap: calc(16px * var(--k)); box-sizing: border-box; width: max-content; height: calc(28px * var(--k)); padding: 0 calc(12px * var(--k)); border-radius: calc(9px * var(--k)); font-family: var(--ui); line-height: 1; white-space: nowrap; font-variant-numeric: tabular-nums; color: #fff; text-shadow: 0 1px 0 rgba(0, 0, 0, 0.7);
-  background: linear-gradient(rgba(22, 23, 31, var(--o)), rgba(9, 10, 13, var(--o))); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2), inset 0 0 0 1px rgba(255, 255, 255, 0.07); }
+.hud-face { --k: 1; display: flex; align-items: center; gap: calc(16px * var(--k)); box-sizing: border-box; width: max-content; height: calc(28px * var(--k)); padding: 0 calc(12px * var(--k)); border-radius: calc(9px * var(--k)); font-family: var(--ui); line-height: 1; white-space: nowrap; font-variant-numeric: tabular-nums; color: #fff; text-shadow: 0 1px 0 rgba(0, 0, 0, 0.7), 0 0 3px rgba(0, 0, 0, 0.7);
+  background: linear-gradient(rgba(22, 23, 31, var(--o)), rgba(9, 10, 13, var(--o))); box-shadow: inset 0 0 0 1px rgb(255 255 255 / calc(0.1 * var(--rim))); }
 .hud-face:empty { display: none; }
 .hud-face.s { --k: 0.85; }
 .hud-face.l { --k: 1.25; }
-.hud-face.top { border-radius: 0 0 calc(9px * var(--k)) calc(9px * var(--k)); }
+.hud-face, .hud-card { --in: calc(11px * var(--k)); --rim: min(1, var(--o) * 5); } .hud-card { --in: calc(14px * var(--k)); }
+:is(.hud-face, .hud-card).top { border-radius: 0 0 var(--in) var(--in); } :is(.hud-face, .hud-card).tl { border-radius: 0 0 var(--in) 0; } :is(.hud-face, .hud-card).tr { border-radius: 0 0 0 var(--in); } :is(.hud-face, .hud-card).bl { border-radius: 0 var(--in) 0 0; } :is(.hud-face, .hud-card).br { border-radius: var(--in) 0 0 0; }
 .hud-face.stack { flex-direction: column; align-items: stretch; gap: 0; height: auto; padding: calc(4px * var(--k)) calc(12px * var(--k)); }
 .hud-cell { display: flex; align-items: center; justify-content: space-between; gap: calc(5px * var(--k)); height: calc(28px * var(--k)); }
 .hud-face.stack .hud-cell { gap: calc(19px * var(--k)); }
-.hud-cell > span { font-size: calc(9.5px * var(--k)); font-weight: 700; opacity: 0.58; }
+.hud-cell > span { font-size: calc(9.5px * var(--k)); font-weight: 700; opacity: 0.76; }
 .hud-val { position: relative; display: flex; gap: calc(5px * var(--k)); font-size: calc(12.5px * var(--k)); }
 .hud-val b { font-weight: 700; }
 .hud-val b.hot { color: var(--warn); }
 .hud-cell.fps .hud-val { font-size: calc(16px * var(--k)); }
-.hud-cell.fps b { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; text-shadow: none; }
+.hud-cell.fps b:not(.hot) { filter: drop-shadow(0 0 2px rgba(0, 0, 0, 0.8)); background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; text-shadow: none; }
 .hud-line { position: absolute; inset-inline-start: 0; inset-inline-end: 0; bottom: calc(-5px * var(--k)); height: 2px; border-radius: 2px; overflow: hidden; background: rgba(255, 255, 255, 0.16); }
 .hud-line > i { display: block; height: 100%; border-radius: 2px; background: var(--grad); transform-origin: var(--start); }
 
-/* The overlay as a card: the same measures `ag_core::paint::card` uses. */
-.hud-card { --k: 1; box-sizing: border-box; width: calc(212px * var(--k)); padding: 0 calc(14px * var(--k)) calc(9px * var(--k)); border-radius: calc(13px * var(--k)); font: 700 calc(12px * var(--k))/1 "Segoe UI Variable", "Segoe UI", var(--text-font, sans-serif); color: #fff; background: linear-gradient(rgb(22 23 31 / var(--o)), rgb(9 10 13 / var(--o))); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.09); text-shadow: 0 1px 0 rgba(0, 0, 0, 0.6); font-variant-numeric: tabular-nums; animation: hc-in 320ms var(--ease) both; }
+/* The overlay as a card: the same measures `crit_core::paint::card` uses. */
+.hud-card { --k: 1; box-sizing: border-box; width: calc(212px * var(--k)); padding: 0 calc(14px * var(--k)) calc(9px * var(--k)); border-radius: calc(13px * var(--k)); font: 700 calc(12px * var(--k))/1 "Segoe UI Variable", "Segoe UI", var(--text-font, sans-serif); color: #fff; background: linear-gradient(rgb(22 23 31 / var(--o)), rgb(9 10 13 / var(--o))); box-shadow: inset 0 0 0 1px rgb(255 255 255 / calc(0.1 * var(--rim))); text-shadow: 0 1px 0 rgba(0, 0, 0, 0.6), 0 0 3px rgba(0, 0, 0, 0.6); font-variant-numeric: tabular-nums; animation: hc-in 320ms var(--ease) both; }
 .hud-card.s { --k: 0.85; } .hud-card.l { --k: 1.25; }
 @keyframes hc-in { from { opacity: 0; transform: scale(0.96); } }
-.hc-top { display: flex; align-items: last baseline; gap: calc(5px * var(--k)); height: calc(46px * var(--k)); padding-top: calc(8px * var(--k)); box-sizing: border-box; } .hc-top > span { font-size: calc(10.5px * var(--k)); opacity: 0.62; }
+.hc-top { display: flex; align-items: last baseline; gap: calc(5px * var(--k)); height: calc(46px * var(--k)); padding-top: calc(8px * var(--k)); box-sizing: border-box; } .hc-top > span { font-size: calc(10.5px * var(--k)); opacity: 0.78; }
 .hc-fps { font-size: calc(33px * var(--k)); letter-spacing: -0.02em; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; text-shadow: none; }
-.hc-low { margin-inline-start: auto; display: grid; justify-items: end; gap: calc(4px * var(--k)); } .hc-low span { font-size: calc(8.5px * var(--k)); opacity: 0.55; } .hc-low b { font-size: calc(15px * var(--k)); }
+.hc-low { margin-inline-start: auto; display: grid; justify-items: end; gap: calc(4px * var(--k)); } .hc-low span { font-size: calc(8.5px * var(--k)); opacity: 0.74; } .hc-low b { font-size: calc(15px * var(--k)); }
 .hc-line { display: block; width: 100%; height: calc(30px * var(--k)); margin-bottom: calc(10px * var(--k)); overflow: visible; border-bottom: 1px solid rgba(255, 255, 255, 0.12); }
 .hud-card > .hc-row:first-child { margin-top: calc(9px * var(--k)); }
-.hc-row { display: flex; align-items: center; height: calc(21px * var(--k)); } .hc-row > span { width: calc(38px * var(--k)); font-size: calc(9.5px * var(--k)); opacity: 0.58; } .hc-row > div { margin-inline-start: auto; display: flex; gap: calc(6px * var(--k)); } .hc-row .hot { color: var(--warn); }
+.hc-row { display: flex; align-items: center; height: calc(21px * var(--k)); } .hc-row > span { width: calc(38px * var(--k)); font-size: calc(9.5px * var(--k)); opacity: 0.76; } .hc-row > div { margin-inline-start: auto; display: flex; gap: calc(6px * var(--k)); } .hc-row .hot { color: var(--warn); }
 .hc-bar { width: calc(74px * var(--k)); height: calc(4px * var(--k)); border-radius: 9px; background: rgba(255, 255, 255, 0.14); overflow: hidden; } .hc-bar.none { visibility: hidden; } .hc-bar i { display: block; height: 100%; border-radius: 9px; background: var(--grad); transform-origin: 0 50%; transition: transform 700ms var(--ease); }
 .hc-foot { display: flex; justify-content: space-between; padding: calc(7px * var(--k)) 0 calc(3px * var(--k)); font-size: calc(11px * var(--k)); opacity: 0.6; } .hc-foot span:only-child { margin-inline-end: auto; }

@@ -107,3 +107,17 @@
 .row { scroll-margin-block: 90px; }
 .row.found { animation: found 2600ms var(--ease) both; border-radius: var(--r); outline: 1.5px solid transparent; outline-offset: 7px; }
 @keyframes found { 0%, 60% { outline-color: var(--a2); } }
+
+/* The Crit bar, as it will look: a press on one of its buttons picks it */
+.bar-ed { display: grid; gap: 12px; padding: 14px 0 18px; }
+.bar-see { position: relative; height: 200px; border-radius: var(--r-lg); overflow: hidden; background: url("scenes/night.webp") 50% 60% / cover; }
+.bar-see .wb-idle { inset-inline: 0; margin-inline: auto; width: min(404px, 94%); padding: 16px 16px 14px; border-radius: 0 0 32px 32px; transform-origin: top; transition: scale 260ms var(--ease); animation: none; }
+.bar-see .at-s { scale: 0.85; } .bar-see .at-l { scale: 1.2; } .bar-see:has(.at-l) { height: 220px; } .bar-see:has(.at-l) .wb-idle { width: min(404px, 80%); }
+.bar-see.clear .wb { background: linear-gradient(rgb(34 36 44 / 0.6), rgb(10 10 15 / 0.74)); }
+.bar-see .wb-top { min-height: 46px; } .bar-see .wb-top b { font-size: 38px; } .bar-see .wb-top small { max-width: 130px; color: #fff; font-weight: 650; }
+.bar-see .wb-tools { margin-top: 14px; } .bar-see .wb-tools:empty { display: none; }
+.bar-see .wb-tools button { flex: 1; max-width: 120px; display: grid; place-items: center; height: 36px; border-radius: 18px; color: #fff; background: rgba(255, 255, 255, 0.12); transition: background 140ms var(--ease); }
+.bar-see .wb-tools button:hover { background: rgba(255, 255, 255, 0.24); } .bar-see .wb-tools button.on { background: var(--grad); color: var(--a-ink); }
+.bar-act { display: flex; align-items: center; gap: 8px; min-height: 40px; } .bar-act b { margin-inline-end: auto; font-size: 15px; }
+.bar-act .btn, .bar-add .btn { height: 38px; padding-inline: 14px; font-size: 13.5px; } .bar-add { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; } .bar-add .btn .ic { width: 16px; height: 16px; } .bar-add .btn .ic:first-child { opacity: 0.55; margin-inline-end: -3px; }
+[dir="rtl"] .bar-act .flip .ic { transform: scaleX(-1); }

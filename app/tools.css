@@ -248,3 +248,43 @@
 .lag-fig b { font: 700 28px/1 var(--display); font-variant-numeric: tabular-nums; }
 .lag-fig small { color: var(--text-3); font-size: 12.5px; margin-top: 4px; }
 .lag-fig b.ok { color: var(--ok); } .lag-fig b.warn { color: var(--warn); } .lag-fig b.bad { color: var(--bad); }
+
+/* Before and after: two runs of one scene on the same scale. */
+.ba-runs { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 16px 0 0; padding: 0; list-style: none; animation: fade 260ms ease-out; }
+.ba-runs li { color: var(--text-3); font-size: 14px; } .ba-runs i { display: block; height: 8px; margin-bottom: 7px; border-radius: 4px; background: var(--line-2); overflow: hidden; position: relative; }
+.ba-runs i::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, var(--a1), var(--a2)); transform: scaleX(0); transform-origin: left; }
+[dir="rtl"] .ba-runs i::after { transform-origin: right; }
+.ba-runs .next, .ba-runs .live, .ba-runs .done { color: var(--text); } .ba-runs .done i::after { transform: none; }
+.ba-runs .live i::after { transform: none; transition: transform 60s linear; }
+.ba-result { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 16px 32px; align-items: center; margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--line); }
+.ba-result .bt-says, .ba-foot { grid-column: 1 / -1; } .ba-result.good strong { color: var(--ok); } .ba-result.bad strong { color: var(--warn); }
+.ba-chart { position: relative; margin: 0; padding-top: 20px; direction: ltr; } .ba-chart svg { display: block; width: 100%; height: 150px; overflow: visible; }
+.ba-chart path { fill: none; vector-effect: non-scaling-stroke; stroke-linejoin: round; } .ba-chart .grid { stroke: var(--line); }
+.ba-chart .before { stroke: var(--text-3); stroke-width: 2; } .ba-chart .after { stroke: var(--a1); stroke-width: 2.5; }
+.ba-top, .ba-mid, .ba-chart figcaption { color: var(--text-3); font-size: 12px; font-variant-numeric: tabular-nums; } .ba-top { position: absolute; top: 0; left: 0; } .ba-mid { position: absolute; top: 78px; left: 0; }
+.ba-chart figcaption { display: flex; justify-content: space-between; margin-top: 4px; }
+.ba-table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; } .ba-table th { font-weight: 500; font-size: 14px; text-align: start; color: var(--text-2); } .ba-table td { text-align: end; font: 650 18px/1.2 var(--display); }
+.ba-table th, .ba-table td { padding: 8px 0; border-bottom: 1px solid var(--line); } .ba-table tbody tr:last-child > * { border-bottom: 0; } .ba-table thead th { text-align: end; }
+.ba-table thead th::before { content: ""; display: inline-block; width: 14px; height: 3px; margin-inline-end: 7px; vertical-align: middle; border-radius: 2px; background: var(--text-3); } .ba-table thead .after::before { background: var(--a1); }
+.ba-foot { display: flex; align-items: center; gap: 10px; } .ba-foot small { color: var(--text-3); font-size: 13px; }
+@media (max-width: 1000px) { .ba-result { grid-template-columns: 1fr; } }
+
+/* The controller's vibration, and "Report a problem". */
+.pad-feel { display: flex; align-items: center; gap: 10px; color: var(--text-2); font-size: 14px; } .pad-feel .range { width: 130px; } .prefs-range { width: 190px; }
+.rp-field { display: grid; gap: 7px; margin-top: 14px; font-weight: 600; } .rp-field textarea { width: 100%; resize: vertical; min-height: 76px; padding: 11px 13px; border-radius: var(--r-sm, 10px); border: 1px solid var(--line-2); background: var(--c-panel); color: var(--text); font: 500 15px/1.5 inherit; font-family: inherit; }
+.rp-text { max-height: min(38vh, 340px); overflow: auto; margin: 4px 0 0; padding: 14px 16px; border-radius: var(--r-sm, 10px); border: 1px solid var(--line-2); background: var(--c-panel); font: 13px/1.55 ui-monospace, Consolas, monospace; white-space: pre-wrap; overflow-wrap: anywhere; user-select: text; }
+.rp-log { display: flex; align-items: center; justify-content: space-between; gap: 14px; margin-top: 14px; } .rp-to { margin: 10px 0 0; color: var(--text-2); font-size: 14px; }
+
+/* What Crit changed */
+.ch { display: grid; gap: 14px; max-width: 900px; }
+.ch-all { display: flex; align-items: center; justify-content: space-between; gap: 20px; } .ch-all p { font-size: 17px; font-weight: 600; }
+.ch-part { padding: 18px 20px 8px; } .ch-part h2 { font-size: 17px; margin-bottom: 6px; }
+.ch-row { display: flex; align-items: center; gap: 16px; padding: 12px 0; } .ch-row + .ch-row { border-top: 1px solid var(--line); }
+.ch-row > .ic { width: 20px; height: 20px; flex: none; color: var(--text-2); }
+.ch-row b { font-weight: 650; overflow-wrap: anywhere; } .ch-row p { margin-top: 2px; font-size: 14px; color: var(--text-2); }
+.ch-row .btn { flex: none; }
+.ch-none { display: flex; align-items: center; gap: 18px; padding: 26px; } .ch-none > .ic { width: 30px; height: 30px; flex: none; color: var(--ok); }
+.ch-none h2 { font-size: 20px; } .ch-none p { margin-top: 4px; color: var(--text-2); }
+
+/* A slider whose middle is nothing: it fills from there. */
+.pad-out { display: flex; align-items: center; gap: 10px; margin: 0; }

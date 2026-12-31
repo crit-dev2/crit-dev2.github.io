@@ -8,9 +8,11 @@
 .pc:not(.named) .pc-all { --W: min(118cqw, 236cqh); transform: translate(calc((100cqw - var(--W)) / 2), calc((100cqh - var(--W) / 2) / 2)); }
 .pc.near .pc-all { transform: translate(calc(31cqw - var(--fx) * var(--k) * var(--u)), calc(46cqh - var(--fy) * var(--k) * var(--u))) scale(var(--k)); }
 .pt { position: absolute; display: block; text-align: start; transition: opacity 420ms var(--ease); }
-.pt-pic { position: relative; display: block; container-type: inline-size; transition: transform 320ms var(--ease); animation: pc-float 7s ease-in-out infinite; }
+.pt-pic { position: relative; display: block; container-type: inline-size; transition: transform 320ms var(--ease); animation: pc-float 7s infinite; }
 .pt-pic > img { display: block; width: 100%; height: auto; }
-@keyframes pc-float { 50% { translate: 0 -2.4%; } }
+/* In small steps, about 15 a second for the floating and 30 for the rest: the eye sees the same, and a fast screen isn't
+   drawn again 144 times a second for it. */
+@keyframes pc-float { 0%, 100% { translate: 0 0; animation-timing-function: steps(18); } 14.6% { translate: 0 -0.35%; animation-timing-function: steps(34); } 35.4% { translate: 0 -2.05%; animation-timing-function: steps(18); } 50% { translate: 0 -2.4%; animation-timing-function: steps(18); } 64.6% { translate: 0 -2.05%; animation-timing-function: steps(34); } 85.4% { translate: 0 -0.35%; animation-timing-function: steps(18); } }
 .pt.ram { left: calc(var(--u) * 3); top: calc(var(--u) * 3); width: calc(var(--u) * 21); } .pt.ram .pt-pic { aspect-ratio: 820 / 459; animation-delay: -2s; }
 .pt.ssd { left: calc(var(--u) * 3); top: calc(var(--u) * 27); width: calc(var(--u) * 21); } .pt.ssd .pt-pic { aspect-ratio: 820 / 492; animation-delay: -4.4s; }
 .pt.cpu { left: calc(var(--u) * 35.5); top: calc(var(--u) * 0.6); width: calc(var(--u) * 15); } .pt.cpu .pt-pic { aspect-ratio: 760 / 578; animation-delay: -5.6s; }
@@ -21,7 +23,7 @@ button.pt:hover .pt-pic { transform: scale(1.045); }
 .pt-light { position: absolute; inset: 0; background: linear-gradient(120deg, var(--a1) 30%, color-mix(in oklab, var(--a1) 55%, var(--a2))); opacity: calc(0.7 + var(--w) * 0.3); transition: opacity 900ms ease-out; mask: 0 0 / 100% 100% no-repeat luminance; }
 .gpu .pt-light { mask-image: url("scenes/pc-gpu-light.webp"); } .cpu .pt-light { mask-image: url("scenes/pc-cpu-light.webp"); } .ram .pt-light { mask-image: url("scenes/pc-ram-light.webp"); } .ssd .pt-light { mask-image: url("scenes/pc-ssd-light.webp"); }
 .pt-flat { position: absolute; aspect-ratio: 1; }
-.pt-fan { width: 100%; height: 100%; animation: pc-turn 1.9s linear infinite reverse; }
+.pt-fan { width: 100%; height: 100%; animation: pc-turn 1.9s steps(57) infinite reverse; }
 @keyframes pc-turn { to { transform: rotate(360deg); } }
 .pt-lid { display: grid; place-items: center; color: #171a22; font: 700 13cqw/1 var(--display); letter-spacing: -0.04em; font-variant-numeric: tabular-nums; }
 .pt-glass { position: absolute; left: 4.55%; top: 2.85%; width: 90.9%; height: 74.75%; overflow: hidden; }
@@ -29,7 +31,7 @@ button.pt:hover .pt-pic { transform: scale(1.045); }
 .pt-glass .art img { width: 100%; height: 100%; object-fit: cover; }
 /* The light that runs from part to part. */
 .pc-run { position: absolute; overflow: hidden; border-radius: 1em; background: rgba(255, 255, 255, 0.09); transition: opacity 300ms var(--ease); }
-.pc-run i { position: absolute; inset: 0; background: linear-gradient(90deg, transparent, var(--a2) 70%, #fff); animation: pc-run 1.8s linear infinite; }
+.pc-run i { position: absolute; inset: 0; background: linear-gradient(90deg, transparent, var(--a2) 70%, #fff); animation: pc-run 1.8s steps(54) infinite; }
 .pc-run.a { left: calc(var(--u) * 12.6); top: calc(var(--u) * 21.4); width: calc(var(--u) * 13); height: max(2px, calc(var(--u) * 0.26)); transform: rotate(-90deg); }
 .pc-run.b { left: calc(var(--u) * 24.4); top: calc(var(--u) * 7.4); width: calc(var(--u) * 10.6); height: max(2px, calc(var(--u) * 0.26)); }
 .pc-run.c { left: calc(var(--u) * 40.6); top: calc(var(--u) * 13.7); width: calc(var(--u) * 4.6); height: max(2px, calc(var(--u) * 0.26)); transform: rotate(90deg); }

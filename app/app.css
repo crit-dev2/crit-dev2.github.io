@@ -155,17 +155,17 @@ kbd { font: 600 12px/1 var(--ui); padding: 4px 6px; border-radius: var(--r-sm); 
 .app { height: 100vh; display: grid; grid-template: 60px 1fr / 92px 1fr; position: relative; isolation: isolate; overflow: hidden; }
 
 /* The light behind everything: a game's picture, drawn tiny and stretched, so it costs nothing to keep. */
-.behind { position: absolute; inset: -12px; z-index: -2; overflow: hidden; transition: transform 500ms cubic-bezier(0.2, 0.7, 0.3, 1); }
+.behind { position: absolute; inset: 0; z-index: -2; overflow: hidden; }
 .behind-layer { position: absolute; inset: 0; background: radial-gradient(60% 70% at 78% 0%, hsl(var(--h) 85% 45% / 0.34), transparent 70%),
-  radial-gradient(50% 60% at 8% 100%, hsl(calc(var(--h) + 50) 80% 45% / 0.22), transparent 70%); animation: layer-in 700ms ease-out both; }
+  radial-gradient(50% 60% at 8% 100%, hsl(calc(var(--h) + 50) 80% 45% / 0.22), transparent 70%); animation: layer-in 420ms ease-out both; }
 @keyframes layer-in { from { opacity: 0; } }
 .behind-source { display: none; }
 img[data-broken] { visibility: hidden; }
-.behind-light { position: absolute; inset: -4%; width: 108%; height: 108%; opacity: 0; transition: opacity 500ms ease-out; }
+.behind-light { position: absolute; inset: -4%; width: 108%; height: 108%; opacity: 0; transition: opacity 420ms ease-out; }
 .behind-light[data-lit] { opacity: 0.2; }
 .behind.full .behind-light[data-lit] { opacity: 1; }
-.behind-art { position: absolute; top: 0; inset-inline-start: 0; width: 100%; height: 88%; object-fit: cover; object-position: 60% 20%; mask-image: linear-gradient(180deg, #000 58%, transparent); opacity: 0; transform: scale(1.07); transition: opacity 600ms ease-out, transform 1400ms var(--ease); visibility: hidden; }
-.behind.full .behind-art.shown { visibility: visible; opacity: 1; transform: scale(1.012); }
+.behind-art { position: absolute; top: 0; inset-inline-start: 0; width: 100%; height: 88%; object-fit: cover; object-position: 60% 20%; mask-image: linear-gradient(180deg, #000 58%, transparent); opacity: 0; transition: opacity 420ms ease-out; visibility: hidden; }
+.behind.full .behind-art.shown { visibility: visible; opacity: 1; }
 .behind-dim { position: absolute; inset: 0; visibility: hidden; transition: opacity 400ms ease-out; background: linear-gradient(calc(90deg * var(--x)), rgb(var(--c-bg) / 0.8), rgb(var(--c-bg) / 0.55) 32%, transparent 62%), radial-gradient(260px 120px at 100% 0, rgb(var(--c-bg) / 0.6), transparent), linear-gradient(0deg, rgb(var(--c-bg) / 0.62), transparent 42%); }
 .behind.full .behind-dim { visibility: visible; }
 .behind-shade { position: absolute; inset: 0; background: radial-gradient(46% 52% at 88% -4%, color-mix(in oklab, var(--a1) calc(var(--g) * 0.32), transparent), transparent 75%),
@@ -454,8 +454,7 @@ img[data-broken] { visibility: hidden; }
 /* ── Game pictures ──────────────────────────────────────────────── */
 
 .art { position: absolute; inset: 0; overflow: hidden; container-type: size; background: var(--bg-3); }
-.art > img, .art .stand-in img { width: 100%; height: 100%; object-fit: cover; animation: img-in var(--t) var(--ease) both; }
-@keyframes img-in { from { opacity: 0; } }
+.art > img, .art .stand-in img { width: 100%; height: 100%; object-fit: cover; }
 .art .stand-in { position: absolute; inset: 0; }
 .art .stand-in .whole { position: absolute; z-index: 1; inset: 0; object-fit: contain; filter: none; transform: none; }
 .art .stand-in img { filter: blur(26px) saturate(1.35) brightness(0.75); transform: scale(1.25); }

@@ -170,4 +170,8 @@ input.range::-webkit-slider-runnable-track { transition: height 160ms var(--ease
 .menu > .menu-item:nth-of-type(n + 2) { animation-delay: 18ms; } .menu > .menu-item:nth-of-type(n + 5) { animation-delay: 36ms; } .menu > .menu-item:nth-of-type(n + 9) { animation-delay: 54ms; }
 .dropdown-list > button { animation: item-in 180ms var(--ease) backwards; } .dropdown-list > button:nth-child(n + 3) { animation-delay: 20ms; } .dropdown-list > button:nth-child(n + 6) { animation-delay: 40ms; }
 @keyframes item-in { from { opacity: 0; transform: translateY(-5px); } }
-.art > img { animation: img-in 320ms ease-out both; } @keyframes img-in { from { opacity: 0; scale: 1.04; } }
+.art > img, .art .stand-in img { animation: img-in 320ms ease-out both; } @keyframes img-in { from { opacity: 0; scale: 1.04; } }
+
+/* Nobody has touched Crit for a few seconds, or another window is in front (`rests` in touch.rs): what only moves to look
+   alive stays where it is. What says that work is going on keeps turning. */
+[data-rest] :is(.pt-pic, .pt-fan, .pc-run i, .card-update .ic, .hero-update-ic .ic, .bh-ticks, .lag-ic .ic), [data-rest] :is(.update-fill, .rec-light)::after { animation-play-state: paused !important; }

@@ -10,7 +10,7 @@
 
 /* The PC and what it's doing right now */
 .rig-now { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(300px, 1fr); overflow: hidden; }
-.rig-pc { position: relative; min-height: 296px; text-align: start; } .rig-pc .pc { background: none; border-radius: 0; transition: transform 500ms var(--ease); } .rig-pc:hover .pc { transform: scale(1.02); } .rig-pc .pc-all { --W: min(85cqw, 196cqh); top: 7%; }
+.rig-pc { position: relative; min-height: 296px; text-align: start; } .rig-pc .pc { background: none; border-radius: 0; transition: transform 500ms var(--ease); } .rig-pc:hover .pc { transform: scale(1.02); } .rig-pc .pc:not(.named) .pc-all { --W: min(101cqw, 236cqh); top: 7%; }
 .loads { display: grid; align-content: center; gap: 24px; padding: 26px 32px 26px 12px; } [dir="rtl"] .loads { padding: 26px 12px 26px 32px; }
 .load { --lv: var(--text); display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: baseline; gap: 9px 14px; }
 .load[data-level="busy"] { --lv: var(--warn); } .load[data-level="hot"] { --lv: var(--bad); }
@@ -42,8 +42,8 @@
 .ran-game .gr-says { font-size: 13px; }
 .ran-bars { flex: none; display: flex; align-items: flex-end; gap: 4px; height: 58px; margin-inline-end: 6px; } .ran-bars i { width: 7px; height: calc(var(--v) * 100%); border-radius: 4px; background: rgba(255, 255, 255, 0.13); transform-origin: 50% 100%; animation: ran-up 520ms var(--ease) both; } .ran-bars i.now { background: var(--grad); }
 @keyframes ran-up { from { transform: scaleY(0.2); opacity: 0; } }
-.tweak-more { display: grid; gap: 16px; align-content: start; }
-.tune-more { display: flex; align-items: center; gap: 14px; width: 100%; padding: 16px 20px; text-align: start; } .tune-more .row-text { flex: 1; display: grid; gap: 3px; } .tune-more:hover { border-color: var(--line-3); }
+
+
 
 @media (max-width: 1240px) {
   .rig-head { margin-bottom: 20px; }
@@ -52,7 +52,8 @@
 
 /* Controller check: the controller itself, every button where your thumb finds it. */
 .pad-head { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
-.pad-body { position: relative; width: 920px; height: 500px; margin: 0 auto; }
+/* A controller is the same way round in every language */
+.pad-body { position: relative; width: 920px; height: 500px; margin: 0 auto; direction: ltr; } .pad-body :is(.stick-label, .stick-read) { unicode-bidi: plaintext; }
 .pad-side, .trigs, .bumpers, .pad-face, .sticks, .stick-box { display: contents; }
 .pad-shell { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; filter: drop-shadow(0 40px 50px rgba(0, 0, 0, 0.55)); }
 .pad-shell path { fill: rgb(var(--c-pop) / 0.86); stroke: rgba(255, 255, 255, 0.2); stroke-width: 1.5; }
@@ -103,3 +104,6 @@
 .rig-art .pc { inset: 0 0 18%; transition: transform 700ms var(--ease); }
 .rig-art :is(.pt-pic, .pt-fan, .pc-run i) { animation-play-state: paused; }
 .rig-pc:is(:hover, :focus-visible) :is(.pt-pic, .pt-fan, .pc-run i) { animation-play-state: running; }
+
+.rig-wrong { margin-top: 14px; padding-bottom: 8px; } .rig-wrong h2 { margin-bottom: 4px; }
+.bl-uses { list-style: none; margin: 12px 0 4px; padding: 0; } .bl-uses li { display: grid; gap: 1px; padding: 8px 0; border-top: 1px solid var(--line); } .bl-uses b { font-weight: 600; font-size: 14px; } .bl-uses span { color: var(--text-3); font-size: 13px; font-variant-numeric: tabular-nums; }

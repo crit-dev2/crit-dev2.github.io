@@ -1,0 +1,1976 @@
+That didn't work. Try again?	Ça n'a pas marché. On réessaie ?
+That came back weird. Try again?	La réponse était bizarre. On réessaie ?
+played in {0} [[0|game|games]] over {1} [[1|day|days]]	de jeu dans {0} [[0|jeu|jeux]], sur {1} [[1|jour|jours]]
+New pick, so the old video stopped.	Tu as changé la vidéo, l'ancienne a donc été arrêtée.
+Copied	Copié
+Ready to paste in a chat. Also saved in {0}.	Colle-la dans un chat. Elle est aussi dans {0}.
+Video saved	Vidéo enregistrée
+Couldn't make the picture.	Impossible de créer l'image.
+Picture saved	Image enregistrée
+Here's the picture	Voilà l'image
+Show it off	Montre ça
+Copy it into a chat, or save it for later.	Copie-la et colle-la dans un chat, ou enregistre-la avec tes images.
+Send as	Ce que tu envoies
+Video	Vidéo
+Picture	Image
+Making the video	Création de ta vidéo
+Copy video	Copier la vidéo
+Copy picture	Copier l'image
+Stop	Arrêter
+Save video	Enregistrer la vidéo
+Save picture	Enregistrer l'image
+Close	Fermer
+Turn the sound off	Couper le son
+Turn the sound on	Activer le son
+Which 8 seconds	Quelles 8 secondes
+{0} FPS	{0} FPS
+Without	Sans
+With Boost	Avec Boost
+Average FPS	FPS moyens
+Home	Accueil
+All games	Tous les jeux
+Favorites	Favoris
+Play Later	Jouer plus tard
+Clips	Clips
+Close game	Fermer le jeu
+Close it? Press again	Le fermer ? Appuie encore
+Force close	Forcer la fermeture
+Not saved is lost. Press again	Ce qui n'est pas sauvegardé est perdu. Appuie encore
+Favorite	Mettre en favori
+First on Home	En premier sur l'accueil
+Boost for this game	Boost pour ce jeu
+Open its page in the window	Ouvrir sa page dans la fenêtre
+Volume	Volume
+Boost in games	Boost quand tu joues
+Stats overlay in games	Overlay de stats en jeu
+Controller vibration	Vibration de la manette
+Back to the window	Retour à la fenêtre
+Sleep	Veille
+Restart	Redémarrer
+Restart? Press again	Redémarrer ? Appuie encore
+Shut down	Éteindre
+Shut down? Press again	Éteindre ? Appuie encore
+Last played {0}	Dernière partie {0}
+Not played yet	Jamais joué
+{0} played	{0} de jeu
+Console mode	Mode console
+Sections	Sections
+Back	Retour
+Next	Suivant
+Select	Sélectionner
+Delete	Supprimer
+Space	Espace
+Watch	Regarder
+Sound and power	Son et alimentation
+Play	Jouer
+Game options	Options du jeu
+Open	Ouvrir
+Clips and stats	Clips et stats
+Search	Rechercher
+Window	Fenêtre
+Starting {0}	Lancement de {0}
+Playing now	En cours de jeu
+You played {0}	Tu as joué {0}
+Not open yet	Pas encore ouvert
+{0} [[0|game|games]]	{0} [[0|jeu|jeux]]
+No games yet	Aucun jeu pour l'instant
+Games	Jeux
+{0}% slower than usual	{0} % plus lent que d'habitude
+{0}% faster than usual	{0} % plus rapide que d'habitude
+As fast as usual	Aussi rapide que d'habitude
+Last time, {0}	Dernière partie, {0}
+How it ran	Comment il a tourné
+Time played	Ton temps
+{0} this week	{0} cette semaine
+Not this week	Pas cette semaine
+Pause	Pause
+Others	Autres
+Controller battery: empty	Batterie de la manette : vide
+Controller battery: low	Batterie de la manette : faible
+Controller battery: half full	Batterie de la manette : à moitié
+Controller battery: full	Batterie de la manette : pleine
+Find a game	Trouver un jeu
+No game by that name	Aucun jeu de ce nom
+That file isn't a picture Crit can show.	Ce fichier n'est pas une image que Crit peut afficher.
+Game Mode	Mode Jeu
+Windows puts the game first and leaves updates for later.	Windows donne la priorité à ton jeu et met en attente les mises à jour et les tâches en arrière-plan.
+Faster windowed games	Jeux en fenêtre plus rapides
+Less delay in borderless and windowed games.	Réduit la latence des jeux en fenêtre, avec ou sans bordures.
+No Windows background recording	Pas d'enregistrement Windows en arrière-plan
+Windows stops recording every game. Clips here still work.	Empêche Windows d'enregistrer tous tes jeux. Les clips de Crit continuent de marcher.
+Steady mouse aim	Visée stable à la souris
+No mouse acceleration. Same move, same turn, every time.	Désactive l'accélération de la souris : le même geste tourne toujours d'autant.
+No Sticky Keys pop-up	Pas de fenêtre « Touches rémanentes »
+Mash Shift all you like, no pop-up. Turn on all skips this one.	Appuyer cinq fois sur Maj n'affiche plus de fenêtre. « Tout activer » te laisse décider pour celui-ci.
+Faster menus	Menus plus rapides
+Windows menus open right away.	Supprime le délai avant l'ouverture des menus de Windows.
+No window animations	Pas d'animations de fenêtres
+Windows open and minimize instantly.	Les fenêtres s'ouvrent et se réduisent instantanément.
+Close frozen apps sooner	Fermer plus vite les applis bloquées
+Windows gives a frozen app 2 seconds, not 5.	Windows propose de fermer une appli bloquée au bout de 2 secondes au lieu de 5.
+No suggestions or ads	Pas de suggestions ni de pubs
+No tips, app suggestions or promoted apps in Start, Settings and the lock screen.	Pas de conseils, de suggestions ni d'applis sponsorisées dans Démarrer, Paramètres et l'écran de verrouillage.
+No web results in Start	Pas de résultats web dans Démarrer
+Start only searches this PC.	Démarrer cherche uniquement sur ton PC.
+No error reports or feedback prompts	Pas de rapports d'erreurs ni de demandes d'avis
+Windows stops sending crash reports and asking for feedback.	Windows n'envoie plus de rapports de plantage et ne demande plus ton avis.
+Less data for ads	Moins de données pour les pubs
+Turns off the advertising ID and tailored experiences.	Désactive l'identifiant de publicité et les expériences personnalisées.
+You	Toi
+Everyone on this PC	Tout le monde sur ce PC
+Clips only work in a game. Start one, then press the clip key.	Les clips sont gardés pendant qu'un jeu tourne. Lance un jeu, puis appuie sur la touche de clip.
+Closing Crit	Fermeture de Crit
+Copying files	Copie des fichiers
+Adding to the Start menu	Ajout au menu Démarrer
+Done	Terminé
+Everything	Tout
+Game	Jeu
+Game and mic	Jeu et ton micro
+Other apps	Autres applis
+Mic	Ton micro
+That clip is gone.	Ce clip n'existe plus.
+It stopped in the graphics driver	Il s'est arrêté dans le pilote graphique
+Update the graphics driver and restart. Overclocked graphics card? Try it at normal speed.	Mets à jour ton pilote graphique et redémarre ton PC. Si ta carte graphique est overclockée, essaie à sa vitesse normale.
+Main screen	Écran principal
+Ready, but it could be faster	Prêt, mais il pourrait aller plus vite
+Memory (RAM) runs at {0} MT/s, but it can do {1}.	Ta mémoire (RAM) tourne à {0} MT/s, mais elle peut monter à {1}.
+Start a game first, then test it here.	Lance d'abord un jeu, puis teste-le ici.
+Memory (RAM) runs at {0} MT/s, but it can do {1}	Ta mémoire (RAM) tourne à {0} MT/s, mais elle peut monter à {1}
+One setting is off. Restart, press Delete or F2 as the PC starts, find XMP, EXPO or DOCP, switch it on, then save and exit.	Le réglage qui la fait tourner à pleine vitesse est désactivé. Pour l'activer, redémarre ton PC et appuie sur Suppr ou F2 au démarrage, cherche XMP, EXPO ou DOCP, active-le, puis enregistre et quitte.
+The screen runs at {0} Hz but can do {1} Hz	Ton écran tourne à {0} Hz mais peut monter à {1} Hz
+{0} and {1}	{0} et {1}
+Background apps slow games down. Boost can close them for a game.	Les applis actives en arrière-plan ralentissent ton jeu. Boost peut les fermer pendant que tu joues.
+Boost	Boost
+Windows records every game in the background	Windows enregistre tous tes jeux en arrière-plan
+It keeps the graphics card busy for nothing. Clips here do the same job, so that one can go.	Son enregistreur utilise la carte graphique en permanence. Crit peut enregistrer des clips lui-même, tu peux donc désactiver celui de Windows.
+Games are on fast drives	Tes jeux sont sur des disques rapides
+Full power in games, thanks to Boost	Pleine puissance pendant que tu joues, grâce à Boost
+Game Mode is on	Le Mode Jeu est activé
+That file is gone.	Ce fichier n'existe plus.
+Temporary files	Fichiers temporaires
+App leftovers, over a day old.	Laissés par des applis, vieux de plus d'un jour.
+DirectX graphics cache	Cache graphique DirectX
+Games just make it again.	Les jeux les recréent quand tu joues.
+NVIDIA graphics cache	Cache graphique NVIDIA
+Old crash reports	Anciens rapports de plantage
+From app crashes, over a week old.	Issus de plantages d'applis, vieux de plus d'une semaine.
+Rarely went below	Rarement en dessous de
+Hottest	Température max.
+Hottest the graphics card got	Maximum atteint par ta carte graphique
+In a game	Pendant que tu joues
+Show the Crit bar	Afficher la barre Crit
+Free up space	Libérer de l'espace
+Start here	Commencer ici
+Skip	Passer
+Normal	Normal
+Lock in	Focus
+Talk	Vocal
+{0} volume	Volume de {0}
+Muted	Son coupé
+Unmute	Réactiver le son
+Mute	Couper le son
+Sound	Son
+Kept for {0}	Gardé pour {0}
+No game running	Aucun jeu en cours
+Every app back to how it was before this game	Chaque appli revient comme elle était avant ce jeu
+Put back	Rétablir
+Quick modes	Modes rapides
+Nothing is playing sound right now.	Rien n'émet de son en ce moment.
+Stats	Stats
+Crosshair	Réticule
+Screenshot	Capture d'écran
+Save clip	Sauvegarder un clip
+Clips only work in a game	Les clips sont gardés pendant qu'un jeu tourne
+Open another window	Ouvrir une autre fenêtre
+Game page	Page du jeu
+Remove from Favorites	Retirer des favoris
+Add to Favorites	Ajouter aux favoris
+Remove from Play Later	Retirer de « Jouer plus tard »
+Add to Play Later	Ajouter à « Jouer plus tard »
+Lists…	Listes…
+Select several	En sélectionner plusieurs
+Unpin from Launchpad	Désépingler de l'accueil
+Pin to Launchpad	Épingler à l'accueil
+Rename	Renommer
+Change pictures	Changer les images
+Open install folder	Ouvrir le dossier d'installation
+Open in {0}	Ouvrir dans {0}
+Show in Games	Afficher dans Jeux
+Hide	Masquer
+Uninstall…	Désinstaller…
+Remove from Crit	Retirer de Crit
+Remove {0}?	Retirer {0} ?
+The game stays on the PC, and its playtime stays in Stats.	Le jeu reste sur ton PC, et son temps de jeu reste dans Stats.
+Remove	Retirer
+Steam asks one more time.	Steam te demandera de confirmer une dernière fois.
+Epic Games opens. Uninstall it there.	Epic Games s'ouvre pour que tu puisses le désinstaller là-bas.
+Ubisoft Connect asks one more time.	Ubisoft Connect te demandera de confirmer une dernière fois.
+This takes a moment.	Ça prend un petit moment.
+Its own uninstaller opens and asks one more time.	Son propre programme de désinstallation s'ouvre et te demande de confirmer une dernière fois.
+Uninstall {0}?	Désinstaller {0} ?
+Takes the game off this PC and frees {0}. Playtime stays in Stats. {1}	Le jeu est supprimé de ton PC, ce qui libère {0}. Ton temps de jeu reste dans Stats. {1}
+Takes the game off this PC. Playtime stays in Stats. {0}	Le jeu est supprimé de ton PC. Ton temps de jeu reste dans Stats. {0}
+Uninstall	Désinstaller
+Use a crosshair in {0}?	Utiliser un réticule dans {0} ?
+{0} uses {1}. Anti-cheat can see anything drawn over the game, and some games don't allow crosshair overlays in their rules. Crit only draws a shape and never reads or changes the game, but a ban is decided by the game's makers, not by Crit. Turn it on only if you accept that risk. You can turn it off again here at any time.	{0} utilise {1}. L'antitriche peut voir tout ce qui est dessiné par-dessus le jeu, et certains jeux interdisent les réticules en overlay dans leurs règles. Crit dessine seulement une forme et ne lit ni ne modifie jamais le jeu, mais c'est le créateur du jeu qui décide d'un ban, pas Crit. Active-le seulement si tu acceptes ce risque. Tu peux le désactiver ici à tout moment.
+Got it, turn it on	Compris, activer
+Only shows here. The store keeps its own name.	Seul Crit affiche ce nom. Ton magasin garde le sien.
+Use the store's name	Utiliser le nom du magasin
+Cancel	Annuler
+Save	Enregistrer
+Cover	Jaquette
+Tall picture on cards	Image en hauteur sur les cartes
+Background	Arrière-plan
+Wide picture behind the game page	Image large derrière la page du jeu
+Logo	Logo
+The game's name, drawn on the background	Le nom du jeu, affiché sur l'arrière-plan
+Pictures	Images
+Find the real cover, or pick any picture.	Trouve la vraie jaquette du jeu, ou choisis tes propres images.
+Choose…	Choisir…
+Use the store's	Utiliser celle du magasin
+Game name	Nom du jeu
+Find covers	Chercher des jaquettes
+No store knows that one. Try a shorter name.	Aucune boutique ne le connaît. Essaie un nom plus court.
+Use the cover of {0} from {1}	Utiliser la jaquette de {0} venant de {1}
+This is the start of the post.	Voici le début de l'article.
+Read more	Lire la suite
+Played {0}	Joué {0}
+Has this game	A ce jeu
+Hasn't played it on this PC	N'y a pas joué sur ce PC
+Signed in	Connecté
+Steam will ask for its password	Steam demandera son mot de passe
+Switch and play	Changer et jouer
+Play {0} as…	Jouer à {0} avec…
+Picking another account restarts Steam, then starts the game.	Choisir un autre compte redémarre Steam, puis lance le jeu.
+Other accounts on this PC ({0})	Autres comptes sur ce PC ({0})
+Remember for this game	Retenir pour ce jeu
+Change it on the game's page.	Tu peux changer ça sur la page du jeu.
+1 game here	1 jeu ici
+{0} games here	{0} jeux ici
+used {0}	utilisé {0}
+Signs in next	Se connecte ensuite
+Steam will ask for its password.	Steam demandera son mot de passe.
+Switching…	Changement…
+Switch	Changer
+Couldn't read the accounts	Impossible de lire tes comptes
+Try again	Réessayer
+No Steam accounts yet	Pas encore de compte Steam
+Steam isn't installed	Steam n'est pas installé
+Sign in to Steam once with each account and keep Remember me on.	Connecte-toi une fois à Steam avec chaque compte et laisse « Se souvenir de moi » activé.
+Install Steam to switch accounts here.	Installe Steam pour changer de compte ici.
+Switching restarts Steam. Passwords stay with Steam, Crit never sees them.	Changer de compte redémarre Steam. Steam garde tes mots de passe ; Crit ne les voit jamais.
+Other games	Autres jeux
+Press Play in its launcher again to open another window.	Appuie encore sur Jouer dans son launcher pour ouvrir une autre fenêtre.
+Open another	En ouvrir une autre
+Switch between up to five accounts in Roblox's own menu.	Passe d'un compte à l'autre, jusqu'à cinq, dans le menu de Roblox.
+Open Roblox	Ouvrir Roblox
+Sign out and back in inside Epic.	Déconnecte-toi puis reconnecte-toi dans Epic.
+Open Epic Games	Ouvrir Epic Games
+Stats overlay	Overlay de stats
+Phone	Téléphone
+Open Crit	Ouvrir Crit
+Buttons on the bar	Boutons de la barre
+Move it back	Déplacer vers l'avant
+Move it on	Déplacer vers l'arrière
+Take it off	Retirer
+No buttons on it. Add some below.	Aucun bouton dessus. Ajoutes-en ci-dessous.
+Press a button on the bar to move it or take it off.	Appuie sur un bouton de la barre pour le déplacer ou le retirer.
+Six fit. Take one off to add another.	Il y a de la place pour six. Retires-en un pour en ajouter un autre.
+Delete this clip?	Supprimer ce clip ?
+Delete this screenshot?	Supprimer cette capture d'écran ?
+Delete {0} files?	Supprimer {0} fichiers ?
+It goes to the Recycle Bin, just in case.	Il va dans la Corbeille, au cas où.
+They go to the Recycle Bin, just in case.	Ils vont dans la Corbeille, au cas où.
+Couldn't read the clips	Impossible de lire tes clips
+{0} free	{0} libres
+Clips {0}, screenshots {1}	Clips {0}, captures d'écran {1}
+{0} used	{0} utilisés
+{0} [[0|clip|clips]]	{0} [[0|clip|clips]]
+{0} [[0|screenshot|screenshots]]	{0} [[0|capture d'écran|captures d'écran]]
+Recording is off	L'enregistrement est désactivé
+Recording	Enregistrement en cours
+Couldn't check the recorder	Impossible de vérifier l'enregistreur
+Ready to record	Prêt à enregistrer
+Save moments after they happen	Sauvegarde les moments forts après coup
+{0} saves the last {1}	{0} sauvegarde les {1} précédentes
+Starts with the game. {0} saves a clip	Démarre avec ton jeu. {0} sauvegarde un clip
+Turn on	Activer
+Recording settings	Réglages d'enregistrement
+Take a screenshot	Prendre une capture d'écran
+Open the folder	Ouvrir le dossier
+A clip holds the last	Durée d'un clip
+{0} s	{0} s
+{0} min	{0} min
+Sits on the disk while the game runs, gone when it closes.	C'est gardé sur ton disque pendant que tu joues, puis effacé quand le jeu se ferme.
+Up to {0} on the disk while the game runs, gone when it closes.	Prend jusqu'à {0} sur ton disque pendant que tu joues, puis s'efface quand le jeu se ferme.
+Record in games	Enregistrer pendant que je joue
+Smoothness	Fluidité
+Record the mic	Enregistrer mon micro
+Saved on its own, so a clip can still go without it.	Ta voix est enregistrée à part, tu peux donc l'enlever d'un clip plus tard.
+Quality	Qualité
+Standard	Standard
+High	Haute
+Sound when a clip is saved	Son quand un clip est sauvegardé
+Game, voice chat and mic are saved apart. Open a clip and pick what stays.	Le jeu, les autres applis comme le chat vocal et ton micro sont enregistrés à part. Ouvre un clip pour choisir ce que tu gardes.
+Something crazy happens. Save it after.	Un truc de fou ? Garde-le juste après.
+Just play. When something's worth keeping, press:	Joue comme d'habitude. Quand ça vaut le coup d'être gardé, appuie sur :
+Saves the last {0}, right here.	Crit sauvegarde les {0} précédentes dans un clip, ici même.
+Something good happened? Press a key after, and it's saved. No account, no watermark, and nothing leaves this PC.	Un bon moment ? Appuie sur une touche après, et c'est enregistré. Pas de compte, pas de filigrane, et rien ne quitte ce PC.
+Turn on recording	Activer l'enregistrement
+Newest clip	Dernier clip
+Newest screenshot	Dernière capture d'écran
+View	Voir
+Share	Partager
+Screenshots	Captures d'écran
+Show	Afficher
+Find by name or game	Nom ou jeu
+Clear	Réinitialiser
+Newest	Plus récents
+Longest	Plus longue durée
+Largest	Plus lourds
+Sort	Trier
+No favorites yet	Pas encore de favoris
+Press the heart on a clip or screenshot to keep it here.	Appuie sur le cœur d'un clip ou d'une capture d'écran pour le garder ici.
+No screenshots yet	Pas encore de captures d'écran
+Take one in a game and it shows up here.	Prends-en une dans un jeu et elle apparaîtra ici.
+No clips yet	Pas encore de clips
+Save one in a game and it shows up here.	Sauvegardes-en un dans un jeu et il apparaîtra ici.
+Nothing matches	Aucun résultat
+Try another word, or look at everything.	Essaie un autre mot, ou affiche tout.
+Show everything	Tout afficher
+Clip	Clip
+Show in folder	Afficher dans le dossier
+Selected	Sélection
+Done (Esc)	Terminé (Échap)
+Pick clips and screenshots	Choisis des clips et des captures d'écran
+{0} selected · {1}	{0} [[0|sélectionné|sélectionnés]] · {1}
+Select all	Tout sélectionner
+Remove from favorites	Retirer des favoris
+Making your copy	Création de ta copie
+Ready to share	Prêt à partager
+Copy file	Copier le fichier
+Couldn't make the copy	Impossible de créer la copie
+Add to favorites	Ajouter aux favoris
+Copy the file, to paste it in a chat	Copie le fichier pour le coller dans un chat
+Desktop	Bureau
+Today	Aujourd'hui
+Yesterday	Hier
+Jungle	Jungle
+Desert	Désert
+Snow	Neige
+Night	Nuit
+Classic	Classique
+Pinpoint	Précis
+Tight	Serré
+Sniper	Sniper
+Halo	Halo
+Frame	Cadre
+Arrow	Flèche
+Neon	Néon
+Off in {0}: it has {1}. Turn it on below.	Désactivé dans {0} : il a {1}. Tu peux l'activer plus bas.
+It's on the screen now. Covered by the game? Set the game to borderless or windowed.	À l'écran en ce moment. Si un jeu le cache, passe le jeu en fenêtré ou en plein écran fenêtré.
+Can't see it in a game? Press Show now, or set the game to borderless or windowed.	Tu ne le vois pas en jeu ? Appuie sur Afficher maintenant, ou passe le jeu en fenêtré ou en plein écran fenêtré.
+Hide it	Le masquer
+Show now	Afficher maintenant
+Its real size in a game	Sa taille exacte dans un jeu
+Real size	Taille réelle
+On in games	Activé dans tes jeux
+Show it in games	L'afficher en jeu
+In every game without anti-cheat.	Dans tous les jeux sans antitriche.
+Show the crosshair in games	Afficher le réticule en jeu
+Shape	Forme
+Remove the background	Supprimer l'arrière-plan
+Works best when it's one plain color.	Marche mieux s'il est d'une seule couleur.
+How much	Combien
+Another picture	Une autre image
+Pencil color	Couleur du crayon
+Color	Couleur
+Size	Taille
+Length	Longueur
+Height	Hauteur
+Thickness	Épaisseur
+Gap	Écart
+Center dot	Point central
+Rotate	Rotation
+Glow	Lueur
+Strength	Intensité
+Outline	Contour
+Easy to see on anything.	Le garde bien visible sur n'importe quel fond.
+Width	Largeur
+Rounded ends	Bouts arrondis
+Position	Position
+For games that don't aim at the exact middle.	Pour les jeux qui ne visent pas pile au milieu.
+Left, right	Gauche, droite
+Up, down	Haut, bas
+Color {0}	Couleur {0}
+Any color	N'importe quelle couleur
+Drawing grid. Arrow keys move, Space draws, Delete erases.	Grille de dessin. Les flèches déplacent, Espace dessine, Suppr efface.
+Drawing tools	Outils de dessin
+Draw	Dessiner
+Erase	Effacer
+No mirror	Sans miroir
+Left and right	Gauche et droite
+All sides	Tous les côtés
+Undo (Ctrl+Z)	Annuler (Ctrl+Z)
+Undo	Annuler
+A picture is too big for a code. Send the picture itself, and a friend can use it the same way.	Une image est trop lourde pour un code. Envoie l'image elle-même, un ami pourra l'utiliser pareil.
+Code copied. A friend can paste it right here.	Code copié. Un ami peut le coller ici.
+Windows blocked the copy. Try again.	Windows n'a pas laissé Crit copier. Réessaie.
+New crosshair, done	C'est ton réticule maintenant
+The old one is saved next to it.	Celui que tu avais est enregistré à côté.
+That code is a look. Paste it in Customize, under Share.	Ce code est un style. Colle-le dans Personnaliser, sous Partager.
+No crosshair in there. Copy the whole code or link and try again.	Il n'y a pas de réticule là-dedans. Copie le code ou le lien en entier et réessaie.
+Copy code	Copier le code
+Paste a code or a link	Colle un code ou un lien
+Code or link	Code ou lien
+Use	Utiliser
+From a friend	D'un ami
+Your crosshair	Ton réticule
+Remove this crosshair	Supprimer ce réticule
+Crosshair deleted	Réticule supprimé
+{0} is the most. Delete one first.	{0}, c'est le maximum. Supprimes-en un d'abord.
+Saved	Enregistré
+Save this one	Enregistrer celui-ci
+Off in games with anti-cheat	Désactivé dans les jeux avec antitriche
+Some don't allow overlays. Read the warning, then turn it on per game.	Certains n'autorisent pas les overlays. Tu peux l'activer pour un jeu après avoir lu l'avertissement.
+No game here has anti-cheat that Crit knows of.	Aucun de tes jeux n'a d'antitriche connu de Crit.
+On anyway. Press to turn off.	Activé, c'est ton choix. Appuie pour désactiver.
+Off. Press to turn on.	Désactivé. Appuie pour activer.
+On	Activé
+Off	Désactivé
+Discover	Découvrir
+Checked {0}	Vérifié {0}
+Checking…	Vérification…
+Check again	Revérifier
+Couldn't reach the news	Impossible d'accéder aux actualités
+Couldn't load the free games.	Impossible de lire la liste des jeux gratuits.
+Game news	Actualités de tes jeux
+Couldn't load the news.	Impossible de lire les actualités.
+No news lately	Pas d'actualités récentes
+Quiet lately. No posts in the last two months.	C'est calme en ce moment. Aucune publication depuis deux mois.
+News from Steam games shows up here.	Les actualités de tes jeux Steam s'affichent ici.
+Already got it: {0}	Tu l'as déjà : {0}
+Already got {0}, in another edition	Tu as déjà {0}, dans une autre édition
+Free now	Gratuits en ce moment
+Free games	Jeux gratuits
+From the Epic Games Store	Sur l'Epic Games Store
+Free to keep	Gratuit, à garder
+Already yours. It's in Games.	Tu l'as. Il est dans tes jeux.
+Ends in {0}	Se termine dans {0}
+See it in the store	Voir dans la boutique
+Get it	Obtenir
+No free games right now.	Pas de jeux gratuits en ce moment.
+Already yours	Déjà à toi
+Free in {0}	Gratuit dans {0}
+Opens in your browser	S'ouvre dans ton navigateur
+Also free	Aussi gratuits
+Coming up	Bientôt
+This game isn't here anymore	Ce jeu n'est plus ici
+Maybe it was uninstalled or moved.	Il a peut-être été désinstallé ou déplacé.
+Back to Games	Retour à Jeux
+Playing for {0}	En jeu depuis {0}
+Hidden	Masqué
+Another window	Une autre fenêtre
+Add to a list	Ajouter à une liste
+Pick this game's official pictures	Choisir les images officielles de ce jeu
+Find its cover	Trouver sa jaquette
+More	Plus
+Steam is downloading it.	Steam est en train de le télécharger.
+See in Steam	Voir dans Steam
+It's paused. Resume it in Steam.	C'est en pause. Reprends dans Steam.
+Resume in Steam	Reprendre dans Steam
+Steam waits for Play. Start it now and skip the wait later.	Steam attend que tu appuies sur Jouer. Lance la mise à jour maintenant pour gagner du temps.
+Start in Steam	Lancer dans Steam
+No playtime yet	Pas encore de temps de jeu
+Counts as long as Crit is running, however the game starts.	Crit compte ton temps quelle que soit la façon dont tu lances le jeu, tant que Crit est ouvert.
+Counted by {0}	Compté par {0}
+Counted by Crit	Compté par Crit
+Last 7 days	7 derniers jours
+None	Rien
+Sessions	Sessions
+Since {0}	Depuis le {0}
+The week before	La semaine d'avant
+{0} weeks ago	Il y a {0} semaines
+12 weeks ago	Il y a 12 semaines
+This week	Cette semaine
+{0}: {1} FPS, rarely below {2}	{0} : {1} FPS, rarement en dessous de {2}
+Check for stutter	Chercher les saccades
+ and 	 et 
+{0} [[0|switch|switches]]	{0} [[0|réglage|réglages]]
+{0} is on now	Tu as activé {0}
+{0} is off now	Tu as désactivé {0}
+From Tune-up. Easy to switch back there.	Dans Optimisation. Tu peux revenir en arrière là-bas à tout moment.
+Plugged in now	Ton PC est branché maintenant
+On battery, Windows slows the PC down to save power.	Sur batterie, Windows ralentit ton PC pour économiser l'énergie.
+Memory (RAM) got faster: {0} to {1} MT/s	Ta mémoire (RAM) est plus rapide : de {0} à {1} MT/s
+Games that wait for the processor gain the most from it.	Les jeux qui attendent le processeur y gagnent le plus.
+The graphics card runs cooler: {0}°C to {1}°C	Ta carte graphique chauffe moins : de {0} °C à {1} °C
+A cooler card can run faster for longer.	Une carte plus fraîche reste rapide plus longtemps.
+The screen went from {0} Hz to {1} Hz	Ton écran est passé de {0} Hz à {1} Hz
+With VSync on, a game never goes faster than your screen.	Avec la VSync, un jeu ne va jamais plus vite que ton écran.
+New graphics driver: {0} to {1}	Ton pilote graphique a changé : de {0} à {1}
+New drivers often make new games faster.	Les nouveaux pilotes rendent souvent les nouveaux jeux plus rapides.
+The game updated	Le jeu a été mis à jour
+Its makers may have made it lighter.	Ses créateurs l'ont peut-être allégé.
+Windows updated	Windows a été mis à jour
+It changed since the slower session.	Ça a changé depuis la session plus lente.
+The screen went from {0}×{1} to {2}×{3}	Ton écran est passé de {0}×{1} à {2}×{3}
+Fewer pixels take less work.	Moins de pixels demandent moins de travail.
+Boost was on this time	Boost était activé cette fois
+It was off when the game ran slower.	Il était désactivé quand le jeu tournait moins vite.
+The PC was on battery	Ton PC tournait sur batterie
+Windows slows things down to save power. Plug it in for games.	Windows ralentit ton PC pour économiser l'énergie. Branche-le quand tu joues.
+Memory (RAM) got slower: {0} to {1} MT/s	Ta mémoire (RAM) est plus lente : de {0} à {1} MT/s
+Happens a lot after a BIOS update. Turn XMP or EXPO back on in the BIOS.	Ça arrive souvent après une mise à jour du BIOS. Réactive XMP ou EXPO dans le BIOS de ton PC.
+The graphics card got hotter: {0}°C to {1}°C	Ta carte graphique chauffe plus : de {0} °C à {1} °C
+Clean out the dust and check that the fans spin.	Dépoussière ton PC et vérifie que ses ventilateurs tournent.
+Set it back in Windows Settings, under Display, Advanced display.	Remets-le comme avant dans les Paramètres Windows : Affichage, puis Affichage avancé.
+Was it fine before? Go back to the older one.	Si le jeu tournait bien avant, tu peux revenir à l'ancien.
+New versions can run slower at first, or reset the graphics settings.	Une nouvelle version tourne parfois moins bien au début, ou réinitialise tes réglages graphiques.
+A restart helps when an update hasn't finished yet.	Un redémarrage aide quand une mise à jour n'est pas encore terminée.
+More pixels take more work. Try a lower resolution in the game.	Plus de pixels, c'est plus de travail. Essaie une résolution plus basse dans le jeu.
+Boost was off this time	Boost était désactivé cette fois
+It was on when the game ran well.	Il était activé quand le jeu tournait bien.
+What changed since {0}, when it ran slower	Ce qui a changé depuis {0}, quand il tournait moins vite
+What changed since {0}, when it ran well	Ce qui a changé depuis {0}, quand il tournait bien
+Nothing that shows: same game version, same graphics driver, same Windows. Maybe the map, the server or another app.	Rien que Crit puisse voir : même version du jeu, même pilote graphique, même Windows. C'est peut-être la carte, le serveur ou une autre appli.
+Clips and screenshots	Clips et captures d'écran
+See it in Clips	Voir dans Clips
+See all {0} in Clips	Voir les {0} dans Clips
+News	Actualités
+On this PC	Sur ce PC
+Not known	Inconnu
+Folder	Dossier
+Steam app	ID Steam
+Open folder	Ouvrir le dossier
+Why did it crash?	Pourquoi il a planté ?
+Windows has no crash or freeze on record for this one.	Windows n'a aucun plantage ni blocage enregistré pour ce jeu.
+anti-cheat Crit couldn't check for	un anti-triche que Crit n'a pas pu vérifier
+Default: on	Par défaut : activé
+Default: off	Par défaut : désactivé
+Has {0}	A {0}
+Couldn't check for anti-cheat.	Impossible de vérifier l'anti-triche.
+Default	Par défaut
+Stays open for this game	Reste ouverte pour ce jeu
+Closes when this game starts	Se ferme au lancement de ce jeu
+stays open	reste ouverte
+Closes for this game only. Press to keep it open	Se ferme pour ce jeu seulement. Appuie pour la garder ouverte
+Close it when this game starts	La fermer au lancement de ce jeu
+When you play it	Quand tu y joues
+Closes for this game	Se ferme pour ce jeu
+Only for this game	Pour ce jeu seulement
+No other apps are running.	Aucune autre appli n'est ouverte.
+Default follows My PC and Clips. On or Off is just for this game.	Par défaut suit ton choix dans Mon PC et Clips. Activé ou Désactivé ne vaut que pour ce jeu.
+Use Cloudflare WARP	Utiliser Cloudflare WARP
+On when the game is started here, off when it closes. Discord and downloads drop for a moment when it switches. Ping can go down or up, and a few games don't allow it.	S'active quand le jeu est lancé d'ici et se coupe quand il se ferme. Discord et les téléchargements coupent un instant au changement. Le ping peut baisser ou monter, et quelques jeux ne l'autorisent pas.
+Play switches Steam to {0}.	Jouer fait passer Steam sur {0}.
+Play asks when more than one account has it.	Jouer demande quand plusieurs comptes l'ont.
+Steam account	Compte Steam
+Steam account for this game	Compte Steam pour ce jeu
+Ask	Demander
+Has played this game here	A joué à ce jeu ici
+Hasn't played this game on this PC	N'a pas joué à ce jeu sur ce PC
+Checking for new games…	Recherche de nouveaux jeux…
+{0} on this PC · checked {1}	{0} sur ce PC · vérifié {1}
+{0} on this PC	{0} sur ce PC
+Check again (F5)	Vérifier à nouveau (F5)
+Add a game	Ajouter un jeu
+Can't decide? Get a random one from here	Pas d'idée ? Un jeu au hasard d'ici
+Surprise me	Surprends-moi
+All	Tous
+Make, rename, order or delete lists	Créer, renommer, classer ou supprimer des listes
+New list	Nouvelle liste
+Edit lists	Modifier les listes
+Just start typing	Commence à taper
+Every store	Toutes les boutiques
+Store	Boutique
+Group	Grouper
+Reverse the order	Inverser l'ordre
+Cover size	Taille des jaquettes
+Layout	Disposition
+Covers	Jaquettes
+List	Liste
+Couldn't load the games.	Impossible de lire tes jeux.
+Nothing by that name	Rien de ce nom
+No game here matches “{0}”.	Aucun jeu ici ne correspond à « {0} ».
+Open a game's menu and add it to Favorites.	Ouvre le menu d'un jeu et ajoute-le aux favoris.
+Nothing in Play Later	Rien dans À jouer plus tard
+Open a game's menu and save it for later.	Ouvre le menu d'un jeu et garde-le pour plus tard.
+Nothing hidden	Rien de masqué
+Hidden games show up here.	Les jeux que tu masques s'affichent ici.
+This list is empty	Cette liste est vide
+Point at a game's cover, press the check mark, then choose Add to list.	Survole la jaquette d'un jeu, clique sur la coche, puis choisis Ajouter à une liste.
+No games here	Aucun jeu ici
+Check again, or add one by hand.	Vérifie à nouveau, ou ajoute un jeu toi-même.
+Show all games	Afficher tous les jeux
+{0} in total	{0} au total
+{0}, open game page	{0}, ouvrir la page du jeu
+Select {0}	Sélectionner {0}
+Play {0}	Jouer à {0}
+Stores	Boutiques
+{0} stores on this PC	{0} boutiques sur ce PC
+No games	Aucun jeu
+Not installed	Pas installé
+Missing a game? Press Check again after installing it, or Add a game to pick its program. Steam libraries on other drives can be added in Preferences.	Il manque un jeu ? Appuie sur Vérifier à nouveau après l'avoir installé, ou sur Ajouter un jeu pour choisir son programme. Les bibliothèques Steam d'autres disques s'ajoutent dans Préférences.
+Pinned	Épinglé
+Ready to play	Prêt à jouer
+Continue playing	Reprendre
+What Boost does in a game	Ce que fait Boost quand tu joues
+Pick apps to close for games	Choisis les applis à fermer quand tu joues
+Boost closes 1 app	Boost ferme 1 appli
+Boost closes {0} apps	Boost ferme {0} applis
+Your games	Tes jeux
+Updating	Mise à jour…
+Update waiting	À mettre à jour
+Steam is downloading the update.	Steam télécharge la mise à jour.
+The update is paused. Resume it in Steam.	La mise à jour est en pause. Reprends-la dans Steam.
+Steam holds this update until Play. Start it now and skip the wait later.	Steam ne lancera cette mise à jour que quand tu appuieras sur Jouer. Lance-la maintenant pour gagner du temps.
+1 game has an update waiting	1 jeu a une mise à jour en attente
+{0} games have updates waiting	{0} jeux ont des mises à jour en attente
+Almost done	Presque fini
+{0} left to download	Encore {0} à télécharger
+{0} to download · {1} not started	{0} à télécharger · {1} pas commencées
+Update in Steam	Mettre à jour dans Steam
+Your PC	Ton PC
+See how	Voir comment
+Open display settings	Ouvrir les paramètres d'affichage
+Set up Boost	Configurer Boost
+{0}: {1} of memory right now. Boost can free it for games.	{0} : {1} de mémoire en ce moment. Boost peut la libérer pour jouer.
+{0} Boost closes {1} [[1|app|apps]] for games.	{0} Boost ferme {1} [[1|appli|applis]] quand tu joues.
+Choose apps	Choisir les applis
+Open My PC	Ouvrir Mon PC
+Couldn't load the playtime	Impossible de lire ton temps de jeu
+Open Stats to try again.	Ouvre Stats pour réessayer.
+Most played: {0}	Le plus joué : {0}
+Play something and it shows here.	Joue à quelque chose et ça s'affichera ici.
+Couldn't check	Vérification impossible
+Open Discover to check again.	Crit vérifiera à nouveau quand tu ouvriras Découvrir.
+Nothing free right now	Rien de gratuit pour l'instant
+{0} is free in {1}.	{0} sera gratuit dans {1}.
+Free on Epic Games. Time left: {0}.	Gratuit sur Epic Games. Temps restant : {0}.
+Free on Epic Games, with {0} more. Time left: {1}.	Gratuit sur Epic Games, avec {0} autres. Temps restant : {1}.
+All news	Toutes les actualités
+Finding your games…	Recherche de tes jeux…
+No games found yet	Aucun jeu trouvé pour l'instant
+Steam, Epic Games, Xbox, Battle.net and more are found on their own. Anything else goes in by hand.	Crit trouve les jeux de Steam, Epic Games, Xbox, Battle.net et d'autres. Tu peux ajouter n'importe quel autre jeu toi-même.
+{0} found	{0} trouvés
+Updating, {0} to go	Mise à jour, encore {0}
+Unpacking the update	Décompression de la mise à jour
+Update paused, {0} to go	Mise à jour en pause, encore {0}
+Update paused	Mise à jour en pause
+{0} update waiting	Mise à jour de {0} en attente
+Paused	En pause
+Update	Mettre à jour
+The connection keeps dropping	Ta connexion décroche
+Games may freeze or jump. Use a cable, or move closer to the router.	Les jeux peuvent se figer ou sauter. Utilise un câble, ou rapproche-toi de ton routeur.
+Games may freeze or jump. Restart the router, then check again.	Les jeux peuvent se figer ou sauter. Redémarre ton routeur, puis vérifie à nouveau.
+Great for online games	Parfait pour les jeux en ligne
+Fast and steady. Nothing to fix.	Rapide et stable. Rien à corriger.
+Good for online games	Bien pour les jeux en ligne
+Most online games will feel smooth.	La plupart des jeux en ligne seront fluides.
+Fine for most games	Correct pour la plupart des jeux
+Fast shooters may feel a little slow. A cable gives a steadier ping than Wi-Fi.	Les FPS nerveux peuvent sembler un peu lents. Un câble donne un ping plus stable que le Wi-Fi.
+Fast shooters may feel a little slow. Pause downloads and check again.	Les FPS nerveux peuvent sembler un peu lents. Mets les téléchargements en pause et vérifie à nouveau.
+Too slow for fast games	Trop lent pour les jeux rapides
+Online games may lag. Use a cable, or move closer to the router.	Les jeux en ligne peuvent laguer. Utilise un câble, ou rapproche-toi de ton routeur.
+Online games may lag. Pause downloads, or restart the router.	Les jeux en ligne peuvent laguer. Mets les téléchargements en pause, ou redémarre ton routeur.
+under a minute	moins d'une minute
+Cable	Câble
+Wi-Fi	Wi-Fi
+Mobile data	Données mobiles
+VPN, which adds ping	VPN, qui ajoute du ping
+Connected	Connecté
+Ping	Ping
+Game servers	Serveurs de jeu
+Download	Téléchargement
+Upload	Envoi
+No connection	Pas de connexion
+No internet. Check the cable or Wi-Fi, then try again.	Crit n'a pas pu accéder à internet. Vérifie ton câble ou ton Wi-Fi, puis réessaie.
+How good is the connection?	Que vaut ta connexion ?
+Ping to where games are hosted, how steady it is, and download speed.	Découvre ton ping vers les endroits où les jeux sont hébergés, sa stabilité et ta vitesse de téléchargement.
+Check my connection	Tester ma connexion
+Near you	Près de toi
+Whole world	Monde entier
+Takes about 20 seconds and up to 150 MB of data.	Prend environ 20 secondes et jusqu'à 150 Mo de données.
+In a match	En partie
+{0} ms	{0} ms
+Fast	Rapide
+Good	Bien
+Okay	Correct
+Slow	Lent
+Steadiness	Stabilité
+Steady	Stable
+Shaky	Instable
+Packet loss	Perte de paquets
+{0} of {1}	{0} sur {1}
+Fine	Bon
+Too many	Trop
+Low, steady ping makes online games feel quick. Lost packets make them jump.	Avec un ping bas et stable, les jeux en ligne sont réactifs. Les paquets perdus les font sauter.
+Downloads	Téléchargements
+to download {0} ({1})	pour télécharger {0} ({1})
+to download a 60 GB game	pour télécharger un jeu de 60 Go
+Enough to stream	Suffisant pour streamer
+Low for streaming	Trop bas pour streamer
+Measuring download speed…	Mesure de ta vitesse de téléchargement…
+Download speed, and how long the biggest game would take.	Ta vitesse de téléchargement, et le temps que prendrait ton plus gros jeu.
+Plays on {0}	Se joue sur {0}
+After a check, online games show their nearest server here, next to the older checks.	Après un test, tes jeux en ligne affichent ici leur serveur le plus proche, avec tous tes tests.
+Ping, check by check	Le ping, test après test
+{0}: {1} ms, {2} Mbps. {3}	{0} : {1} ms, {2} Mbit/s. {3}
+The internet stayed steady. Still lagged? That was the game's own server.	Ta connexion est restée stable. Si le jeu a quand même lagué, c'était son propre serveur.
+Ping stayed steady.	Ton ping est resté stable.
+The jumps came from the home network. Use a cable, or move closer to the router.	Les sauts venaient de ton réseau à la maison. Utilise un câble, ou rapproche-toi de ton routeur.
+The internet jumped. Maybe another device was downloading, or the provider had trouble.	Ta connexion a sauté. Un autre appareil télécharge peut-être, ou ton fournisseur internet a eu un souci.
+Ping is high to everything, so it's the internet provider, not the game.	Ton ping est élevé partout, donc c'est ton fournisseur internet, pas le jeu.
+That server is far away, so ping is high there. Pick a closer one if the game has it.	Le serveur du jeu est loin de toi, donc ton ping y est élevé. Choisis un serveur ou une région plus proche si le jeu en propose.
+The game's own server lagged, and everyone in it felt it. Try another one.	Le serveur du jeu a lagué, et tout le monde l'a senti. Rejoins un autre serveur.
+Lag guard stays off	L'anti-lag reste désactivé
+Windows needs an OK to slow a download.	Windows a besoin de ton accord pour ralentir un téléchargement.
+Lag guard	Anti-lag
+Waiting for the OK in Windows' own window.	En attente de ton accord dans la fenêtre de Windows.
+When a download makes the game lag, it gets slowed down until ping is back. Windows asks for an OK once.	Quand un téléchargement sur ce PC ralentit ton jeu, Crit ralentit le téléchargement jusqu'à ce que ton ping revienne. Windows te demande ton accord une seule fois.
+Slowing {0} so the game gets the internet.	{0} est ralenti pour que ton jeu ait la connexion.
+Watching the ping. All clear.	Surveille le ping. Tout va bien.
+Watching the ping.	Ton ping est surveillé pendant que tu joues.
+{0}: slowing {1} took ping from {2} to {3} ms.	{0} : ralentir {1} a fait passer ton ping de {2} à {3} ms.
+On from the next game.	Activé. Il surveille ton ping dès ton prochain jeu.
+ms ping	ms de ping
+[[0|jump|jumps]]	[[0|saut|sauts]]
+PC	PC
+{0}: {1} ms	{0} : {1} ms
+Lost	Perdu
+Android phone	Téléphone Android
+Browser	Navigateur
+The code to scan with the phone	Le code à scanner avec ton téléphone
+The phone needs that permission. Nothing changed.	Crit a besoin de cette autorisation pour joindre ton téléphone. Rien n'a changé.
+FPS and temperatures next to the screen	FPS et températures à côté de ton écran
+Save a clip, watch it on the phone	Sauvegarde un clip et regarde-le sur ton téléphone
+Start a game from the couch	Lance un jeu depuis le canapé
+Turn the game down and voices up	Baisse le jeu et monte les voix
+The phone, right next to the game	Ton téléphone, à côté de ton jeu
+Waiting for Windows…	En attente de Windows…
+Only allowed phones on the same Wi-Fi get in. Nothing to install.	Seuls les téléphones de ton Wi-Fi que tu autorises peuvent se connecter. Rien à installer.
+Windows asks once to let phones on the Wi-Fi in. Nothing to install.	Windows te demande une fois d'autoriser les téléphones de ton Wi-Fi à joindre Crit. Rien à installer.
+{0} connected	{0} connecté
+A phone wants to connect	Un téléphone veut se connecter
+{0} wants to connect	{0} veut se connecter
+It can start games, change the sound and see clips. Only allow a phone you know.	Il peut lancer tes jeux, changer le son et voir tes clips. Autorise-le seulement si c'est ton téléphone.
+Allow	Autoriser
+Don't allow	Refuser
+Phones can't connect yet	Les téléphones ne peuvent pas encore se connecter
+Allow Crit	Autoriser Crit
+Turn off	Désactiver
+Scan it with the phone's camera	Scanne-le avec l'appareil photo de ton téléphone
+Phone and PC have to be on the same Wi-Fi.	Ton téléphone doit être sur le même Wi-Fi que ton PC.
+On Android there's an app too.	Sur Android, tu peux aussi y installer Crit comme une appli.
+Can't scan? Open this on the phone and type the numbers:	Impossible de scanner ? Ouvre ceci dans le navigateur de ton téléphone et tape les chiffres :
+Phones	Tes téléphones
+Connected now	Connecté maintenant
+Seen {0}	Vu {0}
+Take back Windows' permission	Retirer l'autorisation de Windows
+Empty	Vide
+Selected games	Jeux sélectionnés
+{0} selected	{0} sélectionnés
+Add to list	Ajouter à une liste
+Remove from list	Retirer de la liste
+Name a new list	Nommer une nouvelle liste
+Make list	Créer la liste
+Lists	Tes listes
+Lists show up next to Favorites. Deleting one keeps its games.	Les listes s'affichent à côté des favoris. En supprimer une garde ses jeux.
+List name	Nom de la liste
+Move up	Monter
+Move down	Descendre
+Delete list	Supprimer la liste
+Picking from {0}	Choix parmi {0}
+Last played {0} · {1} so far	Joué {0} · {1} jusqu'ici
+Never played this one	Jamais joué
+Pick another	En choisir un autre
+Look	Apparence
+Library	Bibliothèque
+Playing	En jeu
+Shortcuts	Raccourcis
+Data	Tes données
+Updates and about	Mises à jour et à propos
+Language	Langue
+Animations	Animations
+Update automatically	Mettre à jour automatiquement
+Game folders	Dossiers de jeux
+When a game starts	Quand un jeu se lance
+Make room for the game	Faire de la place à ton jeu
+Sound when you press Play	Son quand tu appuies sur Jouer
+Show what Boost did	Montrer ce que Boost a fait
+Count playtime	Compter le temps de jeu
+Size of the bar	Taille de la barre
+Where it is	Emplacement
+The last game on it	Le dernier jeu dessus
+Pictures and colors	Images et couleurs
+Hide by itself	Se cacher toute seule
+Music and videos	Musique et vidéos
+See-through	Transparente
+Tell me things	Me prévenir
+Start with Windows	Démarrer avec Windows
+Start hidden	Démarrer masqué
+Keep running when closed	Continuer après la fermeture
+Turn on like a console	Démarrer comme une console
+Open it with a controller	L'ouvrir quand j'utilise une manette
+Console start	Démarrage console
+Save a clip	Sauvegarder un clip
+Quick panel	Panneau rapide
+Bring Crit to the front	Mettre Crit au premier plan
+Send crash reports	Envoyer les rapports de plantage
+Data folder	Dossier des données
+Save a backup	Créer une sauvegarde
+Restore a backup	Restaurer une sauvegarde
+Import from Anti-Gravity	Importer depuis Anti-Gravity
+Clear playtime history	Effacer l'historique de jeu
+Check for updates	Rechercher des mises à jour
+Install updates automatically	Installer les mises à jour automatiquement
+Steam library added. Looking for its games…	Bibliothèque Steam ajoutée. Recherche de ses jeux…
+Backup saved	Sauvegarde créée
+Keep it somewhere safe, or take it to another PC.	Garde-la en lieu sûr, ou emporte-la sur un autre PC.
+Backup restored	Sauvegarde restaurée
+Settings and lists are back.	Tes réglages et tes listes sont de retour.
+Settings and lists are back, with {0} play [[0|session|sessions]].	Tes réglages et tes listes sont de retour, avec {0} [[0|session|sessions]] de jeu.
+Clear playtime history?	Effacer l'historique de jeu ?
+Every counted session goes from Stats. A copy stays in the data folder.	Toutes les sessions comptées par Crit sont retirées de Stats. Une copie reste dans ton dossier des données.
+Clear history	Effacer l'historique
+Preferences	Préférences
+Find a setting	Trouver un réglage
+An update is ready	Une mise à jour est prête
+Make it yours	À ton image
+Colors, background, shapes, font, menu and home screen.	Tes couleurs, le fond, les formes, la police, le menu et l'accueil.
+Customize	Personnaliser
+Own colors from Customize are on. Pick one here to swap.	Tu utilises tes propres couleurs depuis Personnaliser. Choisis-en une ici pour la prendre à la place.
+Games keep the names their stores give them.	Tes jeux gardent les noms que leur donnent leurs boutiques.
+Same as Windows follows the animation setting there.	Comme Windows suit ton réglage d'animations de Windows.
+Same as Windows	Comme Windows
+New games appear and uninstalled ones disappear within a few seconds.	Les nouveaux jeux apparaissent et les jeux désinstallés disparaissent en quelques secondes.
+Update the library automatically	Mettre à jour la bibliothèque automatiquement
+Steam libraries are found on their own. Add one only if games are missing.	Crit trouve tes bibliothèques Steam tout seul. N'en ajoute une que s'il manque des jeux.
+Add folder…	Ajouter un dossier…
+Remove {0}	Retirer {0}
+What this window does. It comes back when the game closes.	Ce que fait la fenêtre de Crit. Elle revient quand le jeu se ferme.
+Stay open	Rester ouverte
+Minimize	Se réduire
+When a game covers Crit, the window closes and a picture stands in, so the game gets the memory. One click and it's all back.	Quand un jeu recouvre Crit, sa fenêtre se ferme et une image prend sa place : ton jeu récupère la mémoire. Clique dessus et tu reviens où tu étais.
+A short sound as the game starts.	Un son court au lancement de ton jeu.
+A small note in the corner when a game starts.	Une petite note dans le coin quand un jeu se lance.
+Counts the time, however a game starts.	Compte ton temps, quelle que soit la façon de lancer le jeu.
+Clip length, mic and picture.	La durée d'un clip, ton micro et l'image.
+Open Clips	Ouvrir Clips
+The Crit bar	La barre Crit
+The clock, the music, quick buttons and the game's numbers in one small bar. Drag it to any edge or leave it floating. Right click for more.	L'heure, la musique, des boutons rapides et les chiffres du jeu dans une petite barre. Fais-la glisser vers n'importe quel bord ou laisse-la flotter. Clic droit pour plus.
+Small	Petit
+Medium	Moyen
+Large	Grand
+Top	Haut
+Bottom	Bas
+Left	Gauche
+Right	Droite
+Floating	Flottante
+One press plays it.	Un clic et il se lance.
+The game's picture and the song's colors light it up. Without them it's plain and dark.	L'image du jeu et les couleurs du morceau l'illuminent. Sans elles, elle est simple et sombre.
+Slips to the edge when a window needs its place. In a game it only comes out to say something.	Se glisse au bord quand une fenêtre a besoin de sa place. En jeu, elle ne sort que pour dire quelque chose.
+Spotify, YouTube, Netflix and more: what's playing, with its volume.	Spotify, YouTube, Netflix et d'autres : ce qui passe, avec son volume.
+Lets a little of what's behind it show.	Laisse voir un peu ce qu'il y a derrière.
+When a game is done updating or installing, and when a drive is almost full. Never during a game.	Quand un jeu a fini sa mise à jour ou son installation, et quand un disque est presque plein. Jamais pendant une partie.
+With a controller	Avec une manette
+All games on the whole screen, for a TV and a controller. F11 works too.	Tes jeux en plein écran, pensé pour une télé et une manette. F11 l'ouvre aussi.
+Press any button on the controller and console mode opens.	N'importe quel bouton de ta manette fait passer Crit en mode console.
+Sign in to Windows with a controller in hand and it's straight to console mode.	Ton PC passe directement en mode console après ta connexion à Windows, la manette en main.
+Its own start screen and sound. Any button skips it.	Son propre écran de démarrage et son propre son. N'importe quel bouton le passe.
+Read again	Relire
+In the background	En arrière-plan
+So playtime and Boost work without opening Crit first.	Pour que le temps de jeu et Boost marchent sans ouvrir Crit d'abord.
+Starts quietly, as a small icon next to the clock.	Au démarrage de Windows, Crit attend dans une petite icône près de l'horloge et n'ouvre pas sa fenêtre.
+Closing the window keeps it running next to the clock. Quit from the icon there.	Fermer la fenêtre laisse Crit actif près de l'horloge. Quitte-le depuis son icône.
+In any game	Dans n'importe quel jeu
+A picture of the game's screen.	Une image de l'écran où se trouve ton jeu.
+The last moments of the game.	Les derniers instants du jeu auquel tu joues.
+Shows or hides it.	L'affiche ou le masque.
+Each app's volume, and buttons for the overlay, crosshair and clips.	Le volume de chaque appli, et des boutons pour l'overlay, le réticule et les clips.
+Click one, then press the new keys. Ctrl, Alt or Shift goes with it; F keys and mouse side buttons work alone.	Clique sur l'un d'eux, puis appuie sur les touches voulues. Il faut Ctrl, Alt ou Maj ; les touches F et les boutons latéraux de la souris marchent seuls.
+In Crit's window	Dans la fenêtre de Crit
+Search everything	Tout rechercher
+Go to a page	Aller à une page
+Check for new games	Rechercher de nouveaux jeux
+Go back	Revenir en arrière
+Close what's open	Fermer ce qui est ouvert
+Everything stays on this PC	Tout reste sur ce PC
+No account, and nothing personal is sent. Goes online only for game pictures and news, free games, its own updates, Lag guard in a game, and the connection check when it's pressed.	Pas de compte, et rien sur toi n'est envoyé. Crit ne va en ligne que pour les images et actualités des jeux, les jeux gratuits, ses propres mises à jour, l'anti-lag pendant que tu joues et le test de connexion quand tu le lances.
+After a crash, send what broke and where, with the Crit and Windows versions. Never a name, PC, game or file.	Si Crit plante, envoie ce qui n'a pas marché et où dans Crit, avec les versions de Crit et de Windows. Jamais ton nom, ton PC, tes jeux ou tes fichiers.
+Settings, favorites, lists and playtime in one file. No pictures or clips.	Tes réglages, favoris, listes et temps de jeu dans un seul fichier. Les images et les clips n'y sont pas.
+Save…	Enregistrer…
+Its settings and lists replace the ones here. Its playtime gets added.	Ses réglages et ses listes remplacent ceux d'ici. Son temps de jeu s'ajoute au tien.
+Restore…	Restaurer…
+Playtime, favorites, hidden games and covers from Crit's old name. The old files stay as they are.	Temps de jeu, favoris, jeux masqués et jaquettes de l'ancien nom de Crit. Les anciens fichiers restent tels quels.
+Import…	Importer…
+Clears what Crit counted. Playtime from the stores stays.	Retire les sessions comptées par Crit. Le temps de jeu de tes boutiques ne change pas.
+Clear…	Effacer…
+What's new	Nouveautés
+Looks for a newer version every few hours.	Crit cherche une nouvelle version toutes les quelques heures.
+Goes in the next time Crit opens. Off means it waits for a press.	À la prochaine ouverture de Crit. Si c'est désactivé, tu choisis quand.
+Open-source parts	Composants open source
+Crit is built with Rust, Tauri, Leptos, Serde, Tokio, sysinfo, NVML wrapper, xcap, ureq, notify, the windows crate and many smaller crates (mostly MIT or Apache 2.0), Lucide icons (ISC), store marks from Simple Icons (CC0) and Material Design Icons (Apache 2.0), and the Space Grotesk, Manrope, Chakra Petch, Cinzel, Nunito, Orbitron, Press Start 2P and Russo One typefaces (SIL Open Font License 1.1). Their full licenses are in the licences folder next to Crit.exe.	Crit est fait avec Rust, Tauri, Leptos, Serde, Tokio, sysinfo, NVML wrapper, xcap, ureq, notify, la crate windows et beaucoup de crates plus petites (surtout MIT ou Apache 2.0), les icônes Lucide (ISC), les logos des boutiques de Simple Icons (CC0) et Material Design Icons (Apache 2.0), et les polices Space Grotesk, Manrope, Chakra Petch, Cinzel, Nunito, Orbitron, Press Start 2P et Russo One (SIL Open Font License 1.1). Leurs licences complètes sont dans le dossier licences à côté de Crit.exe.
+No setting by that name	Aucun réglage de ce nom
+Try another word, like sound, color or startup.	Essaie un autre mot, comme son, couleur ou démarrage.
+games found	jeux trouvés
+Add Ctrl, Alt or Shift, so typing in games doesn't set it off. F keys work on their own.	Ajoute Ctrl, Alt ou Maj, pour que taper dans un jeu ne le déclenche pas. Les touches F marchent seules.
+Use a letter, number or F key with it.	Utilise une lettre, un chiffre ou une touche F avec.
+Press keys or a mouse side button…	Appuie sur des touches ou un bouton latéral de la souris…
+Mouse back	Souris : précédent
+Mouse forward	Souris : suivant
+Turn this shortcut off	Désactiver ce raccourci
+Checked {0}.	Vérifié {0}.
+Update checks are off	La recherche de mises à jour est désactivée
+This is Crit {0}. Turn it on below for new versions.	Tu as Crit {0}. Active-la plus bas pour recevoir les nouvelles versions.
+Crit {0}	Crit {0}
+Checks a minute after opening, then every few hours.	Crit vérifie une minute après son ouverture, puis toutes les quelques heures.
+Checking for updates…	Recherche de mises à jour…
+This is Crit {0}.	Tu as Crit {0}.
+All up to date	Tout est à jour
+Crit {0} is the newest version. {1}	Crit {0} est la dernière version. {1}
+Downloading Crit {0}	Téléchargement de Crit {0}
+{0}% · Continues in the background.	{0} % · Continue en arrière-plan.
+Crit {0} is ready	Crit {0} est prêt
+Restart to install it. Takes a few seconds.	Redémarre Crit pour l'installer. Ça prend quelques secondes.
+Couldn't update	Mise à jour impossible
+Something went wrong.	Quelque chose n'a pas marché.
+Check now	Vérifier maintenant
+Restart to update	Redémarrer pour mettre à jour
+High end	Haut de gamme
+Strong	Puissant
+Ready for most games	Prêt pour la plupart des jeux
+Light games	Jeux légers
+Showing	Affiché
+On with games	Avec les jeux
+All good	Tout va bien
+{0} to fix	{0} à corriger
+My PC	Mon PC
+{0} The stutter check found {1} [[1|thing|things]] to fix.	{0} Le test de saccades a trouvé {1} [[1|chose|choses]] à corriger.
+How to fix it	Comment corriger
+Fix it in Settings	Corriger dans Paramètres
+Specs	Config
+Processor	Processeur
+{0} cores	{0} cœurs
+Graphics	Graphismes
+In use	Utilisé
+Memory	Mémoire
+Video memory	Mémoire vidéo
+For games	Pour les jeux
+For the PC	Pour le PC
+How games ran	Comment tes jeux ont tourné
+Boosting {0}	Boost actif pour {0}
+Boost is off	Boost est désactivé
+Ready for the next game	Prêt pour ton prochain jeu
+Nothing to close	Rien à fermer
+{0} didn't close	{0} ne s'est pas fermé
+Closed {0} [[0|app|apps]], {1} freed	{0} [[0|appli fermée|applis fermées]], {1} libérés
+Closed {0} [[0|app|apps]]	{0} [[0|appli fermée|applis fermées]]
+Still open: {0}. Nothing gets forced to close.	Encore ouvertes : {0}. Crit ne force jamais une appli à se fermer.
+{0} stays open from now on	{0} reste ouvert désormais
+For this game, {0} stays open.	Pour ce jeu, {0} reste ouvert.
+For this game, {0} closes too.	Pour ce jeu, {0} se ferme aussi.
+For this game, {0} stays open and {1} closes too.	Pour ce jeu, {0} reste ouvert et {1} se ferme aussi.
+Off from the next game. This one stays boosted until it closes.	Désactivé dès ton prochain jeu. Celui-ci garde Boost jusqu'à sa fermeture.
+All of this happens when a game starts and gets undone when it closes, even after a crash.	Crit fait ces étapes au lancement d'un jeu et les annule quand il se ferme, même après un plantage.
+Full power	Pleine puissance
+Fastest Windows power plan, and the game goes first	Utilise le mode d'alimentation le plus rapide de Windows et donne la priorité à ton jeu
+Off: the power plan stays as it is	Désactivé : ton mode d'alimentation reste tel quel
+Close apps	Fermer les applis
+No apps picked yet: pick some below	Aucune appli choisie pour l'instant : choisis-en plus bas
+Undo it all	Tout annuler
+Power plan back, closed apps open again	Rétablit ton mode d'alimentation et rouvre les applis fermées
+Power plan back. Closed apps stay closed	Rétablit ton mode d'alimentation. Les applis fermées le restent
+Apps to close	Applis à fermer
+Closes them now, without waiting for a game	Les ferme maintenant, sans attendre un jeu
+Closing…	Fermeture…
+Close now, free {0}	Fermer maintenant et libérer {0}
+Pick what's not needed in a game. Apps are asked to close, never forced. The game's own launcher stays open.	Choisis les applis dont tu n'as pas besoin en jouant. Crit leur demande de se fermer et ne les force jamais. Le launcher dont ton jeu a besoin reste ouvert.
+Closed {0}	{0} fermé
+Open again	Rouvrir
+Not running now	Pas ouverte en ce moment
+Using {0} now. Tabs come back only if it's set to reopen them	Utilise {0} en ce moment. Tes onglets ne reviennent que s'il est réglé pour les rouvrir
+Using {0} now	Utilise {0} en ce moment
+Stop closing {0}	Ne plus fermer {0}
+No apps picked. Boost still switches to full power.	Aucune appli choisie. Boost passe quand même en pleine puissance.
+Running now	Ouvertes maintenant
+For an app that isn't running	Pour une appli qui n'est pas ouverte
+Another app	Une autre appli
+Close {0} when a game starts	Fermer {0} au lancement d'un jeu
+Switched to {0}	Passé en {0}
+, freed {0}	, {0} libérés
+Closed {0}{1}	{0} fermé{1}
+Didn't close: {0}	Ne s'est pas fermé : {0}
+Still running in the background: {0}	Encore actif en arrière-plan : {0}
+Kept open for this game: {0}	Resté ouvert pour ce jeu : {0}
+Opened {0} again	{0} rouvert
+Nothing needed to change	Rien n'avait besoin de changer
+Undone when the game closes	Annulé quand le jeu se ferme
+Everything was put back	Tout a été remis en place
+Putting things back…	Remise en place…
+Boosting now	Boost actif
+Last game	Dernier jeu
+Open them again now	Les rouvrir maintenant
+Quiet pop-ups	Pop-ups silencieux
+Windows can keep messages for after the game. Look for “When playing a game”.	Windows peut retenir les messages pendant que tu joues et les garder pour après. Cherche « Lorsque je joue à un jeu ».
+Open Windows settings	Ouvrir les Paramètres Windows
+Boost only runs during a game. Apps are asked to close, never forced, and everything goes back after, even if the PC crashes.	Boost n'agit que pendant que tu joues. Crit demande aux applis de se fermer, ne les force jamais, et remet tout en place après, même si le PC plante.
+Everything is back the way it was	Tout est redevenu comme avant
+{0} [[0|switch|switches]] turned on	{0} [[0|réglage activé|réglages activés]]
+Saved. They stay on after Crit closes.	Enregistré. Ils restent activés quand tu fermes Crit.
+Windows didn't allow: {0}.	Windows a refusé : {0}.
+of {0}	sur {0}
+Reading the settings…	Lecture de tes réglages…
+Fully tuned	Entièrement optimisé
+More to turn on	Encore à activer
+Saved in Windows itself, so they stay on without Crit. Turn one off and the old setting is back.	Enregistrés dans Windows même, donc ils restent activés quand Crit est fermé. En désactiver un remet ton ancien réglage.
+Turn them on again if a Windows update turns them off	Les réactiver si une mise à jour de Windows les désactive
+Turn on all	Tout activer
+Put everything back	Tout remettre comme avant
+Couldn't read the Windows settings	Impossible de lire tes réglages Windows
+Faster Windows	Windows plus rapide
+Quieter Windows	Windows plus discret
+{0} of {1} on	{0} sur {1} activés
+Windows turned it off	Windows l'a désactivé
+{0} files were in use and weren't deleted.	{0} fichiers étaient utilisés et n'ont pas été supprimés.
+Freed {0}	{0} libérés
+Couldn't read the drives	Impossible de lire tes disques
+Local drive	Disque local
+ (hard drive)	 (disque dur)
+{0} free of {1}	{0} libres sur {1}
+{0} used by games, {1} free	{0} pris par les jeux, {1} libres
+Games: {0}	Jeux : {0}
+Safe to clear: {0}	Nettoyable sans risque : {0}
+Everything else: {0}	Tout le reste : {0}
+Uninstall {0}	Désinstaller {0}
+{0} more	{0} de plus
+{0} games take {1}	{0} jeux prennent {1}
+Not played in 3 months: {0}	Pas joués depuis 3 mois : {0}
+How to show games	Comment afficher tes jeux
+Map	Carte
+No installed games found yet.	Aucun jeu installé trouvé pour l'instant.
+Safe to clear	Nettoyable sans risque
+Everything else	Tout le reste
+Just leftovers. Windows and games make them again if they need to.	Des restes que Windows et les jeux recréent quand ils en ont besoin.
+All clean	Tout est propre
+Nothing to clear right now.	Rien à nettoyer pour l'instant.
+Clear {0}	Nettoyer {0}
+Recycle Bin	Corbeille
+{0} in {1} [[1|item|items]]	{0} dans {1} [[1|élément|éléments]]
+Couldn't be read	Lecture impossible
+Empty the Recycle Bin?	Vider la corbeille ?
+This deletes {0} for good. There's no undo.	Ça supprime {0} pour de bon. Pas de retour possible.
+Empty it	La vider
+Empty…	Vider…
+Drives	Disques
+Graphics card	Carte graphique
+Screen	Écran
+Holds the games	Contient tes jeux
+SSDs load games faster than hard drives.	Un SSD charge les jeux plus vite qu'un disque dur.
+Holds what the game is using	Contient ce que ton jeu utilise
+Games stutter when it runs out.	Les jeux saccadent quand elle est pleine.
+Runs the game	Fait tourner le jeu
+Its rules, physics and characters.	Ses règles, sa physique et ses personnages.
+Draws the picture	Dessine l'image
+Most of the FPS comes from here.	Elle décide de la plupart de tes FPS.
+Shows the picture	Affiche l'image
+Higher refresh rate, more frames, smoother motion.	Une fréquence plus haute montre plus d'images, donc les mouvements sont plus fluides.
+{0}\nProcessor: {1} ({2} cores, {3} threads)\nMemory: {4}\n	{0}\nProcesseur : {1} ({2} cœurs, {3} threads)\nMémoire : {4}\n
+Graphics: {0} ({1}){2}\n	Graphismes : {0} ({1}){2}\n
+, driver {0}	, pilote {0}
+Screen: {0}×{1} at {2} Hz\n	Écran : {0}×{1} à {2} Hz\n
+Drive {0} {1} ({2} free)\n	Disque {0} {1} ({2} libres)\n
+None found	Aucun trouvé
+{0} [[0|drive|drives]], {1}	{0} [[0|disque|disques]], {1}
+{0} and {1} more	{0} et {1} de plus
+in use	utilisé
+Couldn't copy. Click inside Crit, then try again.	Copie impossible. Clique dans Crit, puis réessaie.
+Couldn't read the PC's parts	Impossible de lire les composants de ton PC
+Copy specs	Copier la config
+See the whole PC	Voir tout le PC
+Free space	Espace libre
+Total	Total
+Cores	Cœurs
+Threads	Threads
+Temperature	Température
+Driver	Pilote
+Refresh rate	Fréquence
+{0} can run at {1} Hz.	{0} peut monter à {1} Hz.
+Display settings	Paramètres d'affichage
+Runs at {0} MT/s, but can run at {1}.	Tourne à {0} MT/s, mais peut monter à {1}.
+Plenty for any game.	Largement assez pour tous les jeux.
+Enough for most games.	Assez pour la plupart des jeux.
+Some new games need 16 GB.	Certains nouveaux jeux demandent 16 Go.
+Also in this PC: {0}	Aussi dans ce PC : {0}
+The last minute	La dernière minute
+Highest	Maximum
+Hard drive	Disque dur
+Drive	Disque
+{0} · Windows is here	{0} · Windows est ici
+Screen {0}	Écran {0}
+Not needed at startup. It opens when you start one of its games.	Inutile au démarrage. Il s'ouvre quand tu lances un de ses jeux.
+Off means messages and calls wait until it's opened.	Désactivé, les messages et les appels attendent que tu l'ouvres.
+Off means files don't sync until it's opened.	Désactivé, tes fichiers ne se synchronisent pas avant que tu l'ouvres.
+Not needed at startup. Open it for music.	Inutile au démarrage. Ouvre-le quand tu veux de la musique.
+Not needed at startup. It opens a little slower the first time.	Inutile au démarrage. Il s'ouvre un peu plus lentement la première fois.
+Couldn't read the startup apps	Impossible de lire tes applis au démarrage
+Part of Windows or another program. It stays as it is.	Fait partie de Windows ou d'un autre programme. Il reste tel quel.
+This one can't be changed here.	Celui-ci ne peut pas être changé ici.
+No apps open with Windows	Aucune appli ne s'ouvre avec Windows
+1 app opens with Windows	1 appli s'ouvre avec Windows
+{0} apps open with Windows	{0} applis s'ouvrent avec Windows
+Turned off, they stay installed and still open anytime.	Elles restent installées quand tu les désactives, et tu peux les ouvrir quand tu veux.
+They're using {0} of memory right now. Turned off, an app stays installed and just doesn't start with the PC.	Elles utilisent {0} de mémoire en ce moment. Une appli désactivée reste installée, et ton PC démarre sans elle la prochaine fois.
+Windows settings	Paramètres Windows
+Memory used by each startup app	Mémoire utilisée par chaque appli au démarrage
+About the same as {0}.	À peu près comme {0}.
+{0} times as much as {1}.	{0} fois plus que {1}.
+{0}% more than {1}.	{0} % de plus que {1}.
+{0}% less than {1}.	{0} % de moins que {1}.
+All of it in {0}.	Tout sur {0}.
+Mostly {0}.	Surtout {0}.
+About half of it in {0}.	Environ la moitié sur {0}.
+Top game: {0}.	Ton jeu numéro un : {0}.
+Longest session	Plus longue session
+Best streak	Meilleure série
+{0} [[0|day|days]]	{0} [[0|jour|jours]]
+played in a row	de jeu d'affilée
+Biggest day	Plus grosse journée
+About {0} a day.	Environ {0} par jour.
+The last 7 days	Les 7 derniers jours
+Played on {0} of {1} days.	Tu as joué {0} jours sur {1}.
+Played on {0} [[0|day|days]].	Tu as joué {0} [[0|jour|jours]].
+How far back	Jusqu'où remonter
+Week	Semaine
+Month	Mois
+Year	Année
+Playtime isn't being counted. Turn it on	Le temps de jeu n'est pas compté. Activer
+Earlier	Plus tôt
+Later	Plus tard
+Nothing played here yet	Rien de joué ici pour l'instant
+Play something with Crit open, or look further back.	Joue à quelque chose avec Crit ouvert, ou remonte plus loin.
+Make a picture to share	Faire une image à partager
+Month by month	Mois par mois
+Day by day	Jour par jour
+nothing played	rien de joué
+Nothing	Rien
+Back to most played	Retour aux plus joués
+Most played	Les plus joués
+Show fewer	En afficher moins
+Show all {0}	Afficher les {0}
+Nothing played	Rien de joué
+No games ran on this day.	Aucun jeu n'a tourné ce jour-là.
+{0} in {1} [[1|game|games]]	{0} dans {1} [[1|jeu|jeux]]
+{0} to {1}	De {0} à {1}
+See {0} [[0|clip or screenshot|clips and screenshots]]	Voir {0} [[0|clip ou capture|clips et captures]]
+Couldn't finish the check	Impossible de terminer le test
+Nothing here should make games stutter	Rien ici ne devrait faire saccader tes jeux
+Looks good, with {0} [[0|thing|things]] worth a look	Ça semble bon, avec {0} [[0|point|points]] à regarder
+One thing is likely to cause stutter	Une chose cause sûrement des saccades
+{0} things are likely to cause stutter	{0} choses causent sûrement des saccades
+ to fix	 à corriger
+ worth a look	 à regarder
+ fine	 en ordre
+Already fine	Déjà en ordre
+PlayStation controller	Manette PlayStation
+Xbox controller	Manette Xbox
+Controller	Manette
+Create	Create
+Options	Options
+Menu	Menu
+Paddle {0}	Palette {0}
+Touchpad	Pavé tactile
+Button {0}	Bouton {0}
+Centered · {0}% off	Centré · décalé de {0} %
+Possible drift: {0}% off center	Drift possible : décalé de {0} %
+{0}% pushed	Poussé à {0} %
+No controller yet	Pas encore de manette
+Every button works.	Tous les boutons marchent.
+{0} of {1} buttons pressed so far. Press the rest.	{0} boutons sur {1} testés. Appuie sur les autres.
+Connect it, then press any button.	Connecte-la, puis appuie sur un bouton.
+Vibrate	Vibrer
+Start over	Recommencer
+Left stick	Stick gauche
+Right stick	Stick droit
+Extra buttons	Boutons en plus
+Back paddles and other extra buttons show up here.	Les palettes arrière et autres boutons en plus s'affichent ici.
+None found. Elite paddles show here if they're unmapped in the Xbox Accessories app.	Aucun trouvé. Les palettes Elite s'affichent ici si elles ne sont pas attribuées dans l'appli Accessoires Xbox.
+This controller reports no buttons beyond the usual ones.	Cette manette n'annonce aucun bouton en plus des habituels.
+This controller uses its own layout, so its buttons are numbered above. Some may also light up elsewhere.	Cette manette a sa propre disposition, donc ses boutons sont numérotés plus haut. Certains peuvent aussi s'allumer ailleurs.
+The controller doesn't control Crit on this page.	La manette ne contrôle pas Crit sur cette page.
+Press a spot to move it. The FPS and ping here are an example.	Clique sur un endroit pour le déplacer. Les FPS et le ping ici sont un exemple.
+Top left	En haut à gauche
+Top edge	Bord supérieur
+Top right	En haut à droite
+Bottom left	En bas à gauche
+Bottom right	En bas à droite
+Show it now	L'afficher maintenant
+Or press {0} in any game.	Ou appuie sur {0} dans n'importe quel jeu.
+Show the stats overlay	Afficher l'overlay de stats
+In every game	Dans chaque jeu
+It stays away until the shortcut is pressed.	Il reste caché jusqu'au raccourci.
+Out of sight until the FPS drops, the graphics card gets hot or the ping jumps. Then only that number shows, for a few seconds.	Invisible jusqu'à ce que les FPS chutent, que la carte graphique chauffe ou que le ping grimpe. Seul ce chiffre s'affiche alors, quelques secondes.
+There from the start. It hides again when the game closes.	Là dès le début. Il disparaît à la fermeture du jeu.
+If something's wrong	En cas de problème
+Always	Toujours
+Allow FPS	Autoriser les FPS
+FPS needs one OK from Windows. Press Allow, say yes, then restart the PC. The game is never touched.	Les FPS sont activés, mais Windows doit les autoriser une fois. Appuie sur Autoriser, réponds oui, puis redémarre ton PC. Crit ne touche jamais au jeu.
+Restart the PC to finish	Redémarre ton PC pour finir
+Windows said yes. FPS shows up after the restart.	Windows a dit oui. Les FPS s'affichent dans tes jeux après le redémarrage.
+Readings	Mesures
+Just FPS	Juste les FPS
+FPS and ping	FPS et ping
+The whole PC	Tout le PC
+Slowest moments (1% low)	Moments les plus lents (1 % low)
+Graphics card (GPU)	Carte graphique (GPU)
+Graphics card temperature	Température de la carte graphique
+Processor (CPU)	Processeur (CPU)
+Ping, with Lag guard on	Ping, avec l'anti-lag activé
+Time played so far	Depuis combien de temps tu joues
+Time	Heure
+One line	Une ligne
+Stacked	Empilé
+Card	Carte
+Clicks go straight through it to the game. What this PC can't measure is left out.	Les clics passent au travers, direct dans le jeu. Ce que ce PC ne peut pas mesurer n'apparaît pas.
+{0}% faster with Boost	{0} % plus rapide avec Boost
+More than the game's own ups and downs, so it's real.	Plus que les hauts et les bas habituels du jeu : c'est bien réel.
+{0}% slower with Boost	{0} % plus lent avec Boost
+It happens. Better off for this game.	Ça arrive. Mieux vaut le désactiver pour ce jeu.
+No difference	Aucune différence
+The game holds one frame rate the whole time, so there was nothing to gain. A frame limit does that.	Le jeu garde les mêmes FPS tout le temps, il n'y avait donc rien à gagner. C'est l'effet d'une limite de FPS.
+No real difference	Pas de vraie différence
+The PC has enough to give this game either way. Leaving Boost on does no harm.	Le PC a de la marge pour ce jeu dans les deux cas. Laisser Boost activé ne gêne pas.
+Can't tell	Impossible à dire
+The game changed too much from round to round. Try again in one spot, such as a training map.	Le jeu a trop changé d'une manche à l'autre. Réessaie au même endroit, par exemple sur une carte d'entraînement.
+Does it really help?	Est-ce que ça aide vraiment ?
+Go back to {0}. The test starts by itself.	Retourne dans {0}. Le test démarre tout seul.
+Testing in {0}. Stay around the same spot.	Test en cours dans {0}. Reste à peu près au même endroit.
+Get into a match, come back here and press Test. Boost's full power goes on and off for {0} minutes while the FPS is counted.	Entre dans une partie, reviens ici et appuie sur Tester. La pleine puissance de Boost s'active et se coupe pendant {0} minutes pendant que les FPS sont comptés.
+Boost's full power goes on and off for {0} minutes while the FPS is counted.	La pleine puissance de Boost s'active et se coupe pendant {0} minutes pendant que les FPS sont comptés.
+Allow counting FPS first	Autoriser d'abord le comptage des FPS
+Test in {0}	Tester dans {0}
+{0} in slow moments	{0} dans les moments lents
+Turn Boost off for this game	Désactiver Boost pour ce jeu
+Give or take {0}%. Closing apps isn't part of the test.	À {0} % près. La fermeture des applications ne fait pas partie du test.
+Viewer	Visionneuse
+Previous	Précédent
+{0}p, {1} fps	{0}p, {1} fps
+Close (Esc)	Fermer (Échap)
+Name	Nom
+Open in another app	Ouvrir dans une autre appli
+Delete (Del)	Supprimer (Suppr)
+That sound couldn't be played.	Impossible de lire ce son.
+Saved as a new clip	Enregistré comme nouveau clip
+Saved as a screenshot	Enregistré comme capture d'écran
+This clip can't be played here. Open it in another app.	Ce clip ne peut pas être lu ici. Ouvre-le dans une autre appli.
+Mute (M)	Couper le son (M)
+Back 5 seconds	Reculer de 5 secondes
+One frame back (,)	Une image en arrière (,)
+Play or pause (Space)	Lecture ou pause (Espace)
+One frame forward (.)	Une image en avant (.)
+Forward 5 seconds	Avancer de 5 secondes
+Speed	Vitesse
+Repeat (L)	Répéter (L)
+Loop	Boucle
+Save this frame as a screenshot (S)	Enregistrer cette image comme capture d'écran (S)
+Leave full screen	Quitter le plein écran
+Full screen	Plein écran
+Full screen (F)	Plein écran (F)
+Start the clip here (I)	Commencer le clip ici (I)
+Start	Début
+End	Fin
+End the clip here (O)	Finir le clip ici (O)
+End here	Finir ici
+{0} Playing everything.	{0} Lecture en entier.
+Whole clip	Clip entier
+{0} s picked	{0} s choisies
+Saves this part, with this sound, as a new clip	Enregistre cette partie, avec ce son, comme nouveau clip
+Save as new clip	Enregistrer comme nouveau clip
+Wide	Large
+The whole picture	Toute l'image
+Tall	Vertical
+For phones	Pour les téléphones
+A copy to share	Une copie à partager
+Made from the picked part. The clip stays as it is.	Faite à partir de la partie choisie. Ton clip reste tel quel.
+Largest size	Taille maximale
+Any	Aucune
+As good as the clip, about {0}	Aussi belle que le clip, environ {0}
+Making a copy…	Création de la copie…
+Make the copy	Créer la copie
+Launchpad	Accueil
+Customize Crit	Personnaliser Crit
+Save a clip of the last moments	Sauvegarder un clip des derniers instants
+Show or hide the stats overlay	Afficher ou masquer l'overlay de stats
+Volume of each app	Volume de chaque appli
+Check for news	Chercher des actualités
+Search games, pages and actions…	Rechercher des jeux, des pages et des actions…
+Nothing found. Try a game, a page or a setting.	Rien trouvé. Essaie un jeu, une page ou un réglage.
+Go to	Aller à
+Do	Faire
+ · {0} played	 · {0} joués
+ to choose	 pour choisir
+ to play or open	 pour jouer ou ouvrir
+ for a game's page	 pour la page d'un jeu
+Clip saved	Clip sauvegardé
+Getting ready	Préparation
+Removing Crit	Suppression de Crit
+Installing Crit	Installation de Crit
+Crit is removed	Crit est supprimé
+Crit is ready	Crit est prêt
+The games are still on the PC.	Tes jeux sont toujours sur ton PC.
+The games are waiting. Crit is in the Start menu too.	Tes jeux t'attendent. Tu trouveras aussi Crit dans le menu Démarrer.
+Crit couldn't be removed	Impossible de supprimer Crit
+Setup couldn't finish	L'installation n'a pas pu se terminer
+Update to {0}	Passer à {0}
+This PC has {0}. Games, playtime and settings stay as they are.	Tu as {0}. Tes jeux, ton temps de jeu et tes réglages restent tels quels.
+Anti-Gravity is now Crit	Anti-Gravity s'appelle maintenant Crit
+One press uninstalls the old version and installs Crit. Playtime and lists are kept and can come along.	Un clic désinstalle l'ancienne version et installe Crit. Ton temps de jeu et tes listes sont gardés, et Crit peut les récupérer.
+One press uninstalls the old version and installs Crit. Favorites, playtime and settings come along.	Un clic désinstalle l'ancienne version et installe Crit. Tes favoris, ton temps de jeu et tes réglages suivent.
+All your games, one place	Tous tes jeux au même endroit
+Anti-Gravity is open. It gets closed first, and playtime is saved.	Anti-Gravity est ouvert. L'installation le ferme d'abord et enregistre ton temps de jeu.
+Crit is open. It gets closed first, and playtime is saved.	Crit est ouvert. L'installation le ferme d'abord et enregistre ton temps de jeu.
+Uninstall and get Crit	Désinstaller et installer Crit
+Install	Installer
+{0} games found on this PC, ready to play. No account needed.	{0} jeux trouvés sur ce PC, prêts à jouer. Pas besoin de compte.
+Free, with no account and nothing to sign in to.	Gratuit, sans compte et sans rien à quoi se connecter.
+By installing, you agree to the {0}	En installant, tu acceptes les {0}
+terms	conditions
+Setup options	Options d'installation
+Install to	Installer dans
+Change…	Modifier…
+Desktop shortcut	Raccourci sur le bureau
+Crit is always in the Start menu.	Crit est toujours dans le menu Démarrer.
+Remove Crit?	Supprimer Crit ?
+The games stay. Only Crit and its shortcuts go.	Tes jeux restent sur ton PC. Seuls Crit et ses raccourcis sont supprimés.
+Also delete playtime, settings and pictures	Supprimer aussi mon temps de jeu, mes réglages et mes images
+Leave it off and they're back if Crit ever returns.	Laisse désactivé pour les retrouver si tu réinstalles Crit.
+Delete the data	Supprimer mes données
+Keep Crit	Garder Crit
+Crit is open. It closes first, and playtime is saved.	Crit est ouvert. Il est fermé d'abord et ton temps de jeu est enregistré.
+Nothing is being saved right now	Rien n'est enregistré pour l'instant
+Another program holds Crit's files. Restart Crit, and it should save again.	Un autre programme utilise les fichiers de Crit. Redémarre Crit et ça devrait repartir.
+Make it look like anything	Donne-lui le look que tu veux
+Back (Alt+Left)	Retour (Alt+Gauche)
+Search games, pages and actions	Rechercher des jeux, des pages et des actions
+Crit {0} is here. Restart to install it.	Crit {0} est téléchargé. Redémarre Crit pour l'installer.
+Console mode (F11)	Mode console (F11)
+Restore	Restaurer
+Maximize	Agrandir
+Boost on: apps are open again	Boost actif : tes applis sont rouvertes
+Boost on: full power	Boost actif : pleine puissance
+, {0} freed	, {0} libérés
+Boost on: {0} [[0|app|apps]] closed{1}	Boost actif : {0} [[0|appli fermée|applis fermées]]{1}
+Until the game closes	Jusqu'à la fermeture du jeu
+: power plan {0}	 : mode d'alimentation {0}
+, closed {0}	, {0} fermé
+Starting…	Lancement…
+Just played	À l'instant
+Playtime starts counting as soon as it opens.	Le temps de jeu compte dès qu'il s'ouvre.
+Volume of your game and each app	Volume de ton jeu et de chaque appli
+App volumes	Volume des applis
+Back to game	Retour au jeu
+Show the whole bar	Afficher toute la barre
+Make this bar small	Réduire cette barre
+Longest session this week	Ta plus longue session de la semaine
+{0} sessions today	{0} sessions aujourd'hui
+: power plan back to {0}	 : mode d'alimentation revenu à {0}
+, and 	, et 
+{0} opened again	{0} rouvert
+Boost is off, everything's back to normal	Boost est coupé, tout est redevenu normal
+ and freed {0}	 et libéré {0}
+Boost closed {0} [[0|app|apps]]{1}	Boost a fermé {0} [[0|appli|applis]]{1}
+Lag guard slowed {0}: {1} to {2} ms	L'anti-lag a ralenti {0} : de {1} à {2} ms
+See where the lag came from	Voir d'où venait ton lag
+Show it again	L'afficher à nouveau
+ in total	 au total
+{0}% slower than usual, see why	{0} % plus lent que d'habitude, voir pourquoi
+{0}% faster than usual, see why	{0} % plus rapide que d'habitude, voir pourquoi
+ on average	 en moyenne
+ ping	 de ping
+{0} saved	{0} enregistré
+Play again	Rejouer
+On its way.	Ça arrive.
+Its launcher is opening it.	Ton launcher ouvre le jeu.
+Tune-up	Optimisation
+Storage	Stockage
+Startup apps	Applis au démarrage
+Connection check	Test de connexion
+Controller check	Test de manette
+Stutter check	Test de saccades
+Accounts	Comptes
+Gets the PC ready for a game, then puts it all back.	Prépare ton PC quand tu joues, puis annule tout quand tu as fini.
+Windows settings that help games, each easy to undo.	Des réglages de Windows qui aident les jeux, chacun facile à annuler.
+See what fills the drives, clear old files, uninstall games.	Vois ce qui remplit tes disques, nettoie les vieux fichiers et désinstalle des jeux.
+Choose which apps start with Windows.	Choisis les applis qui démarrent avec Windows.
+Ping, packet loss, speed and game servers.	Teste ton ping, la perte de paquets, la vitesse et les serveurs de jeu.
+Test every button and stick.	Teste chaque bouton et chaque stick.
+The PC's parts and how hard they're working.	Vois les composants de ton PC et à quel point ils travaillent.
+FPS, temperatures and more, on top of the game.	Vois les FPS, les températures et le travail de ton PC par-dessus ton jeu.
+A crosshair in the middle of the screen. Stays off in games with anti-cheat.	Un réticule au milieu de ton écran, désactivé dans les jeux avec anti-triche.
+Find what makes games stutter and how to fix it.	Trouve ce qui fait saccader les jeux et comment le corriger.
+Switch Steam accounts in one click.	Change de compte Steam en un clic.
+The phone as a second screen and a remote.	Ton téléphone comme deuxième écran et télécommande.
+Take a look	Voir
+They're open already	Elles sont déjà ouvertes
+the game	le jeu
+Close {0}?	Fermer {0} ?
+Save first. Force close is for a game that's stuck: it ends right away, and anything not saved is lost.	Sauvegarde d'abord. Forcer la fermeture sert pour un jeu bloqué : il s'arrête tout de suite, et ce qui n'est pas sauvegardé est perdu.
+Closing {0}…	Fermeture de {0}…
+{0} is closed.	{0} est fermé.
+{0} is still open	{0} est encore ouvert
+It may be asking something, or it's stuck. Force close ends it right away, and anything not saved is lost.	Il demande peut-être quelque chose, ou il est bloqué. Forcer la fermeture l'arrête tout de suite, et ce qui n'est pas sauvegardé est perdu.
+Press Play in the Minecraft launcher for another window.	Appuie sur Jouer dans le launcher Minecraft pour une autre fenêtre.
+{0} is already starting.	{0} se lance déjà.
+Steam is still switching accounts.	Steam change encore de compte.
+Steam will update {0} first ({1}), then start it.	Steam va d'abord mettre à jour {0} ({1}), puis le lancer.
+Steam will update {0} first, then start it.	Steam va d'abord mettre à jour {0}, puis le lancer.
+Switching Steam to {0}. The game starts after that.	Steam passe sur {0}. Ton jeu se lance ensuite.
+Steam is starting as {0}	Steam démarre avec {0}
+{0} added to Favorites	{0} ajouté aux favoris
+{0} removed from Favorites	{0} retiré des favoris
+{0} added to Play Later	{0} ajouté à À jouer plus tard
+{0} removed from Play Later	{0} retiré de À jouer plus tard
+{0} hidden	{0} masqué
+{0} back in Games	{0} de retour dans Jeux
+{0} deleted. Its games are still here.	{0} supprimée. Ses jeux sont toujours là.
+{0} unpinned from Launchpad	{0} détaché de l'accueil
+{0} pinned to Launchpad	{0} épinglé à l'accueil
+Screenshot saved	Capture enregistrée
+Stats overlay on	Overlay de stats activé
+Stats overlay off	Overlay de stats désactivé
+Removed from Crit. The game itself is still on the PC.	Retiré de Crit. Le jeu lui-même est toujours sur ton PC.
+Uninstalling {0}…	Désinstallation de {0}…
+Playtime history cleared. A copy stays in the data folder.	Historique de jeu effacé. Une copie reste dans ton dossier des données.
+Recycle Bin emptied	Corbeille vidée
+{0} moved to the Recycle Bin	{0} mis à la corbeille
+Moved to the Recycle Bin	Mis à la corbeille
+Looks	Styles
+Your colors	Tes couleurs
+Background color	Couleur du fond
+What's behind Crit	Ce qu'il y a derrière Crit
+Tint with the colors	Teinter avec tes couleurs
+Blur it	Le flouter
+What floats in the light	Ce qui flotte dans la lumière
+Corners	Coins
+Buttons	Boutons
+Font	Police
+Sizes	Tailles
+Panels	Panneaux
+Animation when Crit opens	Animation à l'ouverture de Crit
+Menu position	Position du menu
+Pages in the menu	Pages dans le menu
+Below the game	Sous ton jeu
+Start page	Page de démarrage
+Delete this look	Supprimer ce style
+{0} deleted	{0} supprimé
+My look {0}	Mon style {0}
+{0} is this look now	{0} est maintenant ce style
+Shared look	Style partagé
+It's on the Crosshair page, with the one you had.	Il est sur la page Réticule, avec celui que tu avais.
+That's not a look code. Copy the whole thing and try again.	Ce code n'est pas un style de Crit. Copie le code en entier et réessaie.
+Yours	Les tiens
+By Crit	Par Crit
+Keep this look	Garder ce style
+Name it	Lui donner un nom
+Copy this look as a code	Copier ce style sous forme de code
+Paste a code	Coller un code
+Code	Code
+No game picture on screen to take colors from.	Aucune image de jeu à l'écran où prendre des couleurs.
+Main	Principale
+Second	Secondaire
+Slide through every color	Faire glisser à travers toutes les couleurs
+Every color	Toutes les couleurs
+Use the game picture's colors	Utiliser les couleurs de l'image du jeu
+Ready-made	Toutes prêtes
+The game's art	L'image du jeu
+Your picture	Ton image
+Plain	Uni
+Pick another picture	Choisir une autre image
+Use the desktop background	Utiliser le fond de mon bureau
+Sharp	Droits
+Soft	Doux
+Round	Ronds
+Bubble	Bulle
+Game covers	Jaquettes des jeux
+Fit more on screen	En voir plus à l'écran
+How solid	Opacité
+Opening	Ouverture
+Show names	Afficher les noms
+Hidden pages still open from Search.	Tu peux toujours ouvrir les pages masquées depuis la recherche.
+Game updates	Mises à jour des jeux
+Each one appears only when it has something to show.	Chacun n'apparaît que quand il a quelque chose à montrer.
+Drag to move	Glisse pour déplacer
+Move {0}. Use the up and down arrows.	Déplacer {0}. Utilise les flèches haut et bas.
+Working	En cours
+Welcome	Bienvenue
+Welcome to Crit	Bienvenue dans Crit
+All your games in one place. Closes other apps for a game, saves clips and finds what slows the PC down.	Tous tes jeux au même endroit. Crit ferme tes autres applis quand tu joues, sauvegarde des clips et trouve ce qui ralentit ton PC.
+No games found yet. Add them in Games.	Aucun jeu trouvé pour l'instant. Tu peux en ajouter dans Jeux.
+Get started	C'est parti
+No account. Everything stays on this PC.	Pas de compte. Tout reste sur ce PC.
+Bring the old stuff over?	On récupère les anciennes données ?
+Crit used to be Anti-Gravity, and the playtime, favorites and covers from back then are still on this PC. The old files stay as they are.	Crit s'appelait Anti-Gravity, et ce PC a encore ton temps de jeu, tes favoris et tes jaquettes de l'époque. Les importer ne change pas les anciens fichiers.
+Playtime history	Historique de jeu
+Favorites and Play Later	Favoris et À jouer plus tard
+Hidden games	Jeux masqués
+Picked covers	Jaquettes que tu as choisies
+Added games	Jeux que tu as ajoutés
+Import	Importer
+{0} play [[0|session|sessions]]	{0} [[0|session|sessions]] de jeu
+{0} [[0|favorite|favorites]]	{0} [[0|favori|favoris]]
+{0} in Play Later	{0} dans À jouer plus tard
+{0} added [[0|game|games]]	{0} [[0|jeu ajouté par toi|jeux ajoutés par toi]]
+{0} [[0|cover|covers]]	{0} [[0|jaquette|jaquettes]]
+{0} Steam [[0|library|libraries]]	{0} [[0|bibliothèque|bibliothèques]] Steam
+Nothing new to import	Rien de nouveau à importer
+Imported	Importé
+Pick a look	Choisis un style
+Every part of it can change later in Customize.	Tu pourras tout changer plus tard dans Personnaliser.
+Keeps the last {0} seconds, so {1} can save them.	Garde les {0} dernières secondes, pour que {1} puisse les sauvegarder.
+When you play	Quand tu joues
+These apps are open now. Pick the ones to close when a game starts. They open again after. Chrome brings its tabs back only if it's set to.	Ces applis sont ouvertes en ce moment. Choisis celles que Crit doit fermer quand un jeu se lance. Elles se rouvrent quand tu as fini. Chrome ne rouvre ses onglets que si tu l'as réglé pour ça.
+Boost when a game starts	Boost au lancement d'un jeu
+Closes the picked apps and gives the game full power. Everything goes back after.	Ferme les applis choisies et donne toute la puissance à ton jeu. Tout revient en place quand tu as fini.
+Save clips	Sauvegarder des clips
+So Boost, clips and playtime always work. It's just a small icon next to the clock.	Pour que Boost, les clips et le temps de jeu marchent toujours. Crit attend dans une petite icône près de l'horloge.
+Start playing	Commencer à jouer
+{0} [[0|game|games]] found on this PC.	{0} [[0|jeu trouvé|jeux trouvés]] sur ce PC.
+{0} [[0|game|games]] found, from {1} and more.	{0} [[0|jeu trouvé|jeux trouvés]], sur {1} et d'autres.
+{0} [[0|game|games]] found, from {1}.	{0} [[0|jeu trouvé|jeux trouvés]], sur {1}.
+{0} [[0|game|games]] found, from {1} and {2}.	{0} [[0|jeu trouvé|jeux trouvés]], sur {1} et {2}.
+The stats overlay sits right in a corner, see-through, and its numbers hold still. It can also wait until something's wrong.	L'overlay de stats se colle dans un coin, transparent, et ses chiffres ne bougent plus sans arrêt. Il peut aussi attendre un problème pour se montrer.
+The Crit bar has your own buttons now, in any order, small or large. It's in Preferences, under Playing.	La barre Crit a maintenant tes propres boutons, dans l'ordre que tu veux, petite ou grande. C'est dans les Préférences, partie En jeu.
+Closing a game with the mouse brings console mode back on the whole screen, and the controller works right away.	Quand un jeu est fermé à la souris, le mode console revient en plein écran et la manette marche tout de suite.
+Crit says when a game is done updating, and when a drive is almost full. Never during a game.	Crit prévient quand un jeu a fini sa mise à jour et quand un disque est presque plein. Jamais pendant une partie.
+The Crit bar is alive	La barre Crit est vivante
+It holds on to any edge of the screen, stands up at the sides or floats free. The clock, the song, the game's FPS, saved clips and the stats overlay all come out of it now.	Elle s'accroche à n'importe quel bord de l'écran, se dresse sur les côtés ou flotte librement. L'heure, la musique, les FPS du jeu, les clips enregistrés et l'overlay de stats sortent tous d'elle maintenant.
+Console mode turns on	Le mode console s'allume
+Like a real console: its own start screen and its own sound. Press F11 and turn the volume up.	Comme une vraie console : son écran de démarrage et son propre son. Appuie sur F11 et monte le volume.
+Close a game from here	Fermer un jeu d'ici
+Crit asks the game to close, like its own X does. Stuck? Force close ends it right away.	Crit demande au jeu de se fermer, comme sa propre croix. Bloqué ? Forcer la fermeture l'arrête tout de suite.
+Clips sound right	Des clips au bon son
+Recording clips with the mic on doesn't turn the game and friends down anymore. A quiet mic is louder in clips, and so is the sound for a saved clip.	Enregistrer des clips avec le micro ne baisse plus le son du jeu ni des amis. Un micro faible est plus fort dans les clips, et le son d'un clip enregistré aussi.
+The phone app updates itself	L'appli du téléphone se met à jour seule
+Crit on Android updates itself from the PC now. Get it from the phone page one more time.	Crit pour Android se met maintenant à jour tout seul depuis le PC. Télécharge-le une dernière fois depuis la page du téléphone.
+Games fill the whole screen, made for a TV and a controller. Press F11, or the controller at the top of the window.	Tes jeux remplissent l'écran, pensé pour une télé et une manette. Appuie sur F11, ou sur la manette en haut de la fenêtre.
+A new stats overlay	Un nouvel overlay de stats
+Now a card too, with the last minute of FPS and how low it drops in the slowest moments.	Affiche-le en carte, avec tes FPS sur la dernière minute et jusqu'où ils descendent dans les moments les plus lents.
+What changed?	Qu'est-ce qui a changé ?
+When a game runs slower than usual, its page says what changed on the PC since it ran well. It learns while the stats overlay shows.	Quand un jeu tourne moins bien que d'habitude, sa page montre ce qui a changé sur ton PC depuis qu'il tournait bien. Crit l'apprend pendant que l'overlay de stats est affiché.
+Way more to customize	Bien plus à personnaliser
+New fonts, buttons, menus and layouts, more things that float in the light, and the game's picture in every look.	De nouvelles polices, de nouveaux boutons, menus et dispositions, plus de choses qui flottent dans la lumière, et l'image de ton jeu dans chaque style.
+Also new	Aussi nouveau
+The Crit bar is at the top of the screen now.	La barre Crit est maintenant en haut de l'écran.
+Improvements	Améliorations
+What's new in Crit {0}	Les nouveautés de Crit {0}
+Try it	Essayer
+Pages	Pages
+Updated and ready to play	À jour et prêt à jouer
+minute	minute
+{0} [[0|second|seconds]]	{0} [[0|seconde|secondes]]
+{0}½ minutes	{0} minutes et demie
+{0} [[0|minute|minutes]]	{0} [[0|minute|minutes]]
+Pick a part that's longer than that.	Choisis une partie plus longue que ça.
+This clip's picture couldn't be read.	Impossible de lire l'image de ce clip.
+This clip's picture is too wide to change.	L'image de ce clip est trop large pour être modifiée.
+That part is too long to look good at {0} MB. Pick up to {1}, or a larger size.	Cette partie est trop longue pour être belle à {0} Mo. Choisis {1} au maximum, ou une taille plus grande.
+{0} by {1}	{0} par {1}
+{0} at {1} fps, about {2}	{0} à {1} fps, environ {2}
+1 minute	1 minute
+Cross	Croix
+Dot	Point
+Circle	Cercle
+Draw your own	Dessine le tien
+Use a picture	Utiliser une image
+Own launcher	Launcher à part
+Added by you	Ajouté par toi
+Windows kept its power plan	Windows a gardé son mode d'alimentation
+{0} apps are still open	{0} applis sont encore ouvertes
+Boost on · {0}	Boost actif · {0}
+Boost on	Boost actif
+Boost on · {0} [[0|app|apps]] closed, {1} freed	Boost actif · {0} [[0|appli fermée|applis fermées]], {1} libérés
+Boost on · {0} [[0|app|apps]] closed	Boost actif · {0} [[0|appli fermée|applis fermées]]
+Ignite	Braise
+Ion	Ion
+Aurora	Aurore
+Nova	Nova
+Pulse	Pulse
+Solar	Solaire
+Moon	Lune
+Router	Routeur
+Game server	Serveur du jeu
+Internet	Internet
+The internet is steady. Still lagging? It's the game's own server.	Ta connexion est stable. Si le jeu lague quand même, c'est son propre serveur.
+Steady all the way to the game.	Stable jusqu'au jeu.
+It's the home network. Use a cable, or move closer to the router.	C'est ton réseau à la maison. Utilise un câble, ou rapproche-toi de ton routeur.
+It's the internet. Something may be filling it, or the provider has trouble.	C'est ta connexion. Quelque chose la sature peut-être, ou ton fournisseur a un souci.
+Ping is high to everything, so it's the internet provider.	Ton ping est élevé partout, donc c'est ton fournisseur internet.
+The game's server is far away. Pick a closer one if the game has it.	Le serveur du jeu est loin de toi. Choisis-en un plus proche si le jeu le permet.
+It's the game's own server. Everyone in it feels it.	C'est le serveur du jeu. Tout le monde y a le même souci.
+No sound	Aucun son
+{0} h	{0} h
+{0} h {1} min	{0} h {1} min
+just now	à l'instant
+{0} min ago	il y a {0} min
+{0} h ago	il y a {0} h
+yesterday	hier
+{0} [[0|day|days]] ago	il y a {0} [[0|jour|jours]]
+{0} [[0|week|weeks]] ago	il y a {0} [[0|semaine|semaines]]
+{0} [[0|month|months]] ago	il y a {0} mois
+a year ago	il y a un an
+{0} [[0|year|years]] ago	il y a {0} [[0|an|ans]]
+Give the list a name.	Donne un nom à la liste.
+Keep the name to {0} letters or fewer.	Garde le nom à {0} lettres au maximum.
+There's already a list called {0}.	Tu as déjà une liste appelée {0}.
+That's {0} lists already. Delete one first.	Tu as déjà {0} listes. Supprimes-en une d'abord.
+My list	Ma liste
+A to Z	De A à Z
+Last played	Dernière partie
+Biggest	Les plus gros
+No groups	Sans groupes
+By store	Par boutique
+By last played	Par dernière partie
+By letter	Par lettre
+Last 30 days	30 derniers jours
+Last 12 months	12 derniers mois
+Longer ago	Plus ancien
+Other	Autre
+Ink	Encre
+Black	Noir
+Navy	Bleu marine
+Plum	Prune
+Wine	Bordeaux
+Forest	Forêt
+Coffee	Café
+Slate	Ardoise
+Indigo	Indigo
+Teal	Bleu canard
+Rose	Rose
+Graphite	Graphite
+Windows	Windows
+Racing	Course
+Terminal	Terminal
+Story	Récit
+Comic	BD
+Rounded	Arrondie
+Esports	Esport
+Bold	Grasse
+Fantasy	Fantasy
+Pixel	Pixel
+Dust	Poussière
+Embers	Braises
+Petals	Pétales
+Stars	Étoiles
+Bright	Vif
+Flat	Plat
+Glass	Verre
+Centered	Centré
+Cinema	Cinéma
+Big covers	Grandes jaquettes
+Allow in Crit	Autoriser dans Crit
+Restart your PC	Redémarre ton PC
+Steam's list of accounts couldn't be read.	Impossible de lire la liste des comptes de Steam.
+That account isn't on this PC anymore. Sign in to it once in Steam.	Ce compte n'est plus sur ce PC. Connecte-toi une fois avec dans Steam.
+Steam didn't close. Close it from its icon by the clock, then try again.	Steam ne s'est pas fermé. Ferme-le depuis son icône près de l'horloge, puis réessaie.
+That account isn't on this PC anymore.	Ce compte n'est plus sur ce PC.
+That picture is too large. Pick one under 12 MB.	Cette image est trop lourde. Choisis-en une de moins de 12 Mo.
+That file isn't a picture Crit can show (JPEG, PNG, WebP or BMP).	Ce fichier n'est pas une image que Crit peut afficher (JPEG, PNG, WebP ou BMP).
+The picture couldn't be saved.	Impossible d'enregistrer l'image.
+That picture can't be used.	Impossible d'utiliser cette image.
+Couldn't get the picture. Check the connection and try again.	Impossible de récupérer l'image. Vérifie ta connexion et réessaie.
+Couldn't reach the stores. Check the connection and try again.	Impossible de joindre les boutiques. Vérifie ta connexion et réessaie.
+That picture is too large. Pick one under 40 MB.	Cette image est trop lourde. Choisis-en une de moins de 40 Mo.
+This file isn't a Crit backup.	Ce fichier n'est pas une sauvegarde de Crit.
+This backup is damaged or from a newer Crit.	Cette sauvegarde est abîmée ou vient d'une version plus récente de Crit.
+Couldn't see the screens ({0}).	Impossible de voir les écrans ({0}).
+No screen found.	Aucun écran trouvé.
+The screen couldn't be captured ({0}).	Impossible de capturer l'écran ({0}).
+The picture couldn't be read.	Impossible de lire l'image.
+The screenshot couldn't be saved ({0}).	Impossible d'enregistrer la capture d'écran ({0}).
+There's already one with that name.	Il y en a déjà un avec ce nom.
+It couldn't be renamed ({0}).	Impossible de le renommer ({0}).
+It couldn't be moved to the Recycle Bin ({0}).	Impossible de le mettre à la corbeille ({0}).
+Some Epic games couldn't be read.	Certains de tes jeux Epic n'ont pas pu être lus.
+Couldn't be read this time.	Lecture impossible cette fois.
+Riot games couldn't be read.	Impossible de lire tes jeux Riot.
+Some Steam games couldn't be read.	Certains de tes jeux Steam n'ont pas pu être lus.
+Screen at its fastest, {0} Hz	Écran au plus rapide, {0} Hz
+{0}, {1} and {2} more	{0}, {1} et {2} de plus
+{0} {1} on a hard drive	{0} {1} sur un disque dur
+Hard drives load game data slowly. An SSD helps most.	Les disques durs chargent les données des jeux lentement. Un SSD aide le plus.
+See Storage	Voir Stockage
+Memory at full speed, {0} MT/s	Mémoire à pleine vitesse, {0} MT/s
+{0}% of the memory is in use	{0} % de ta mémoire est utilisée
+Games stutter when memory runs full. Close a few things, or let Boost do it.	Les jeux saccadent quand Windows doit déplacer de la mémoire vers le disque. Ferme ce dont tu n'as pas besoin, ou laisse Boost le faire.
+{0} of memory free	{0} de mémoire libre
+Boost closes the busy apps for games	Boost ferme tes applis gourmandes quand tu joues
+ and {0} more	 et {0} de plus
+{0} is using {1}% of the processor{2}	{0} utilise {1} % du processeur{2}
+Nothing busy in the background	Rien de gourmand en arrière-plan
+Windows is on full power	Windows est en pleine puissance
+Windows is on {0} power	Windows est en mode {0}
+The processor slows down to save power. Boost goes to full power just for games.	Ton processeur ralentit pour économiser l'énergie. Boost passe en pleine puissance seulement pendant que tu joues.
+Game Mode is off	Le mode Jeu est désactivé
+With it on, Windows holds back updates and background work while a game runs.	Quand il est activé, Windows retient les mises à jour et les tâches en arrière-plan pendant un jeu.
+The Windows drive is nearly full	Ton disque Windows est presque plein
+Only {0} left. Windows and games slow down when it runs out.	Il ne reste que {0}. Windows et les jeux ralentissent quand il est plein.
+Anti-Gravity is still open. Close it, then try again.	Anti-Gravity est encore ouvert. Ferme-le, puis réessaie.
+Crit is installed, but the old version couldn't be removed. Remove Anti-Gravity in Settings, Apps.	Crit est installé, mais l'ancienne version n'a pas pu être supprimée. Supprime Anti-Gravity dans Paramètres, Applications.
+This setup is missing {0}. Download it again.	Il manque {0} à ce programme d'installation. Télécharge-le à nouveau.
+{0} couldn't be written ({1}).	Impossible d'écrire {0} ({1}).
+{0} is in use and couldn't be replaced ({1}). Close Crit and try again.	{0} est utilisé et n'a pas pu être remplacé ({1}). Ferme Crit et réessaie.
+{0} couldn't be removed ({1}). Close Crit and try again.	Impossible de supprimer {0} ({1}). Ferme Crit et réessaie.
+That isn't Crit's data folder.	Ce n'est pas le dossier des données de Crit.
+Some data couldn't be removed ({0}).	Certaines de tes données n'ont pas pu être supprimées ({0}).
+The shortcut couldn't be made ({0}).	Impossible de créer le raccourci ({0}).
+Every game on the PC, one launchpad.	Tous les jeux de ton PC, un seul point de départ.
+This game can't be started from here anymore. Check for new games, or start it from its store.	Ce jeu ne peut plus être lancé d'ici. Recherche de nouveaux jeux, ou lance-le depuis sa boutique.
+Only secure web links can be opened.	Seuls les liens web sécurisés peuvent être ouverts.
+That settings page isn't one Crit opens.	Crit n'ouvre pas cette page de paramètres.
+That folder isn't there anymore.	Ce dossier n'existe plus.
+Web app	Appli web
+Couldn't reach the internet. Check the cable or Wi-Fi and try again.	Impossible d'accéder à internet. Vérifie le câble ou le Wi-Fi et réessaie.
+The speed test couldn't finish. Try again in a moment.	Le test de vitesse n'a pas pu finir. Réessaie dans un instant.
+Another app is using the connection Crit needs. Restart your PC and try again.	Une autre appli utilise la connexion dont Crit a besoin. Redémarre ton PC et réessaie.
+Press Allow on the PC	Appuie sur Autoriser sur ton PC
+The PC asks first, so only known phones get in.	Ton PC demande d'abord, pour que seuls les téléphones que tu connais entrent.
+Type the numbers from the PC	Tape les chiffres affichés sur ton PC
+Open Crit on the PC and go to My PC, then Phone.	Ouvre Crit sur ton PC et va dans Mon PC, puis Téléphone.
+Wrong numbers. The PC shows new ones.	Mauvais chiffres. Le PC en affiche de nouveaux.
+Open the Phone page in Crit on the PC, then try again.	Ouvre la page Téléphone de Crit sur ton PC, puis réessaie.
+The PC said no. Try again?	Le PC a dit non. On réessaie ?
+Can't reach the PC. It may be off, asleep or on another Wi-Fi.	Impossible de joindre ton PC. Il est peut-être éteint, en veille ou sur un autre Wi-Fi.
+Jump back in	Reprendre
+Latest clips	Derniers clips
+Still running:	Encore ouvertes :
+Nothing playing	Aucun jeu en cours
+Starting on the PC…	Lancement sur ton PC…
+Not started yet. Look at the PC, its store may be asking something.	Il n'a pas encore démarré. Regarde ton PC : sa boutique te demande peut-être quelque chose.
+Can't reach the PC	Impossible de joindre ton PC
+Turn on FPS in Crit on the PC: My PC, then Stats overlay.	Active les FPS dans Crit sur ton PC : Mon PC, puis Overlay de stats.
+Saving clip	Sauvegarde du clip
+Turn on clips in Crit on the PC first.	Active d'abord les clips dans Crit sur ton PC.
+The whole phone saves clips	Tout le téléphone sauvegarde des clips
+Touch anywhere. Push down to go back.	Touche n'importe où. Pousse vers le bas pour revenir.
+It's the PC, not the internet. FPS is low.	C'est ton PC, pas ta connexion. Les FPS sont bas.
+The game closed.	Ton jeu s'est fermé.
+See it	Le voir
+Put Crit on the phone	Mets Crit sur ton téléphone
+Its own icon, the whole screen and no browser around it.	Sa propre icône, tout l'écran et pas de navigateur autour.
+Download the app	Télécharger l'appli
+Press Download the app	Appuie sur Télécharger l'appli
+Open the file and press Install. Android may ask to allow apps from the browser first.	Ouvre le fichier et appuie sur Installer. Android peut d'abord te demander d'autoriser les applis de ton navigateur.
+Come back here and press Open the app	Reviens ici et appuie sur Ouvrir l'appli
+Open the app	Ouvrir l'appli
+Get the newer app	Télécharger la nouvelle appli
+The one on this phone is older than the one on the PC.	L'appli de ce téléphone est plus ancienne que celle du PC.
+Just this once. After that it updates by itself.	Juste cette fois. Ensuite, elle se met à jour toute seule.
+Open the file when it's here and press Install.	Ouvre le fichier quand il est là et appuie sur Installer.
+The app didn't open. Is it installed?	L'appli ne s'est pas ouverte. Est-elle installée ?
+Not now	Pas maintenant
+Press Share in Safari, then Add to Home Screen.	Appuie sur Partager dans Safari, puis sur Sur l'écran d'accueil.
+The game	Le jeu
+Nothing is making sound right now.	Rien ne fait de son en ce moment.
+Search games	Rechercher des jeux
+No game by that name.	Aucun jeu de ce nom.
+Not in favorites.	Pas dans tes favoris.
+Show all	Tout afficher
+Games show up here once they're found.	Tes jeux s'affichent ici dès que Crit les trouve.
+Pick for me	Choisis pour moi
+Pick again	Choisir encore
+Last times played	Tes dernières parties
+Saved clips and screenshots show up here.	Les clips et captures que tu sauvegardes s'affichent ici.
+Save to phone	Enregistrer sur le téléphone
+Send	Envoyer
+How big should it be?	Quelle taille veux-tu ?
+10 MB or less, so it fits in most chats	10 Mo ou moins, pour passer dans la plupart des discussions
+Full quality	Qualité maximale
+Making a small copy	Préparation d'une petite copie
+Coming from the PC	En route depuis ton PC
+Ready to send	Prêt à envoyer
+The game's picture	L'image du jeu
+Trim	Couper
+Put the PC to sleep?	Mettre ton PC en veille ?
+The phone can't wake it up again.	Tu ne pourras pas le réveiller depuis ton téléphone.
+A game is running. Close it on the PC first.	Un jeu est ouvert. Ferme-le d'abord sur ton PC.
+The PC is going to sleep.	Ton PC se met en veille.
+Turn animations on	Activer les animations
+Turn animations off	Désactiver les animations
+This phone asks apps to keep still. Battery saver does that too.	Ce téléphone demande aux applis de réduire les animations. L'économiseur de batterie le fait aussi.
+Keep the screen on	Garder l'écran allumé
+The screen stays on.	L'écran de ton téléphone reste allumé.
+The screen turns off as usual.	L'écran de ton téléphone s'éteint comme d'habitude.
+The clip was closed.	Le clip a été fermé.
+Without the mic	Sans ton micro
+Clips this long need {0} free on this disk, and {1} is left. Pick a shorter length or free up space.	Des clips aussi longs demandent {0} libres sur ce disque, et il en reste {1}. Choisis une durée plus courte ou libère de l'espace.
+Crit couldn't make its recording folder ({0}).	Crit n'a pas pu créer son dossier d'enregistrement ({0}).
+Nothing was recorded yet. Give it a few seconds.	Rien n'est encore enregistré. Attends quelques secondes.
+The screen couldn't be recorded ({0}).	Impossible d'enregistrer l'écran ({0}).
+There isn't enough free space on this disk for a copy.	Il n'y a pas assez d'espace libre sur ce disque pour une copie.
+The copy didn't come out whole, so it wasn't kept.	La copie était incomplète, donc elle n'a pas été gardée.
+It couldn't be made that small. Pick a shorter part or a larger size.	Impossible de la faire aussi petite. Choisis une partie plus courte ou une taille plus grande.
+Another copy is still being made.	Une autre copie est encore en cours.
+That's too long to fit in {0} MB. Trim it first, or send it in full quality.	C'est trop long pour tenir dans {0} Mo. Coupe-le d'abord, ou envoie-le en qualité maximale.
+Pick a game's program file (.exe).	Choisis le fichier du programme d'un jeu (.exe).
+This startup app can't be changed here.	Cette appli au démarrage ne peut pas être changée ici.
+This startup app is protected. Change it in Task Manager.	Cette appli au démarrage est protégée. Change-la dans le Gestionnaire des tâches.
+That startup app is no longer on this PC.	Cette appli au démarrage n'est plus sur ce PC.
+NVIDIA OpenGL cache	Cache OpenGL NVIDIA
+AMD graphics cache	Cache graphique AMD
+AMD compiler cache	Cache du compilateur AMD
+AMD Vulkan cache	Cache Vulkan AMD
+Windows didn't empty the Recycle Bin.	Windows n'a pas vidé la corbeille.
+The file is too large to be a settings file.	Le fichier est trop gros pour être un fichier de réglages.
+Another program holds this file. Restart Crit to save again.	Un autre programme utilise ce fichier. Redémarre Crit pour enregistrer à nouveau.
+The file is too large.	Le fichier est trop gros.
+This PC	Ce PC
+The screen can do {0} Hz	Ton écran peut monter à {0} Hz
+It's set to {0} Hz. Turning it up makes every game feel smoother.	Il est réglé sur {0} Hz. En l'augmentant, tous les jeux paraissent plus fluides.
+Only {0} left. Games and Windows slow down when it runs out.	Il ne reste que {0}. Les jeux et Windows ralentissent quand il est plein.
+Memory is almost all in use	La mémoire est presque pleine
+Close a few apps before the next game.	Ferme quelques applis pour libérer de la mémoire pour ton prochain jeu.
+The PC is ready	Ton PC est prêt
+Screen, drive and memory are fine.	Ton écran, ton disque et ta mémoire vont bien.
+Epic Games opened. In Library, pick the three dots on the game, then Uninstall.	Epic Games est ouvert. Dans Bibliothèque, choisis les trois points du jeu, puis Désinstaller.
+Crit couldn't tell which app that game is, so nothing was removed.	Crit n'a pas pu savoir de quelle appli il s'agit, donc rien n'a été supprimé.
+Windows couldn't start the removal ({0}).	Windows n'a pas pu lancer la suppression ({0}).
+Windows says that game is already gone.	Windows dit que ce jeu n'est déjà plus là.
+Windows couldn't uninstall it. Close the game and the Xbox app, then try again.	Windows n'a pas pu le désinstaller. Ferme le jeu et l'appli Xbox, puis réessaie.
+Couldn't reach the update server.	Impossible de joindre le serveur de mises à jour.
+The update server's answer was cut off.	La réponse du serveur de mises à jour a été coupée.
+The update information didn't look right, so nothing was downloaded.	Les informations de mise à jour semblaient incorrectes, donc rien n'a été téléchargé.
+The update information didn't look right.	Les informations de mise à jour semblaient incorrectes.
+Couldn't make the updates folder ({0}).	Impossible de créer le dossier des mises à jour ({0}).
+Couldn't download the update.	Impossible de télécharger la mise à jour.
+Couldn't save the update ({0}).	Impossible d'enregistrer la mise à jour ({0}).
+The download stopped. It will try again later.	Le téléchargement s'est arrêté. Nouvel essai plus tard.
+The download didn't match what was expected, so it was deleted.	Le téléchargement ne correspondait pas à ce qui était attendu, donc il a été supprimé.
+Update the game, then verify or repair its files in its store. Using mods? Try without them.	Mets le jeu à jour, puis vérifie ou répare ses fichiers dans sa boutique. Si tu utilises des mods, essaie sans eux.
+It stopped responding	Il ne répondait plus
+This usually means the game got stuck loading or waiting for something.	En général, le jeu est resté bloqué en chargeant ou en attendant quelque chose.
+Keeps happening? Restart the PC. {0}	Si ça continue, redémarre ton PC. {0}
+This usually means a problem with the {0} graphics driver, or the game asking too much of it.	En général, c'est un problème avec le pilote graphique {0}, ou le jeu lui en demande trop.
+It stopped while drawing	Il s'est arrêté en dessinant
+This usually means a problem between the game and the graphics driver.	En général, c'est un problème entre le jeu et le pilote graphique.
+It stopped in another app's overlay	Il s'est arrêté dans l'overlay d'une autre appli
+This usually means the {0} overlay and the game don't get along.	En général, l'overlay de {0} et le jeu ne s'entendent pas.
+Turn off the {0} overlay for this game and try again.	Désactive l'overlay de {0} pour ce jeu et réessaie.
+A game file couldn't be read	Un fichier du jeu n'a pas pu être lu
+This usually means the drive had trouble reading, or was disconnected.	En général, le disque a eu du mal à lire, ou il a été débranché.
+Check that the game's drive is connected, then verify or repair the game in its store.	Vérifie que le disque du jeu est branché, puis vérifie ou répare le jeu dans sa boutique.
+It couldn't start	Il n'a pas pu démarrer
+This usually means a file the game needs is missing or damaged.	En général, un fichier dont le jeu a besoin manque ou est abîmé.
+Verify or repair the game in its store, then restart the PC.	Vérifie ou répare le jeu dans sa boutique, puis redémarre ton PC.
+It asked for something the processor can't do	Il a demandé quelque chose que ton processeur ne sait pas faire
+This usually means the game needs a newer processor, or an overclock isn't stable.	En général, le jeu demande un processeur plus récent, ou un overclocking n'est pas stable.
+Check the game's requirements. Overclocked processor or memory? Try normal speeds.	Regarde la configuration requise du jeu. Si ton processeur ou ta mémoire est overclocké, essaie les vitesses normales.
+It ran out of memory	Il a manqué de mémoire
+This usually means other apps were using too much memory.	En général, d'autres applis utilisaient trop de mémoire.
+Close other apps first. Boost can do that.	Ferme les autres applis avant de jouer. Boost peut le faire pour toi.
+The game closed with an error	Le jeu s'est fermé avec une erreur
+This usually means a bug in the game, a damaged file or a mod.	En général, c'est un bug du jeu, un fichier abîmé ou un mod.
+Windows keeps the crash log.	Windows garde le journal du plantage.
+The clip couldn't be saved	Impossible de sauvegarder le clip
+Windows wouldn't go to sleep.	Windows n'a pas voulu se mettre en veille.
+Windows didn't turn off. Try it from Start.	Windows ne s'est pas éteint. Essaie depuis Démarrer.
+Windows couldn't open that. The store it belongs to may not be installed.	Windows n'a pas pu l'ouvrir. La boutique concernée n'est peut-être pas installée.
+Windows couldn't start it ({0}).	Windows n'a pas pu le lancer ({0}).
+Windows couldn't start the game's uninstaller.	Windows n'a pas pu lancer le programme de désinstallation du jeu.
+Windows couldn't ask for permission ({0}).	Windows n'a pas pu demander l'autorisation ({0}).
+Windows didn't make the change (code {0}).	Windows n'a pas fait le changement (code {0}).
+It couldn't be copied ({0}).	Impossible de le copier ({0}).
+{0} games are updated	{0} jeux sont à jour
+Installed and ready to play	Installé et prêt à jouer
+{0} is almost full	{0} est presque plein
+{0} left. See what can go	Il reste {0}. Vois ce qui peut partir
+Back to {0}	Revenir à {0}
+Customize the bar	Personnaliser la barre
+Turn this bar off	Désactiver cette barre
+Boost is on	Boost est activé
+From the next game on	À partir du prochain jeu
+“{0}” is already used by another shortcut.	« {0} » est déjà pris par un autre raccourci.
+Windows didn't say which picture is on the desktop.	Windows n'a pas dit quelle image est sur ton bureau.
+Pick a background	Choisis un fond
+Pick a Crit backup	Choisis une sauvegarde de Crit
+The old app's data folder isn't on this PC.	Le dossier des données de l'ancienne appli n'est pas sur ce PC.
+That game isn't in the library anymore.	Ce jeu n'est plus dans ta bibliothèque.
+{0} is already running.	{0} est déjà ouvert.
+Windows wouldn't switch to the game. Press Alt Tab to go back to it.	Windows n'a pas voulu passer au jeu. Appuie sur Alt Tab pour y revenir.
+Windows didn't let Crit close it. Press Ctrl Shift Esc and end it there.	Windows n'a pas laissé Crit le fermer. Appuie sur Ctrl Maj Échap et arrête-le là.
+That game opens one window at a time.	Ce jeu n'ouvre qu'une fenêtre à la fois.
+Steam isn't installed on this PC.	Steam n'est pas installé sur ce PC.
+Close {0} first. Switching accounts restarts Steam.	Ferme d'abord {0}. Changer de compte redémarre Steam.
+Switch that store's account in its own app.	Change le compte de cette boutique dans sa propre appli.
+Keep the name under 120 letters.	Garde le nom à moins de 120 lettres.
+This game's folder isn't known.	Le dossier de ce jeu est inconnu.
+This store has no page to open.	Cette boutique n'a pas de page à ouvrir.
+Pick the game's program	Choisis le programme du jeu
+Pick a Steam library folder	Choisis un dossier de bibliothèque Steam
+Only games added by hand can be removed here. Hide the others.	Seuls les jeux que tu as ajoutés toi-même peuvent être retirés ici. Masque les autres à la place.
+Close {0} first, then uninstall it.	Ferme d'abord {0}, puis désinstalle-le.
+{0} is uninstalled.	{0} est désinstallé.
+Ubisoft Connect is asking about uninstalling {0}.	Ubisoft Connect te demande pour la désinstallation de {0}.
+Steam is asking about uninstalling {0}.	Steam te demande pour la désinstallation de {0}.
+{0}'s uninstaller is open. Follow its steps.	Le programme de désinstallation de {0} est ouvert. Suis ses étapes.
+Installed apps is open. Find {0} there and pick Uninstall.	Applications installées est ouvert. Trouve {0} et choisis Désinstaller.
+Pick a picture	Choisis une image
+That day doesn't exist.	Ce jour n'existe pas.
+Pick an app for Boost to close	Choisis une appli que Boost doit fermer
+Windows didn't say where the pictures folder is.	Windows n'a pas dit où sont tes images.
+The video couldn't be made.	La vidéo n'a pas pu être créée.
+{0} is still running. Close it first.	{0} est encore ouvert. Ferme-le d'abord.
+Off here: this game has {0}	Désactivé ici : ce jeu a {0}
+Windows didn't show the crosshair. Restart Crit and try again.	Windows n'a pas affiché le réticule. Redémarre Crit et réessaie.
+A part of Crit is missing. Install Crit again.	Il manque une partie de Crit. Réinstalle Crit.
+Windows downloads	Téléchargements de Windows
+Something went wrong inside Crit ({0}).	Quelque chose n'a pas marché dans Crit ({0}).
+Crit couldn't open, even in safe mode.\n\n{0}\n\nRestarting the PC often fixes this. Open the folder with Crit's log?	Crit n'a pas pu s'ouvrir, même en mode sans échec.\n\n{0}\n\nRedémarrer le PC règle souvent le problème. Ouvrir le dossier avec le journal de Crit ?
+Crit couldn't open.\n\n{0}\n\nTry again in safe mode? It starts the screens fresh, without the graphics card.	Crit n'a pas pu s'ouvrir.\n\n{0}\n\nRéessayer en mode sans échec ? Les écrans repartent de zéro, sans la carte graphique.
+Crit needs Microsoft Edge WebView2, a free part of Windows that draws its screens. It isn't on this PC (or it was removed).\n\nOpen the download page now? Open Crit again once it's installed.	Crit a besoin de Microsoft Edge WebView2, une partie gratuite de Windows qui dessine ses écrans. Il n'est pas sur ce PC (ou il a été supprimé).\n\nOuvrir la page de téléchargement maintenant ? Rouvre Crit une fois qu'il est installé.
+Quit Crit	Quitter Crit
+Its screens didn't load.	Ses écrans ne se sont pas chargés.
+Windows said: {0}	Windows a dit : {0}
+Start a game from Crit first.	Lance d'abord un jeu depuis Crit.
+Windows' firewall is keeping phones out. Allow Crit and try again.	Le pare-feu de Windows bloque les téléphones. Autorise Crit et réessaie.
+The PC isn't on a home network. Put it on the same Wi-Fi or router as the phone.	Ton PC n'est pas sur un réseau domestique. Connecte-le au même Wi-Fi ou routeur que ton téléphone.
+FPS is off in Crit	Les FPS sont désactivés dans Crit
+The graphics card is at {0}. Give the PC some air.	La carte graphique est à {0}. Le PC a besoin d'air.
+The game isn't running anymore.	Le jeu n'est plus ouvert.
+Crit Setup	Installation de Crit
+Uninstall Crit	Désinstaller Crit
+Choose where to install Crit	Choisis où installer Crit
+This window removes Crit.	Cette fenêtre supprime Crit.
+Adding to Settings, Apps	Ajout dans Paramètres, Applications
+Replacing Anti-Gravity	Remplacement d'Anti-Gravity
+Setup stopped unexpectedly. Try again.	L'installation s'est arrêtée sans prévenir. Réessaie.
+This window installs Crit.	Cette fenêtre installe Crit.
+Removing shortcuts	Suppression des raccourcis
+Removing files	Suppression des fichiers
+Removing the data	Suppression de tes données
+Removing stopped unexpectedly. Try again.	La suppression s'est arrêtée sans prévenir. Réessaie.
+Crit isn't installed yet.	Crit n'est pas encore installé.
+It couldn't be opened ({0}).	Impossible de l'ouvrir ({0}).
+“{0}” needs Ctrl, Alt or Shift with it, so typing in games doesn't set it off. F keys work on their own.	« {0} » a besoin de Ctrl, Alt ou Maj, pour que taper dans un jeu ne le déclenche pas. Les touches F marchent seules.
+“{0}” isn't a shortcut Crit understands.	« {0} » n'est pas un raccourci que Crit comprend.
+{0} is already used by another app.	{0} est déjà pris par une autre appli.
+No screenshot	Pas de capture
+Last {0}	Dernier : {0}
+No clip	Pas de clip
+Saved, but it couldn't be read back.	Enregistré, mais impossible de le relire.
+The clip stopped unexpectedly.	Le clip s'est arrêté sans prévenir.
+The screenshot stopped unexpectedly.	La capture s'est arrêtée sans prévenir.
+Windows has to let Crit count frames first. That's on the Stats overlay page.	Windows doit d'abord autoriser Crit à compter les images. C'est sur la page Overlay de stats.
+Boost test done	Test de Boost terminé
+No real difference with Boost	Pas de vraie différence avec Boost
+The game changed too much to tell	Le jeu a trop changé pour le dire
+The game closed before the test was done.	Le jeu s'est fermé avant la fin du test.
+The power plan was changed during the test.	Le mode d'alimentation a changé pendant le test.
+Windows already runs on its fastest power plan, and Crit leaves games with anti-cheat alone. There's nothing to compare.	Windows utilise déjà son mode d'alimentation le plus rapide, et Crit ne touche pas aux jeux avec anti-triche. Il n'y a rien à comparer.
+The game wasn't on the screen, so the test stopped.	Le jeu n'était pas à l'écran, le test s'est donc arrêté.
+Boost test: {0} minutes. Stay around the same spot.	Test de Boost : {0} minutes. Reste à peu près au même endroit.
+Too few frames could be counted in this game.	Trop peu d'images ont pu être comptées dans ce jeu.
+Close the game first. The update goes in after.	Ferme d'abord ton jeu. Crit se mettra à jour une fois qu'il est fermé.
+There's no update ready yet.	Aucune mise à jour n'est prête pour l'instant.
+The update couldn't start ({0}).	Impossible de lancer la mise à jour ({0}).
+Cloudflare WARP couldn't connect.	Cloudflare WARP n'a pas pu se connecter.

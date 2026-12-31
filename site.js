@@ -11,11 +11,16 @@ root.classList.add('scripted'); if (!still) root.classList.add('js');
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)], all = $$, moving = !still;
 const clamp = v => Math.max(0, Math.min(1, v)), span = (a, b, p) => clamp((p - a) / (b - a)), ease = t => t * t * t * (t * (t * 6 - 15) + 10), mix = (a, b, t) => a + (b - a) * t;
 let near = false;
+// The page's own words in its language: words-ar.js, made with the Arabic pages, holds them. English needs none.
+const tr = s => (window.WORDS && window.WORDS[s]) || s, rtl = root.dir === 'rtl', way = rtl ? -1 : 1;
 
 document.addEventListener('DOMContentLoaded', () => {
   const top = $('#top'), line = () => top.classList.toggle('scrolled', scrollY > 8); line(); addEventListener('scroll', line, { passive: true });
-  if (!$('.stage')) return;
-  downloads(); menu(); tour(); film(); stage(); app(); quick(); play(); aim(); lag(); trace(); couch(); hands(); visit(); shortcuts();
+  // A crosshair a friend sent to the front page belongs to the page where it can be drawn.
+  if ($('.stage') && given()) return location.replace((rtl ? 'ar-features.html' : 'features.html') + location.hash);
+  if (!$('.stage') && !$('.feats')) return;
+  const on = (what, run) => { if ($(what)) run(); };
+  on('[data-download]', downloads); menu(); on('.stage', () => { tour(); film(); stage(); app(); }); on('[data-quick]', quick); on('#play', play); on('#play-boost', boost); on('#play-fps', fps); on('#looks', looks); on('#phone', phone); on('#play-aim', aim); on('[data-trace]', trace); on('[data-couch]', couch); hands(); on('[data-visit]', visit); shortcuts(); on('[data-hash]', hash);
   const live = new IntersectionObserver(es => es.forEach(e => e.target.classList.toggle('live', e.isIntersecting)), { threshold: 0.2 }); $$('[data-live]').forEach(e => live.observe(e));
   const came = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('seen'); came.unobserve(e.target); } }), { threshold: 0.12 }); $$('[data-in]').forEach(e => came.observe(e));
 });
@@ -74,7 +79,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const check = () => { const y = at.top - scrollY; if (!dir && y + at.h * 0.72 < vh) go(1); else if (dir && y + at.h * 0.2 > vh && !tour.querySelector(':focus-visible')) go(0); };
     land = () => { if (still || done) return; dir = 1; u.fill(1); done = true; tour.classList.add('landed'); layer.classList.add('gone'); watch(true); };
     size(); new ResizeObserver(size).observe(box); if (still) return;
-    calm.addEventListener('click', () => { held = !held; calm.classList.toggle('off', held); calm.setAttribute('aria-pressed', held); calm.setAttribute('aria-label', held ? 'Play the animation' : 'Pause the animation'); last = 0; wake(); });
+    calm.addEventListener('click', () => { held = !held; calm.classList.toggle('off', held); calm.setAttribute('aria-pressed', held); calm.setAttribute('aria-label', held ? tr('Play the animation') : tr('Pause the animation')); last = 0; wake(); });
     if (scrollY > H * 0.7) { age = 9; if (at.top - scrollY + at.h * 0.72 < vh) land(); }
     // It starts once its pictures are there, so nothing pops in on the way.
     Promise.race([Promise.all([...blades, ...pics].map(i => i.decode().catch(() => {}))), new Promise(r => setTimeout(r, 1800))]).then(() => { ready = true; last = 0; wake(); check(); });
@@ -88,7 +93,7 @@ document.addEventListener('DOMContentLoaded', () => {
   function app() {
     if (!able) return; running();
     const box = $('.tour .screen'), stand = document.createElement('iframe'), take = $('.try', box), open = $('.tour .open'); let near = false, at = 0, wait = 0, look = 0, doc;
-    stand.className = stand.id = 'crit'; stand.title = 'Crit, running in this page with example games. Press Escape to leave it.'; stand.inert = true; stand.tabIndex = -1;
+    stand.className = stand.id = 'crit'; stand.title = tr('Crit, running in this page with example games. Press Escape to leave it.'); stand.inert = true; stand.tabIndex = -1;
     const strip = () => $$('.strip-game:not(.strip-all)', doc).slice(0, 11), tab = name => $$('.rail .tab', doc).find(t => t.title === name), home = () => $('.rail-mark', doc).click();
     const fit = () => stand.style.setProperty('--z', box.clientWidth / 1600), rest = () => { stand.style.display = near && !document.hidden ? '' : 'none'; };
     const using = yes => { live.using = yes; stand.inert = !yes; box.classList.toggle('using', yes); open.tabIndex = yes ? -1 : 0; if (yes) stand.contentWindow.focus(); };
@@ -96,8 +101,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const tell = what => doc.documentElement.dispatchEvent(new stand.contentWindow.Event(what));
     // The tabs over the window follow where the person goes inside it.
     const big = () => $('.app.on-console', doc), desk = () => { if (big()) doc.dispatchEvent(new stand.contentWindow.KeyboardEvent('keydown', { key: 'F11', bubbles: true })); };
-    const sync = () => setTimeout(() => { if (!live.using) return; if (big()) return follow('Console mode'); const t = $('.rail .tab[aria-current=page]', doc); if (t) follow(t.title); }, 60);
-    live.go = name => { wait = 0; if (name === 'Console mode') { if (!big()) $('.tb-console', doc)?.click(); return; } desk(); if (name === 'Launchpad') home(); else tab(name)?.click(); };
+    const sync = () => setTimeout(() => { if (!live.using) return; if (big()) return follow(tr('Console mode')); const t = $('.rail .tab[aria-current=page]', doc); if (t) follow(t.title); }, 60);
+    live.go = name => { wait = 0; if (name === tr('Console mode')) { if (!big()) $('.tb-console', doc)?.click(); return; } desk(); if (name === tr('Launchpad')) home(); else tab(name)?.click(); };
     live.wear = name => { live.look = name; if (!live.on) return; doc.documentElement.dataset.look = name; tell('look'); };
     live.reset = () => { if (!live.on) return; using(false); tell('rest'); desk(); home(); at = wait = 0; setTimeout(() => { const s = strip()[0]; if (s && !s.classList.contains('on')) s.click(); }, 30); };
     const ready = () => {
@@ -106,7 +111,7 @@ document.addEventListener('DOMContentLoaded', () => {
       clearInterval(look); live.on = true; doc.addEventListener('click', sync, true); doc.addEventListener('keydown', pressed); doc.addEventListener('keyup', sync, true); doc.documentElement.addEventListener('leave', live.leave); box.classList.add('running'); joined(); if (live.look) live.wear(live.look); rest();
     };
     const begin = () => {
-      stand.src = 'app/index.html'; box.insertBefore(stand, $('.empty', box)); fit(); new ResizeObserver(fit).observe(box); look = setInterval(ready, 150);
+      stand.src = 'app/index.html' + (rtl ? '?lang=ar' : ''); box.insertBefore(stand, $('.empty', box)); fit(); new ResizeObserver(fit).observe(box); look = setInterval(ready, 150);
       setTimeout(() => { if (live.on) return; clearInterval(look); live.off = true; stand.hidden = true; alone(); film.set(); }, 20000);
     };
     // The first click already counts: it reaches whatever it was on.
@@ -122,12 +127,12 @@ document.addEventListener('DOMContentLoaded', () => {
     const v = $('[data-film]'), b = $('.halt'), box = $('.tour .screen'); let want = !still, near = false, open = still;
     v.controls = false; v.muted = true; if (matchMedia('(max-width: 760px)').matches) v.poster = 'img/app/film-phone.webp';
     const set = () => { const on = want && near && open && shown === 0 && !document.hidden && (!able || live.off); if (on === !v.paused) return; if (on) v.play().catch(() => {}); else v.pause(); };
-    const mark = () => { b.classList.toggle('off', !want); b.setAttribute('aria-label', want ? 'Pause' : 'Play'); }; film.want = () => want;
+    const mark = () => { b.classList.toggle('off', !want); b.setAttribute('aria-label', want ? tr('Pause') : tr('Play')); }; film.want = () => want;
     b.addEventListener('click', () => { want = !want; mark(); set(); }); mark(); watch = yes => { open = yes; if (!yes && v.readyState) { v.pause(); v.currentTime = 0; } set(); };
     new IntersectionObserver(e => { near = e[0].isIntersecting; set(); }, { threshold: 0.2 }).observe(box); document.addEventListener('visibilitychange', set); film.set = set;
   }
   // What the visit had in it, for the look back: the clips saved, and the crosshair drawn. It stays in the page.
-  const been = { clips: 0, shots: [], cross: null, given: false, changed() {} }; let pressed = () => {};
+  const been = { clips: 0, shots: [], cross: null, given: false, changed() {}, add(src) { been.clips++; been.shots.push({ src, own: been.cross && drawn() }); been.changed(); } }; let pressed = () => {};
   // The crosshair the person drew, on anything: it stays, as it would over their games.
   function crossOn(c) { const q = 6, x = c.getContext('2d'); c.width = c.height = 15 * q; for (const pass of [0, 1]) for (const k in been.cross) { const [i, j] = k.split(','); x.fillStyle = pass ? been.cross[k] : 'rgba(0,0,0,0.75)'; if (pass) x.fillRect(i * q, j * q, q, q); else x.fillRect(i * q - 1, j * q - 1, q + 2, q + 2); } }
   function drawn() { const c = document.createElement('canvas'); c.className = 'own'; c.setAttribute('aria-hidden', 'true'); crossOn(c); return c; }
@@ -138,8 +143,8 @@ document.addEventListener('DOMContentLoaded', () => {
   function gift() { const q = []; for (let y = 7; y < 15; y++) for (let x = 7; x < 15; x++) q.push(Math.max(0, INKS.indexOf(been.cross[x + ',' + y] || ''))); let t = Math.max(0, $$('[data-look]').findIndex(b => b.getAttribute('aria-pressed') === 'true')); t = String(t); for (let i = 0; i < 64; i += 2) t += (q[i] * 6 + q[i + 1]).toString(36); return location.href.split('#')[0] + '#crosshair=' + t; }
   const given = () => { const m = /^#crosshair=([0-5])([0-9a-z]{32})$/.exec(location.hash); if (!m) return null; const cells = {}; let n = 0; for (const c of m[2]) { const v = parseInt(c, 36); for (const k of [Math.floor(v / 6), v % 6]) { const a = n % 8, b = Math.floor(n / 8); n++; if (k) for (const [x, y] of [[a, b], [-a, b], [a, -b], [-a, -b]]) cells[(7 + x) + ',' + (7 + y)] = INKS[k]; } } return n && Object.keys(cells).length ? { look: +m[1], cells } : null; };
   function send(b) {
-    const was = b.textContent, link = gift(), told = t => { b.textContent = t; setTimeout(() => { b.textContent = was; }, 4200); }, old = () => { const t = document.createElement('textarea'); t.value = link; t.style.cssText = 'position:fixed;opacity:0'; document.body.append(t); t.select(); let ok = false; try { ok = document.execCommand('copy'); } catch {} t.remove(); b.focus({ preventScroll: true }); told(ok ? 'Link copied. Paste it to a friend' : 'Your browser blocked copying'); }, copy = () => { if (navigator.clipboard) navigator.clipboard.writeText(link).then(() => told('Link copied. Paste it to a friend'), old); else old(); };
-    if (matchMedia('(pointer: coarse)').matches && navigator.share) navigator.share({ title: 'Crit', text: b.textContent === 'Send it back' ? 'I changed your crosshair.' : 'I drew you a crosshair.', url: link }).catch(e => { if (e.name !== 'AbortError') copy(); }); else copy();
+    const was = b.textContent, link = gift(), told = t => { b.textContent = t; setTimeout(() => { b.textContent = was; }, 4200); }, old = () => { const t = document.createElement('textarea'); t.value = link; t.style.cssText = 'position:fixed;opacity:0'; document.body.append(t); t.select(); let ok = false; try { ok = document.execCommand('copy'); } catch {} t.remove(); b.focus({ preventScroll: true }); told(ok ? tr('Link copied. Paste it to a friend') : tr('Your browser blocked copying')); }, copy = () => { if (navigator.clipboard) navigator.clipboard.writeText(link).then(() => told(tr('Link copied. Paste it to a friend')), old); else old(); };
+    if (matchMedia('(pointer: coarse)').matches && navigator.share) navigator.share({ title: 'Crit', text: b.textContent === tr('Send it back') ? tr('I changed your crosshair.') : tr('I drew you a crosshair.'), url: link }).catch(e => { if (e.name !== 'AbortError') copy(); }); else copy();
   }
   function play() {
     const sec = $('#play'), picks = $$('.slots button', sec), panels = $$('.panel', sec);
@@ -150,11 +155,10 @@ document.addEventListener('DOMContentLoaded', () => {
     const place = (n, w) => `translate(${-(18 + n * (w * 0.25 + 12))}px, -18px) scale(0.25)`;
     const leave = c => { c.done(); if (still) return c.remove(); c.animate({ opacity: 0 }, { duration: 260, fill: 'forwards' }).finished.then(() => c.remove(), () => c.remove()); };
     // The game runs while it can be seen, and the person can stop it.
-    { const halt = $('[data-halt]', sec); let want = !still && !(navigator.connection && navigator.connection.saveData), close = false; const set = () => { const on = want && close && !document.hidden && shot.parentNode.classList.contains('on'); if (on === !game.paused) return; if (on) game.play().catch(() => {}); else game.pause(); }, mark = () => { halt.classList.toggle('off', !want); halt.setAttribute('aria-label', want ? 'Pause the game' : 'Play the game'); };
+    { const halt = $('[data-halt]', sec); let want = !still && !(navigator.connection && navigator.connection.saveData), close = false; const set = () => { const on = want && close && !document.hidden && shot.parentNode.classList.contains('on'); if (on === !game.paused) return; if (on) game.play().catch(() => {}); else game.pause(); }, mark = () => { halt.classList.toggle('off', !want); halt.setAttribute('aria-label', want ? tr('Pause the game') : tr('Play the game')); };
       halt.addEventListener('click', () => { want = !want; mark(); set(); }); mark(); new IntersectionObserver(e => { close = e[e.length - 1].isIntersecting; set(); }, { rootMargin: '120px 0px' }).observe(shot); document.addEventListener('visibilitychange', set); picks.forEach(b => b.addEventListener('click', set)); }
     const frame_ = () => { const c = document.createElement('canvas'), from = game.readyState > 1 ? game : poster; c.width = 1280; c.height = 720; try { c.getContext('2d').drawImage(from, 0, 0, 1280, 720); } catch {} return c; };
     been.frame = () => game.readyState > 1 || poster.naturalWidth ? frame_().toDataURL('image/jpeg', 0.86) : game.poster;
-    been.add = src => { been.clips++; been.shots.push({ src, own: been.cross && drawn() }); been.changed(); };
     let again = false, was = 0; game.addEventListener('timeupdate', () => { if (game.currentTime < was - 1) again = true; was = game.currentTime; });
     new IntersectionObserver((e, me) => { if (e[0].isIntersecting) { me.disconnect(); poster.src = game.poster; } }, { rootMargin: '600px 0px' }).observe(shot);
     // The clip plays in its card: the seconds the game just showed, again. After the race came round they can begin before its start.
@@ -173,18 +177,32 @@ document.addEventListener('DOMContentLoaded', () => {
     };
     const clip = mine => { used = true; if (mine) been.add(been.frame()); keys.classList.add('down'); toast.classList.remove('on'); setTimeout(() => { keys.classList.remove('down'); save(); }, still ? 0 : 140); clearTimeout(t); t = setTimeout(() => { toast.classList.add('on'); t = setTimeout(() => toast.classList.remove('on'), 2600); }, still ? 0 : 700); }; keys.addEventListener('click', () => clip(true)); been.save = () => clip(true);
     if (!still) { const once = new IntersectionObserver(e => { if (!e[0].isIntersecting) return; once.disconnect(); setTimeout(() => { if (!used && !document.hidden) clip(false); }, 3600); }, { threshold: 0.6 }); once.observe(shot); }
-    // Boost: the game starts, the apps leave one by one, and the memory they held is free.
-    const boost = $('#play-boost'), starts = $('[data-boost]', boost), freed = $('[data-freed]', boost), parts = [1.1, 0.5, 0.3]; let run = 0, ran = false;
-    const free = () => {
-      const me = ++run, t0 = performance.now(), end = () => { freed.textContent = '1.9'; starts.textContent = 'Close the game'; }; ran = true; boost.classList.add('boosted'); if (still) return end(); starts.textContent = 'Starting';
-      const count = now => { if (me !== run) return; const p = (now - t0 - 260) / 260; let sum = 0; parts.forEach((v, i) => { sum += v * ease(clamp((p - i) / 1.6)); }); freed.textContent = sum.toFixed(1); if (p < 4) requestAnimationFrame(count); else end(); }; freed.textContent = '0.0'; requestAnimationFrame(count);
+  }
+  // Boost: the game starts and the apps leave one by one. The same button brings them back.
+  function boost() {
+    const box = $('#play-boost'), go = $('[data-boost]', box), pick = $('[aria-controls=play-boost]'); let ran = false;
+    const set = yes => { ran = true; box.classList.toggle('boosted', yes); go.textContent = yes ? tr('Close the game') : tr('Start the game'); };
+    go.addEventListener('click', () => set(!box.classList.contains('boosted')));
+    if (pick) pick.addEventListener('click', () => { if (!still) setTimeout(() => { if (!ran && box.classList.contains('on')) set(true); }, 900); });
+  }
+  // The overlay's numbers are this page's own, counted while it can be seen: every frame of the last ten seconds.
+  function fps() {
+    const box = $('#play-fps'), out = {}; ['fps', 'low', 'ms'].forEach(k => { out[k] = $(`[data-v="${k}"]`, box); }); let seen = false, last = 0, said = 0, times = [], run = 0;
+    const step = now => {
+      run = 0; if (!seen || document.hidden || !box.classList.contains('on')) { last = 0; return; } run = requestAnimationFrame(step);
+      if (last) { times.push([now, now - last]); while (times[0][0] < now - 10000) times.shift(); } last = now;
+      if (now - said < 1000 || times.length < 20) return; said = now;
+      const near_ = times.filter(t => t[0] > now - 1000).map(t => t[1]), ms = near_.reduce((a, b) => a + b, 0) / near_.length, slow = times.map(t => t[1]).sort((a, b) => b - a), n = Math.max(1, Math.round(slow.length / 100));
+      out.fps.textContent = Math.round(1000 / ms); out.ms.textContent = ms.toFixed(1) + ' ms'; if (times.length >= 300) out.low.textContent = Math.round(1000 / (slow.slice(0, n).reduce((a, b) => a + b, 0) / n));
     };
-    const back = () => { run++; boost.classList.remove('boosted'); starts.textContent = 'Start the game'; };
-    starts.addEventListener('click', () => boost.classList.contains('boosted') ? back() : free());
-    picks[panels.indexOf(boost)].addEventListener('click', () => { if (!ran && !still) setTimeout(() => { if (!ran && boost.classList.contains('on')) free(); }, 900); });
-    const looks = $$('[data-look]'), frame = $('#looks .screen'), first = $('img', frame), pic = b => { const i = first.cloneNode(); i.loading = 'eager'; i.srcset = `${b.dataset.small} 800w, ${b.dataset.look} 1600w, ${b.dataset.big} 2400w`; i.src = b.dataset.look; i.alt = `Crit in the look called ${b.textContent}`; return i; }; let turn = 0;
-    looks.forEach(b => b.addEventListener('click', () => {
-      const me = ++turn, i = pic(b); press(looks, b); i.decode().catch(() => {}).then(() => {
+    const wake = () => { if (!run) run = requestAnimationFrame(step); };
+    new IntersectionObserver(e => { seen = e[e.length - 1].isIntersecting; wake(); }).observe($('.shot', box)); $$('.slots button').forEach(b => b.addEventListener('click', wake)); document.addEventListener('visibilitychange', wake);
+  }
+  function looks() {
+    const press = (group, b) => group.forEach(x => x.setAttribute('aria-pressed', x === b));
+    const all_ = $$('[data-look]'), frame = $('#looks .screen'), first = $('img', frame), pic = b => { const i = first.cloneNode(); i.loading = 'eager'; i.srcset = `${b.dataset.small} 800w, ${b.dataset.look} 1600w, ${b.dataset.big} 2400w`; i.src = b.dataset.look; i.alt = tr('Crit in the look called {0}').replace('{0}', b.textContent); return i; }; let turn = 0;
+    all_.forEach(b => b.addEventListener('click', () => {
+      const me = ++turn, i = pic(b); press(all_, b); i.decode().catch(() => {}).then(() => {
         if (me !== turn) return; const old = $$('img', frame), f = frame.getBoundingClientRect(), r = b.getBoundingClientRect(), x = clamp((r.left + r.width / 2 - f.left) / f.width) * 100; frame.append(i); paint(b);
         const clear = () => old.forEach(o => o.remove()); if (still) clear(); else i.animate([{ clipPath: `circle(0% at ${x}% 100%)` }, { clipPath: `circle(150% at ${x}% 100%)` }], { duration: 900, easing: 'cubic-bezier(0.5, 0, 0.2, 1)' }).finished.then(clear, clear);
       });
@@ -192,24 +210,28 @@ document.addEventListener('DOMContentLoaded', () => {
     // The look the page wears can go into Crit: its code is the one Customize reads.
     const copy = $('[data-copy]'); let later = 0;
     copy.addEventListener('click', () => {
-      const code = looks.find(b => b.getAttribute('aria-pressed') === 'true').dataset.code, told = ok => { copy.textContent = ok ? 'Copied. In Crit: Customize, Share' : 'Press Ctrl C to copy it'; clearTimeout(later); later = setTimeout(() => { copy.textContent = 'Copy this look'; }, 4200); };
+      const code = all_.find(b => b.getAttribute('aria-pressed') === 'true').dataset.code, told = ok => { copy.textContent = ok ? tr('Copied. In Crit: Customize, Share') : tr('Press Ctrl C to copy it'); clearTimeout(later); later = setTimeout(() => { copy.textContent = tr('Copy this look'); }, 4200); };
       const old = () => { const t = document.createElement('textarea'); t.value = code; t.style.cssText = 'position:fixed;opacity:0'; document.body.append(t); t.select(); let ok = false; try { ok = document.execCommand('copy'); } catch {} t.remove(); copy.focus({ preventScroll: true }); told(ok); };
       if (navigator.clipboard) navigator.clipboard.writeText(code).then(() => told(true), old); else old();
     });
-    { const ahead = new IntersectionObserver(e => { if (!e[0].isIntersecting) return; ahead.disconnect(); looks.forEach(b => pic(b).decode().catch(() => {})); }, { rootMargin: '300px' }); ahead.observe(frame); }
+    { const ahead = new IntersectionObserver(e => { if (!e[0].isIntersecting) return; ahead.disconnect(); all_.forEach(b => pic(b).decode().catch(() => {})); }, { rootMargin: '300px' }); ahead.observe(frame); }
     // The page wears the look too: its two colors, and the mark's blades turned to the same hue.
     const hue = c => { const [r, g, b] = [1, 3, 5].map(i => parseInt(c.slice(i, i + 2), 16)), hi = Math.max(r, g, b), d = hi - Math.min(r, g, b) || 1; return 60 * (hi === r ? (g - b) / d : hi === g ? 2 + (b - r) / d : 4 + (r - g) / d); };
     const paint = b => { const one = b.style.getPropertyValue('--c1').trim(), two = b.style.getPropertyValue('--c2').trim(), s = root.style; s.setProperty('--a1', one); s.setProperty('--a2', two); s.setProperty('--hue', Math.round(hue(one) - 9) + 'deg'); root.classList.add('tinted'); live.wear(b.textContent.trim()); lit(); };
-    const phone = $('[data-beside]'), views = $$('.picks button', phone), shots = $$('.phone img', phone); views.forEach((b, i) => b.addEventListener('click', () => { press(views, b); shots.forEach((s, n) => s.classList.toggle('on', n === i)); }));
-    new IntersectionObserver(e => { near = e[0].isIntersecting; }).observe(sec);
-    const fps = $('#play-fps'), set = (k, v) => { $(`[data-v="${k}"]`, fps).textContent = v; };
-    if (!still) setInterval(() => { if (!near || document.hidden || !fps.classList.contains('on')) return; set('fps', 139 + Math.round(Math.random() * 10)); set('gpu', 68 + Math.round(Math.random() * 7) + '%'); set('cpu', 34 + Math.round(Math.random() * 8) + '%'); }, 700);
+  }
+  function phone() {
+    const box = $('[data-beside]'), views = $$('.picks button', box), shots = $$('.phone img', box); views.forEach((b, i) => b.addEventListener('click', () => { views.forEach(x => x.setAttribute('aria-pressed', x === b)); shots.forEach((s, n) => s.classList.toggle('on', n === i)); }));
+  }
+  // The download's SHA-256, copied with one press.
+  function hash() {
+    const b = $('[data-hash]'), code = $('.hash').textContent.trim(), was = b.textContent; let t = 0;
+    b.addEventListener('click', () => { if (!navigator.clipboard) return; navigator.clipboard.writeText(code).then(() => { b.textContent = tr('Copied'); clearTimeout(t); t = setTimeout(() => { b.textContent = was; }, 3000); }, () => {}); });
   }
   let shown = 0, show = () => {}, follow = () => {}, running = () => {}, joined = () => {}, alone = () => {}, tried = () => {};
   // The menu says which part of the page is on the screen.
   function menu() {
-    const links = $$('.nav a'), parts = [...links.map(a => [$(a.hash), a]), [$('.more')], [$('.visit')], [$('#download')]].sort((a, b) => a[0].compareDocumentPosition(b[0]) & 2 ? 1 : -1); let due = 0;
-    const mark = () => { due = 0; const y = innerHeight * 0.4; let on = null; parts.forEach(([p, a]) => { if (!p.hidden && p.getBoundingClientRect().top <= y) on = a; }); links.forEach(a => { if (a === on) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); }); };
+    const links = $$('.nav a'), parts = [...links.map(a => [a.pathname === location.pathname && a.hash ? $(a.hash) : null, a]), [$('.more')], [$('.visit')], [$('#download')]].filter(p => p[0]).sort((a, b) => a[0].compareDocumentPosition(b[0]) & 2 ? 1 : -1); let due = 0;
+    const mark = () => { due = 0; const y = innerHeight * 0.4; let on = null; parts.forEach(([p, a]) => { if (!p.hidden && p.getBoundingClientRect().top <= y) on = a; }); links.forEach(a => { if (!a.hash) return; if (a === on) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); }); };
     mark(); addEventListener('scroll', () => { due = due || requestAnimationFrame(mark); }, { passive: true });
   }
   function tour() {
@@ -224,9 +246,9 @@ document.addEventListener('DOMContentLoaded', () => {
     // Where Crit itself can run in the window, the first tab is its Launchpad from the start. Until it's ready the pictures
     // stand in for it, and if it never comes, that tab plays the film.
     const [first, second] = tabs, film1 = { ...first.dataset }, name = to => { Object.assign(first.dataset, to); if (!shown) go(0); };
-    running = () => { first.textContent = second.textContent; second.hidden = true; tabs.splice(1, 1); shots.splice(1, 1); name({ title: 'This is Crit. Try it.', say: 'The real app, with example games. Click it and look around.' }); };
+    running = () => { first.textContent = second.textContent; second.hidden = true; tabs.splice(1, 1); shots.splice(1, 1); name({ title: tr('This is Crit. Try it.'), say: tr('The real app, with example games. Click it and look around.') }); };
     joined = () => { shots.forEach((s, n) => s.classList.toggle('on', !n)); tabs.forEach(t => t.setAttribute('aria-controls', 'crit')); if (shown) live.go(tabs[shown].textContent); };
-    tried = () => { if (!shown) $('p', say).textContent = 'Go ahead: press Play, open a tab or type a game.'; };
+    tried = () => { if (!shown) $('p', say).textContent = tr('Go ahead: press Play, open a tab or type a game.'); };
     alone = () => name({ title: film1.title, say: film1.say });
     tabs.forEach(t => { t.addEventListener('click', () => go(tabs.indexOf(t))); t.addEventListener('keydown', e => { const n = tabs.indexOf(t), to = { ArrowRight: n + 1, ArrowLeft: n - 1, Home: 0, End: tabs.length - 1 }[e.key]; if (to === undefined) return; e.preventDefault(); go(to, true); }); });
     // The keyboard comes in from the top: the app is there at once, not after the games have flown.
@@ -241,7 +263,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const to = (parent, i, ms) => { const old = $$('img', parent); parent.append(i); const clear = () => old.forEach(o => o.remove()); if (still) return clear(); i.animate([{ opacity: 0 }, { opacity: 1 }], { duration: ms, easing: 'ease-out' }).finished.then(clear, clear); };
     const see = n => { const me = ++turn, i = make(n); return i.decode().catch(() => {}).then(() => { if (me !== turn) return; to(box, i, 260); to(aura, light(n), 900); }); };
     // Play: the game's picture fills the television, the bar fills up, and it's on. The same button then goes back.
-    const says = () => { key.textContent = pad.names[busy ? 1 : 0]; key.className = busy ? 'b' : 'a'; key.dataset.kind = pad.kind; go.lastChild.textContent = busy ? 'Back' : 'Play'; }, stop = () => { clearTimeout(timer); if (run) run.cancel(); fill.classList.remove('on'); busy = 0; says(); };
+    const says = () => { key.textContent = pad.names[busy ? 1 : 0]; key.className = busy ? 'b' : 'a'; key.dataset.kind = pad.kind; go.lastChild.textContent = busy ? tr('Back') : tr('Play'); }, stop = () => { clearTimeout(timer); if (run) run.cancel(); fill.classList.remove('on'); busy = 0; says(); };
     const move = by => { if (busy) stop(); at = (at - 1 + by + last) % last + 1; see(at); };
     const start = () => {
       if (busy) { stop(); see(at); return; } const me = busy = Date.now(), on = () => { if (busy !== me) return; fill.classList.remove('on'); see(`${at}-on`); }; says(); if (still) return on();
@@ -264,7 +286,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // The whole page with a controller: the stick scrolls, LB and RB go from part to part, the D-pad picks and A presses.
   function hands() {
     if (!navigator.getGamepads) return;
-    const stops = ['.hero', '#tour', '.find', '#play', '#lag', '#console', '#phone', '#looks', '.more', '#questions', '#download'].map(s => $(s)), bar = document.createElement('div'); let running = false, on = false, last = 0, was = '', item = null, held = 0, words = '', used = 0, away = 0;
+    const stops = ['.hero, .lead', '#tour', '.find', '#play', '#proof', '#crosshair', '#lag', '#console', '#phone', '#looks', '.more', '#download, #get', '#questions'].map(s => $(s)).filter(Boolean).sort((a, b) => a.compareDocumentPosition(b) & 2 ? 1 : -1), bar = document.createElement('div'); let running = false, on = false, last = 0, was = '', item = null, held = 0, words = '', used = 0, away = 0;
     bar.className = 'hands'; bar.setAttribute('aria-hidden', 'true'); document.body.append(bar);
     // It says what the buttons do for a few seconds, then it's out of the way.
     const help = () => { bar.classList.add('on'); clearTimeout(away); away = setTimeout(() => bar.classList.remove('on'), 5000); };
@@ -277,9 +299,9 @@ document.addEventListener('DOMContentLoaded', () => {
     const pick = e => { drop(); if (!e) return; item = e; e.classList.add('picked'); e.focus({ preventScroll: true }); const r = e.getBoundingClientRect(); if (r.top < 90 || r.bottom > innerHeight - 90) e.scrollIntoView({ block: 'center', behavior: still ? 'auto' : 'smooth' }); };
     const step = by => { const n = here(), list = things(stops[n]); let i = item ? list.indexOf(item) : -1; if (i < 0) return pick(list[by > 0 ? 0 : list.length - 1]); i += by; if (list[i]) return pick(list[i]); let m = n + by; while (stops[m] && !things(stops[m]).length) m += by; if (!stops[m]) return; const next = things(stops[m]); to(m); pick(next[by > 0 ? 0 : next.length - 1]); };
     const act = () => { const n = here(); if (item && item.offsetWidth) { item.click(); return; } const main = $('.open, .btn, .guard', stops[n]), list = things(stops[n]); if (main && list.includes(main)) { pick(main); main.click(); } else pick(list[0]); };
-    const mine = () => say([[[[pad.names[2]], [pad.names[3]]], 'Next part'], [[['', 'stick']], 'Scroll'], [[['', 'dpad']], 'Pick'], [[[pad.names[0], 'a']], 'Select']]);
+    const mine = () => say([[[[pad.names[2]], [pad.names[3]]], tr('Next part')], [[['', 'stick']], tr('Scroll')], [[['', 'dpad']], tr('Pick')], [[[pad.names[0], 'a']], tr('Select')]]);
     // Inside the app the line under it says how to come back, so nothing covers the app.
-    const out = $('[data-out]'), esc = [...out.childNodes], back = yes => { if (out.dataset.pad === String(yes)) return; out.dataset.pad = yes; if (!yes) return out.replaceChildren(...esc); const k = document.createElement('kbd'); k.className = 'b'; k.dataset.kind = pad.kind; k.textContent = pad.names[1]; out.replaceChildren('Hold', k, 'to come back to the page'); };
+    const out = $('[data-out]'), esc = out ? [...out.childNodes] : [], back = yes => { if (!out || out.dataset.pad === String(yes)) return; out.dataset.pad = yes; if (!yes) return out.replaceChildren(...esc); const k = document.createElement('kbd'); k.className = 'b'; k.dataset.kind = pad.kind; k.textContent = pad.names[1]; out.replaceChildren(tr('Hold'), k, tr('to come back to the page')); };
     const loop = now => {
       const p = document.hidden ? null : pad.now(); if (!p) { running = false; last = 0; show(false); return; }
       requestAnimationFrame(loop); const dt = last ? Math.min(now - last, 50) : 16; last = now;
@@ -326,7 +348,7 @@ document.addEventListener('DOMContentLoaded', () => {
       if (!r) return;
       start.innerHTML = "";
       var img = $("img", r).cloneNode(), b = document.createElement("b");
-      b.textContent = "Starting " + r.dataset.name; start.appendChild(img); start.appendChild(b); start.classList.add("on");
+      b.textContent = tr("Starting {0}").replace("{0}", r.dataset.name); start.appendChild(img); start.appendChild(b); start.classList.add("on");
       clearTimeout(start._t); start._t = setTimeout(function () { start.classList.remove("on"); }, 1500);
     }
     function run() {
@@ -348,24 +370,23 @@ document.addEventListener('DOMContentLoaded', () => {
     find("");
     if (moving) timer = setTimeout(run, 800);
   }
-  // Whose lag it is: press a reason, and the bad stop on the way to the game's server lights up. The numbers are an example.
   // Whose lag is it? Pings travel from the PC to the game and wait at the place that's slow.
   function trace() {
     const box = $('[data-trace]'), stops = $$('.route li', box), picks = $$('.whose button', box), told = $('[data-answer]', box), route = $('.route', box);
     // Which place is slow, what each one shows and what Crit says.
     const ways = [
-      [1, ['Steady', '96 ms', '109 ms', '121 ms'], "It's the home network. Use a cable, or move closer to the router."],
-      [2, ['Steady', '3 ms', '164 ms', '176 ms'], "Your ping is high to everything, so it's your internet provider."],
-      [3, ['Steady', '3 ms', '16 ms', '188 ms'], "It's the game's own server. Everyone in it feels it."],
-      [0, ['34 FPS', '3 ms', '16 ms', '28 ms'], "It's your PC, not your internet. FPS just dropped."]];
+      [1, ['Fine', 'Slow', 'Waits', 'Waits'], "It's the home network. Use a cable, or move closer to the router."],
+      [2, ['Fine', 'Fine', 'Slow', 'Waits'], "Your ping is high to everything, so it's your internet provider."],
+      [3, ['Fine', 'Fine', 'Fine', 'Slow'], "It's the game's own server. Everyone in it feels it."],
+      [0, ['Low FPS', 'Fine', 'Fine', 'Fine'], "It's your PC, not your internet. FPS just dropped."]];
     const dots = still ? [] : Array.from({ length: 5 }, () => { const u = document.createElement('u'); route.append(u); return u; }); let near = false, runs = [];
     const travel = bad => {
       runs.forEach(r => r.cancel()); const wait = bad < 0 ? 0 : 1.5, all = 3 + wait, long = bad < 0 ? 3000 : 4600, frames = []; let t = 0;
-      for (let n = 0; n < 4; n++) { const at = `translateX(${n * 100 / 3}%)`, hot = n === bad; frames.push({ transform: at, '--c': hot ? 'var(--bad)' : 'var(--a2)', opacity: n || hot ? 1 : 0, offset: t / all }); if (hot) { t += wait; frames.push({ transform: at, opacity: 1, offset: Math.min(1, t / all) }); } t++; }
-      frames[frames.length - 1].offset = 1; frames.push({ transform: 'translateX(100%)', opacity: 0, offset: 1 });
+      for (let n = 0; n < 4; n++) { const at = `translateX(${way * n * 100 / 3}%)`, hot = n === bad; frames.push({ transform: at, '--c': hot ? 'var(--bad)' : 'var(--a2)', opacity: n || hot ? 1 : 0, offset: t / all }); if (hot) { t += wait; frames.push({ transform: at, opacity: 1, offset: Math.min(1, t / all) }); } t++; }
+      frames[frames.length - 1].offset = 1; frames.push({ transform: `translateX(${way * 100}%)`, opacity: 0, offset: 1 });
       runs = dots.map((d, i) => d.animate(frames, { duration: long, iterations: Infinity, iterationStart: i / dots.length })); if (!near) runs.forEach(r => r.pause());
     };
-    const show = (bad, values, words) => { stops.forEach((s, i) => { s.classList.toggle('bad', i === bad); $('small', s).textContent = values[i]; }); told.textContent = words; box.classList.toggle('hurt', bad >= 0); travel(bad); };
+    const show = (bad, values, words) => { stops.forEach((s, i) => { s.classList.toggle('bad', i === bad); $('small', s).textContent = tr(values[i]); }); told.textContent = tr(words); box.classList.toggle('hurt', bad >= 0); travel(bad); };
     const pick = n => {
       picks.forEach((b, i) => b.setAttribute('aria-pressed', String(i === n))); show(...ways[n]);
     };
@@ -379,19 +400,19 @@ document.addEventListener('DOMContentLoaded', () => {
     const most = (list, big) => list.map(e => [big(e), e]).filter(p => p[0] > 2400).sort((p, q) => q[0] - p[0]).map(p => p[1])[0];
     // The app in its frame, a picture, a cover or the ping line: whichever takes the most of the screen now.
     const biggest = () => {
-      const all_ = $$('main img').filter(i => i.naturalWidth && !i.closest('.flight, .fan, .snap') && plain(i)), frame = $('.tour iframe'), shown_ = most([...all_, ...$$('[data-lag] canvas'), ...(frame && live.on ? [frame] : [])], e => e === frame ? area(e) * 2 : area(e));
+      const all_ = $$('main img').filter(i => i.naturalWidth && !i.closest('.flight, .fan, .snap') && plain(i)), frame = $('.tour iframe'), shown_ = most([...all_, ...(frame && live.on ? [frame] : [])], e => e === frame ? area(e) * 2 : area(e));
       if (shown_ && shown_ === frame) { const d = frame.contentDocument, w = frame.contentWindow, i = most([...d.images].filter(i => i.naturalWidth && plain(i)), i => { const r = i.getBoundingClientRect(); return Math.max(0, Math.min(r.right, w.innerWidth) - Math.max(r.left, 0)) * Math.max(0, Math.min(r.bottom, w.innerHeight) - Math.max(r.top, 0)); }); if (i) return [i.currentSrc || i.src, frame]; }
       if (shown_ && shown_ !== frame) return [shown_.currentSrc || shown_.toDataURL(), shown_];
       return null;
     };
     const keep = () => {
-      const found = biggest(), [src, from] = found || [been.frame(), null], pic = new Image(), text = document.createElement('b'), long = document.createElement('span'); been.add(src); if (!src.startsWith('data:')) been.photo = src; clearTimeout(off); done();
-      pic.alt = ''; pic.src = src; text.textContent = 'Clip saved'; card.replaceChildren(pic, text); if (been.cross) card.append(drawn()); card.classList.add('on'); done = found ? () => {} : been.replay(card, long, null, () => card.classList.contains('on'));
+      const found = biggest(); if (!found && !been.frame) return; const [src, from] = found || [been.frame(), null], pic = new Image(), text = document.createElement('b'), long = document.createElement('span'); been.add(src); if (!src.startsWith('data:')) been.photo = src; clearTimeout(off); done();
+      pic.alt = ''; pic.src = src; text.textContent = tr('Clip saved'); card.replaceChildren(pic, text); if (been.cross) card.append(drawn()); card.classList.add('on'); done = found ? () => {} : been.replay(card, long, null, () => card.classList.contains('on'));
       const r = from && from.getBoundingClientRect(), c = card.getBoundingClientRect(); if (!still && r) card.animate([{ transform: `translate(${r.left + r.width / 2 - c.left - c.width / 2}px, ${r.top + r.height / 2 - c.top - c.height / 2}px) scale(${Math.min(r.width / c.width, 3.4)})`, opacity: 0.4 }, { transform: 'none', opacity: 1 }], { duration: 620, easing: 'cubic-bezier(0.4, 0, 0.1, 1)' });
       off = setTimeout(() => { card.classList.remove('on'); done(); }, found ? 3200 : 5200);
     };
     pressed = e => {
-      if (!e.altKey || !e.shiftKey || e.ctrlKey || e.metaKey || e.repeat) return; const seen = s => { const r = $(s).getBoundingClientRect(); return $(s).closest('.panel').classList.contains('on') && r.top < innerHeight * 0.75 && r.bottom > innerHeight * 0.25; };
+      if (!e.altKey || !e.shiftKey || e.ctrlKey || e.metaKey || e.repeat) return; const seen = s => { if (!$(s)) return false; const r = $(s).getBoundingClientRect(); return $(s).closest('.panel').classList.contains('on') && r.top < innerHeight * 0.75 && r.bottom > innerHeight * 0.25; };
       if (e.code === 'KeyH' && seen('#play-fps .shot')) { e.preventDefault(); $('#play-fps .plate').classList.toggle('off'); }
       if (e.code !== 'KeyC') return; e.preventDefault(); if (!live.using && seen('#play-clip .shot')) been.save(); else keep();
     };
@@ -401,108 +422,37 @@ document.addEventListener('DOMContentLoaded', () => {
   // something of theirs to show. It's made here; nothing is stored or sent.
   function visit() {
     const box = $('[data-visit]'), cv = $('canvas', box), began = performance.now(), look = () => { const b = $('[data-look][aria-pressed=true]'); return b ? b.textContent.trim() : ''; }, first = look(); let near = false;
-    const ready = () => { if (!box.hidden || !(been.clips || (been.cross && !been.given) || look() !== first) || performance.now() - began < 20000 || $('#download').getBoundingClientRect().top < innerHeight * 1.2) return; box.hidden = false; seen.observe(box); };
+    const ready = () => { if (!box.hidden || !(been.clips || (been.cross && !been.given) || look() !== first) || performance.now() - began < 20000 || $('.more').getBoundingClientRect().bottom > innerHeight * 1.2) return; box.hidden = false; seen.observe(box); };
     addEventListener('scroll', ready, { passive: true });
     const load = src => new Promise(done => { const i = new Image(); i.onload = () => done(i); i.onerror = () => done(null); i.src = src; });
     const draw = async () => {
-      const s = Math.round((performance.now() - began) / 1000), m = Math.floor(s / 60), time = m ? `${m} min${m < 10 && s % 60 ? ` ${s % 60} s` : ''}` : `${s} s`, name = look(), clips = been.shots.slice(-3), photo = been.cross ? 'img/play/cross-1920.webp' : been.photo || (clips.length ? clips[clips.length - 1].src : $('.tour .screen img').currentSrc);
+      const s = Math.round((performance.now() - began) / 1000), m = Math.floor(s / 60), time = m ? `${m} min${m < 10 && s % 60 ? ` ${s % 60} s` : ''}` : `${s} s`, name = look(), clips = been.shots.slice(-3), photo = been.cross ? 'img/play/cross-1920.webp' : been.photo || (clips.length ? clips[clips.length - 1].src : 'img/play/cross-1920.webp');
       const [back, mark, ...pics] = await Promise.all([load(photo), load('img/icon-256.png'), ...clips.map(s => load(s.src))]); await Promise.all([document.fonts.load('650 60px "Space Grotesk"'), document.fonts.load('700 30px Manrope')]);
       const W = 1200, H = 750, P = 58, c = document.createElement('canvas'), x = c.getContext('2d'), css = getComputedStyle(root), a1 = css.getPropertyValue('--a1').trim(), a2 = css.getPropertyValue('--a2').trim(); c.width = W; c.height = H;
       const round = (l, t, w, h, r) => { x.beginPath(); x.roundRect(l, t, w, h, r); }, cover = (i, l, t, w, h) => { const k = Math.max(w / i.naturalWidth, h / i.naturalHeight), sw = w / k, sh = h / k; x.drawImage(i, (i.naturalWidth - sw) / 2, (i.naturalHeight - sh) / 2, sw, sh, l, t, w, h); };
       x.fillStyle = '#0a0b10'; x.fillRect(0, 0, W, H); if (back) cover(back, 0, 0, W, H);
-      const many = been.clips === 1 ? '1 clip saved' : `${been.clips} clips saved`, title = been.cross ? been.given ? "A friend's crosshair" : 'My crosshair' : been.clips ? many : `${name} look`;
+      const many = been.clips === 1 ? tr('1 clip saved') : tr('{0} clips saved').replace('{0}', been.clips), title = been.cross ? been.given ? tr("A friend's crosshair") : tr('My crosshair') : been.clips ? many : tr('{0} look').replace('{0}', name);
       let g = x.createLinearGradient(0, H * 0.46, 0, H); g.addColorStop(0, 'rgba(10,11,16,0)'); g.addColorStop(0.55, 'rgba(10,11,16,0.72)'); g.addColorStop(1, 'rgba(10,11,16,0.96)'); x.fillStyle = g; x.fillRect(0, 0, W, H);
       g = x.createLinearGradient(0, 0, 0, 170); g.addColorStop(0, 'rgba(10,11,16,0.6)'); g.addColorStop(1, 'rgba(10,11,16,0)'); x.fillStyle = g; x.fillRect(0, 0, W, 170);
       g = x.createLinearGradient(0, 0, W, 0); g.addColorStop(0, a1); g.addColorStop(1, a2); x.fillStyle = g; x.fillRect(0, H - 10, W, 10);
       if (been.cross) { const o = drawn(), z = 300; x.imageSmoothingEnabled = false; x.drawImage(o, (W - z) / 2, H * 0.4 - z / 2, z, z); x.imageSmoothingEnabled = true; }
       x.fillStyle = '#fff'; x.font = '650 104px "Space Grotesk", sans-serif'; x.letterSpacing = '-5px'; x.fillText(title, P - 5, H - 116); x.letterSpacing = '0px';
-      x.font = '700 30px Manrope, sans-serif'; x.fillStyle = 'rgba(255,255,255,0.8)'; x.fillText([`${time} trying Crit`, been.cross && been.clips ? many : ''].filter(Boolean).join(', '), P, H - 62);
+      x.font = '700 30px Manrope, sans-serif'; x.fillStyle = 'rgba(255,255,255,0.8)'; x.fillText([tr('{0} trying Crit').replace('{0}', time), been.cross && been.clips ? many : ''].filter(Boolean).join(', '), P, H - 62);
       if (mark) x.drawImage(mark, P, 46, 54, 54); x.fillStyle = '#fff'; x.font = '650 38px "Space Grotesk", sans-serif'; x.fillText('Crit', P + 68, 86);
       let left = W - P;
       // The look they picked.
       const chip = (word, paint, w) => { left -= w; x.fillStyle = 'rgba(10,11,16,0.82)'; round(left, 40, w, 66, 33); x.fill(); paint(left + 33, 73); x.fillStyle = '#fff'; x.font = '700 24px Manrope, sans-serif'; x.fillText(word, left + 66, 82); left -= 14; }, wide = t => { x.font = '700 24px Manrope, sans-serif'; return x.measureText(t).width + 94; };
-      if (name !== first) chip(name + ' look', (cx, cy) => { const d = x.createLinearGradient(cx - 16, cy, cx + 16, cy); d.addColorStop(0, a1); d.addColorStop(1, a2); x.fillStyle = d; x.beginPath(); x.arc(cx, cy, 15, 0, 7); x.fill(); }, wide(name + ' look'));
+      if (name !== first) chip(tr('{0} look').replace('{0}', name), (cx, cy) => { const d = x.createLinearGradient(cx - 16, cy, cx + 16, cy); d.addColorStop(0, a1); d.addColorStop(1, a2); x.fillStyle = d; x.beginPath(); x.arc(cx, cy, 15, 0, 7); x.fill(); }, wide(tr('{0} look').replace('{0}', name)));
       pics.forEach((p, i) => { if (!p) return; const w = 214, h = 134, l = W - P - w, t = 136 + i * (h + 18), own = clips[i].own; x.save(); round(l, t, w, h, 22); x.fillStyle = '#14151d'; x.shadowColor = 'rgba(0,0,0,0.7)'; x.shadowBlur = 34; x.fill(); x.shadowColor = 'transparent'; x.clip(); cover(p, l, t, w, h); if (own) { x.imageSmoothingEnabled = false; x.drawImage(own, l + w / 2 - 19, t + h / 2 - 19, 38, 38); x.imageSmoothingEnabled = true; } x.restore(); x.lineWidth = 4; x.strokeStyle = '#fff'; round(l, t, w, h, 22); x.stroke(); });
       const out = cv.getContext('2d'); cv.width = W; cv.height = H; out.drawImage(c, 0, 0);
-      cv.setAttribute('aria-label', [`${time} trying Crit`, been.clips && `${been.clips} ${been.clips === 1 ? 'clip' : 'clips'} saved`, name !== first && `${name} look`, been.cross && (been.given ? "a friend's crosshair" : 'your crosshair')].filter(Boolean).join(', '));
+      cv.setAttribute('aria-label', [tr('{0} trying Crit').replace('{0}', time), been.clips && `${been.clips} ${been.clips === 1 ? 'clip' : 'clips'} saved`, name !== first && tr('{0} look').replace('{0}', name), been.cross && (been.given ? "a friend's crosshair" : 'your crosshair')].filter(Boolean).join(', '));
     };
     const seen = new IntersectionObserver(e => { const now = e[e.length - 1].isIntersecting; if (now && !near) draw(); near = now; }, { rootMargin: '30% 0px' });
     been.changed = () => { if (near) draw(); };
     $('[data-keep]', box).addEventListener('click', () => cv.toBlob(b => { const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'Crit - my visit.png'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); }));
   }
-  function lag() {
-    var box = $("[data-lag]"), cv = $("canvas", box), ctx = cv.getContext("2d"), num = $("[data-ping]", box), sw = $(".guard", box), go = $("[data-start]", box), bar = $(".load u", box), speed = $("[data-speed]", box), told = $("[data-told]", box);
-    var STEP = 100, N = 130, v = [], marks = [], mine = false, loading = false, held = false, since = 0, part = 0, ping = 24, rate = 0, clock = 0, last = 0, acc = 0, on = false, said = "", turn = 0, W = 0, H = 0, D = 1;
-    var guard = function () { return sw.getAttribute("aria-checked") === "true"; };
-    for (var i = 0; i < N; i++) v.push(24 + Math.random() * 3);
-    function size() { D = Math.min(window.devicePixelRatio || 1, 2); W = cv.clientWidth; H = cv.clientHeight; cv.width = W * D; cv.height = H * D; }
-    function say(t) { if (t !== said) { said = t; told.textContent = t; } }
-    function flip(yes) { sw.setAttribute("aria-checked", String(yes)); if (!yes) held = false; since = 0; }
-    function start() { loading = true; held = false; since = 0; part = 0; }
-    function step() {
-      since += STEP; clock += STEP;
-      if (loading) {
-        if (guard() && !held && since > 1500 && ping > 70) { held = true; marks.push({ at: N, t: "Lag guard" }); }
-        rate += ((held ? 46 : 480) - rate) * 0.2;
-        part += held ? 0.0055 : rate / 480 * STEP / 13000;
-        if (part >= 1) { part = 1; loading = false; held = false; since = 0; }
-      } else { rate += (0 - rate) * 0.3; if (since > 1600) part = Math.max(0, part - 0.12); }
-      var bad = loading && !held, to = bad ? 138 : 24;
-      ping += (to - ping) * (bad ? 0.07 : 0.16);
-      v.push(ping + (Math.random() - 0.5) * (ping > 70 ? 34 : 4)); v.shift();
-      marks.forEach(function (m) { m.at--; }); if (marks.length && marks[0].at < 0) marks.shift();
-      if (clock % 300 === 0) num.textContent = Math.round(v[N - 1]);
-      box.classList.toggle("bad", ping > 70);
-      bar.style.transform = "scaleX(" + part.toFixed(3) + ")";
-      speed.textContent = loading ? (held ? "Slowed to " : "") + Math.round(rate + Math.random() * 3) + " Mbps" : part ? "Done" : "Waiting";
-      say(loading ? held ? "Lag guard slowed the download, so the ping came back." : ping > 60 ? guard() ? "The download is filling the connection." : "Without Lag guard, the game waits for the download." : "A download started." : "Nothing is in the way.");
-      // By itself, when nobody touched it for a while: a download that Lag guard slows, then the same without it, then with it again.
-      if (!mine) {
-        if (turn === 0 && clock > 6000) { start(); turn = 1; }
-        else if (turn === 1 && held && since > 8000) { flip(false); turn = 2; }
-        else if (turn === 2 && since > 4600) { flip(true); turn = 3; }
-        else if (turn === 3 && !loading && since > 4000) { clock = 0; turn = 0; }
-      }
-    }
-    function x(i, off) { return (i - off) / (N - 2) * W; }
-    function y(p) { return H - 8 - clamp((p - 10) / 160) * (H - 40); }
-    function rgb(p) { var k = span(45, 100, p), a = [245, 242, 237], z = [255, 92, 108]; return "rgb(" + a.map(function (c, n) { return Math.round(c + (z[n] - c) * k); }) + ")"; }
-    function paint(off) {
-      ctx.setTransform(D, 0, 0, D, 0, 0); ctx.clearRect(0, 0, W, H);
-      var g = ctx.createLinearGradient(0, 0, W, 0), i, fill = ctx.createLinearGradient(0, 0, 0, H);
-      for (i = 0; i <= 26; i++) g.addColorStop(i / 26, rgb(v[Math.min(N - 1, Math.round(i / 26 * (N - 1)))]));
-      ctx.beginPath(); for (i = 0; i < N; i++) ctx.lineTo(x(i, off), y(v[i]));
-      ctx.lineWidth = 3.5; ctx.lineJoin = "round"; ctx.strokeStyle = g; ctx.stroke();
-      ctx.lineTo(W + 20, H); ctx.lineTo(-20, H); ctx.closePath(); ctx.globalAlpha = 0.12; ctx.fillStyle = g; ctx.fill(); ctx.globalAlpha = 1;
-      marks.forEach(function (m) {
-        var at = x(m.at, off); ctx.fillStyle = "rgba(255,255,255,0.35)"; ctx.fillRect(at - 1, 26, 2, H - 26);
-        ctx.fillStyle = "#f5f2ed"; ctx.font = "700 14px Manrope, sans-serif"; ctx.textAlign = at > W - 90 ? "right" : "center"; ctx.fillText(m.t, Math.min(at, W - 12), 16);
-      });
-    }
-    function tick(now) {
-      if (!on || document.hidden) { last = 0; return; }
-      requestAnimationFrame(tick);
-      var dt = last ? Math.min(now - last, 100) : 16; last = now; acc += dt; 
-      while (acc >= STEP) { acc -= STEP; step(); }
-      paint(acc / STEP);
-    }
-    sw.addEventListener("click", function () { mine = true; flip(!guard()); if (!moving) rest(); });
-    // The first press starts the story from its beginning: a calm line, Lag guard on.
-    go.addEventListener("click", function () { if (!mine) { mine = true; flip(true); if (loading) ping = 24; } start(); if (!moving) rest(); });
-    // Without motion each press shows how it ends.
-    function rest() {
-      var saves = guard(); held = saves; marks = loading && saves ? [{ at: 66, t: "Lag guard" }] : [];
-      for (var i = 0; i < N; i++) v[i] = 24 + (loading ? 114 * span(30, 52, i) * (saves ? 1 - span(66, 80, i) : 1) : 0) + Math.random() * 4;
-      num.textContent = Math.round(v[N - 1]); box.classList.toggle("bad", loading && !saves); bar.style.transform = "scaleX(" + (loading ? 0.4 : 0) + ")"; speed.textContent = loading ? saves ? "Slowed to 46 Mbps" : "480 Mbps" : "Waiting";
-      say(!loading ? "Nothing is in the way." : saves ? "Lag guard slowed the download, so the ping came back." : "Without Lag guard, the game waits for the download."); paint(0);
-    }
-    size(); addEventListener("resize", function () { size(); paint(0); }); if (document.fonts) document.fonts.load("700 14px Manrope").then(function () { if (!on) paint(0); });
-    if (!moving) { loading = true; rest(); return; }
-    say("Nothing is in the way.");
-    new IntersectionObserver(function (e) { var was = on; on = e[e.length - 1].isIntersecting; if (on && !was && !last) requestAnimationFrame(tick); }, { threshold: 0.15 }).observe(cv);
-    document.addEventListener("visibilitychange", function () { if (on && !document.hidden && !last) requestAnimationFrame(tick); });
-  }
   function aim() {
+    new IntersectionObserver(e => { near = e[e.length - 1].isIntersecting; }).observe($("#play-aim"));
     var box = $("#play-aim"), pad = $(".pad canvas", box), out = $(".cross", box), pens = all(".pens [aria-pressed]", box), N = 15, M = 7, cells = {}, pen = "#00e5ff", mine = false, queue = [], rest = 0, turn = 0, at = [M, M], keys = false, wipe = false;
     var shapes = [
       ["#00e5ff", function (x, y) { return (x === 0 && y > 1 && y < 6) || (y === 0 && x > 1 && x < 6); }],
@@ -524,12 +474,12 @@ document.addEventListener('DOMContentLoaded', () => {
       if (mine) { been.cross = Object.keys(cells).length ? Object.assign({}, cells) : null; worn(); tell(); }
     }
     // Whose crosshair it is, and what can be done with it.
-    var name = $("h3", box), hint = $("[data-draw]", box), own = name.textContent, how = hint.textContent;
+    var name = $("h2", box), hint = $("[data-draw]", box), own = name.textContent, how = hint.textContent;
     function tell() {
-      var a = been.given ? "A friend drew you this crosshair." : own, b = been.given ? "Change it and send it back, or paste its link in Crit." : been.cross ? "Its link works in Crit too." : how;
+      var a = been.given ? tr("A friend drew you this crosshair.") : own, b = been.given ? tr("Change it and send it back, or paste its link in Crit.") : been.cross ? tr("Its link works in Crit too.") : how;
       if (name.textContent !== a) name.textContent = a; if (hint.textContent !== b) hint.textContent = b;
       // It came from a friend: what goes out now is an answer.
-      if (been.given) all("[data-send]").forEach(function (x) { if (x.textContent === "Send it to a friend") x.textContent = "Send it back"; });
+      if (been.given) all("[data-send]").forEach(function (x) { if (x.textContent === tr("Send it to a friend")) x.textContent = tr("Send it back"); });
     }
     // One square is four: the drawing is the same on every side, as with All sides in the app.
     function set(x, y, color) {
@@ -564,20 +514,19 @@ document.addEventListener('DOMContentLoaded', () => {
     var note = null, bye = function () {};
     function gotten(friend, wait) {
       var look = all("[data-look]")[friend.look], from = scrollY;
-      bye(); mine = true; cells = friend.cells; queue = []; been.given = true; paint(); all(".slots button")[2].click();
+      bye(); mine = true; cells = friend.cells; queue = []; been.given = true; paint();
       if (look && look.getAttribute("aria-pressed") !== "true") look.click();
       var card = note = document.createElement("div"), words = document.createElement("p"), see = document.createElement("button"), shut = document.createElement("button"), seen = window.IntersectionObserver && new IntersectionObserver(function (e) { if (e[e.length - 1].isIntersecting) bye(); }, { threshold: 0.6 });
       card.className = "sent"; card.setAttribute("role", "status");
-      words.textContent = "A friend drew you this crosshair."; see.type = shut.type = "button"; see.className = "btn"; see.textContent = "See it"; shut.className = "shut"; shut.setAttribute("aria-label", "Close"); shut.textContent = "\u00d7"; card.append(drawn(), words, see, shut); $(".top").before(card);
+      words.textContent = tr("A friend drew you this crosshair."); see.type = shut.type = "button"; see.className = "btn"; see.textContent = tr("See it"); shut.className = "shut"; shut.setAttribute("aria-label", tr("Close")); shut.textContent = "\u00d7"; card.append(drawn(), words, see, shut); $(".top").before(card);
       var past = function () { if (Math.abs(scrollY - from) > innerHeight * 1.5) bye(); };
       bye = function () { bye = function () {}; removeEventListener("scroll", past); if (seen) seen.disconnect(); clearTimeout(come); card.classList.remove("on"); setTimeout(function () { card.remove(); }, 320); };
       var come = setTimeout(function () { from = scrollY; card.classList.add("on"); addEventListener("scroll", past, { passive: true }); if (seen) seen.observe(box); }, wait);
       shut.addEventListener("click", function () { bye(); });
       see.addEventListener("click", function () {
-        bye(); all(".slots button")[2].click();
-        // From the heading when all of it fits under the bar, else from the row of buttons.
-        var title = $("#play-title"), fits = box.getBoundingClientRect().bottom - title.getBoundingClientRect().top < innerHeight - 120, tries = 0;
-        (fits ? title : $(".slots")).scrollIntoView({ block: "start", behavior: moving ? "smooth" : "auto" });
+        bye();
+        var tries = 0;
+        $("#crosshair").scrollIntoView({ block: "start", behavior: moving ? "smooth" : "auto" });
         // The part may still be coming in, and what can't be seen yet can't be picked.
         (function pick_() { pad.focus({ preventScroll: true }); if (document.activeElement !== pad && ++tries < 60) requestAnimationFrame(pick_); })();
       });
@@ -586,7 +535,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (first) gotten(first, moving ? 4200 : 300);
     addEventListener("hashchange", function () { var f = given(); if (f) gotten(f, 300); });
     if (moving) setInterval(function () {
-      if (mine || document.hidden || !near || !box.classList.contains("on")) return;
+      if (mine || document.hidden || !near) return;
       if (queue.length) { var q = queue.shift(); set(q[0], q[1], q[2]); paint(); rest = 0; } else if (++rest > 26) next();
     }, 90);
   }
@@ -595,22 +544,22 @@ document.addEventListener('DOMContentLoaded', () => {
     var phone = window.matchMedia("(pointer: coarse)").matches && !/Windows/.test(navigator.userAgent);
     root.classList.toggle("away", phone);
     all(phone ? "[data-download], .top .btn" : "[data-download]").forEach(function (a) {
-      var word = $("[data-label]", a) || a, was = phone ? word === a ? "Send to PC" : "Send it to my PC" : word.textContent, help = a.closest(".hero") ? $(".hero .meta") : $(".started"), later = 0;
+      var word = $("[data-label]", a) || a, was = phone ? word === a ? tr("Send to PC") : tr("Send it to my PC") : word.textContent, help = a.closest(".hero") ? $(".hero .meta") : $(".started"), later = 0;
       if (phone) { word.textContent = was; a.classList.add("send"); a.removeAttribute("download"); a.href = "#download"; }
       a.addEventListener("click", function (e) {
         if (phone) {
           e.preventDefault();
-          var link = location.href.split("#")[0], told = function (t) { word.textContent = word === a ? "Link copied" === t ? "Copied" : was : t; clearTimeout(later); later = setTimeout(function () { word.textContent = was; }, 4000); };
+          var link = location.href.split("#")[0], told = function (t) { word.textContent = word === a ? tr("Link copied") === t ? tr("Copied") : was : t; clearTimeout(later); later = setTimeout(function () { word.textContent = was; }, 4000); };
           var copy = function () {
-            if (!navigator.clipboard) return told("Copy this page's link");
-            navigator.clipboard.writeText(link).then(function () { told("Link copied"); }, function () { told("Copy this page's link"); });
+            if (!navigator.clipboard) return told(tr("Copy this page's link"));
+            navigator.clipboard.writeText(link).then(function () { told(tr("Link copied")); }, function () { told(tr("Copy this page's link")); });
           };
           // Closing the share sheet is an answer too; only a phone that can't share gets the link copied instead.
           if (navigator.share) navigator.share({ title: "Crit", url: link }).catch(function (e) { if (e.name !== "AbortError") copy(); }); else copy();
           return;
         }
         // What Windows asks next is said right under the button that was pressed.
-        a.classList.add("gone"); word.textContent = "On its way"; help.classList.add("told"); help.textContent = "Open the file when it's here. If Windows asks, choose More info, then Run anyway.";
+        a.classList.add("gone"); word.textContent = tr("On its way"); help.classList.add("told"); help.textContent = tr("Open the file when it's here. If Windows asks, choose More info, then Run anyway.");
         clearTimeout(later); later = setTimeout(function () { a.classList.remove("gone"); word.textContent = was; }, 5000);
       });
     });

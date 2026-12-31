@@ -29,9 +29,9 @@
 
 
 /* What a search found: one list, easy to read down. */
-.prefs-cols.finding { grid-template-columns: minmax(0, 760px); justify-content: center; gap: 10px; }
-.finding .prefs-group { display: none; }
-.finding .prefs-list { padding-block: 4px; } .finding .prefs-feature { padding-block: 26px; }
+.prefs-cols.seeking { grid-template-columns: minmax(0, 760px); justify-content: center; gap: 10px; }
+.seeking .prefs-group { display: none; }
+.seeking .prefs-list { padding-block: 4px; } .seeking .prefs-feature { padding-block: 26px; }
 .prefs-none { display: none; flex-direction: column; align-items: center; gap: 6px; padding: 90px 20px; color: var(--text-2); }
 .prefs-none .ic { width: 30px; height: 30px; margin-bottom: 8px; color: var(--text-3); }
 .prefs-none b { font: 650 19px/1.2 var(--display); color: var(--text); }
@@ -121,3 +121,5 @@
 .bar-act { display: flex; align-items: center; gap: 8px; min-height: 40px; } .bar-act b { margin-inline-end: auto; font-size: 15px; }
 .bar-act .btn, .bar-add .btn { height: 38px; padding-inline: 14px; font-size: 13.5px; } .bar-add { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; } .bar-add .btn .ic { width: 16px; height: 16px; } .bar-add .btn .ic:first-child { opacity: 0.55; margin-inline-end: -3px; }
 [dir="rtl"] .bar-act .flip .ic { transform: scaleX(-1); }
+
+.prefs-less { grid-column: 1 / -1; display: flex; align-items: center; gap: 16px; padding: 4px 6px; color: var(--text-2); }

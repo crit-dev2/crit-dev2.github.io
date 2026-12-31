@@ -1,0 +1,2175 @@
+That didn't work. Try again?	لم تنجح. نجرّب مرة ثانية؟
+That came back weird. Try again?	وصل رد غريب. نجرّب مرة ثانية؟
+played in {0} [[0|game|games]] over {1} [[1|day|days]]	لُعبت في [[0|لعبة واحدة|لعبتين|{0} ألعاب|{0} لعبة]] خلال [[1|يوم واحد|يومين|{1} أيام|{1} يومًا]]
+New pick, so the old video stopped.	اختيار جديد، فتوقف الفيديو القديم.
+Copied	تم النسخ
+Ready to paste in a chat. Also saved in {0}.	جاهزة للصق في أي محادثة، ومحفوظة أيضًا في {0}.
+Video saved	تم حفظ الفيديو
+Couldn't make the picture.	تعذّر إنشاء الصورة.
+Picture saved	تم حفظ الصورة
+Here's the picture	هذه هي الصورة
+Show it off	للأصدقاء
+Copy it into a chat, or save it for later.	انسخها إلى محادثة، أو احفظها لوقت آخر.
+Send as	الإرسال على شكل
+Video	فيديو
+Picture	صورة
+Making the video	يجري إعداد الفيديو
+Copy video	نسخ الفيديو
+Copy picture	نسخ الصورة
+Stop	إيقاف
+Save video	حفظ الفيديو
+Save picture	حفظ الصورة
+Close	إغلاق
+Turn the sound off	إيقاف الصوت
+Turn the sound on	تشغيل الصوت
+Which 8 seconds	أي 8 ثوانٍ
+{0} FPS	{0} FPS
+Without	بدون Boost
+With Boost	مع Boost
+Average FPS	متوسط FPS
+1% low	أدنى 1%
+Hitches	التقطيعات
+Give or take {0}%.	بهامش {0}% تقريبًا.
+Home	الرئيسية
+All games	كل الألعاب
+Favorites	المفضلة
+Play Later	العب لاحقًا
+Clips	المقاطع
+Close game	إغلاق اللعبة
+Close it? Press again	إغلاقها؟ اضغط مرة أخرى
+Force close	فرض الإغلاق
+Not saved is lost. Press again	ما لم يُحفظ سيضيع. اضغط مرة أخرى
+Favorite	مفضلة
+First on Home	الأولى في الرئيسية
+Boost for this game	Boost لهذه اللعبة
+Open its page in the window	فتح صفحتها في النافذة
+Volume	مستوى الصوت
+Menu sounds · {0}%	أصوات القائمة · {0}%
+Boost in games	Boost في الألعاب
+Stats overlay in games	لوحة الأداء أثناء اللعب
+Controller vibration	اهتزاز يد التحكم
+Back to the window	العودة إلى النافذة
+Sleep	سكون
+Restart	إعادة التشغيل
+Restart? Press again	إعادة التشغيل؟ اضغط مرة أخرى
+Shut down	إيقاف التشغيل
+Shut down? Press again	إيقاف التشغيل؟ اضغط مرة أخرى
+Last played {0}	آخر لعب {0}
+Not played yet	لم تُلعب بعد
+{0} played	لُعبت {0}
+Console mode	وضع الكونسول
+Sections	الأقسام
+Back	رجوع
+Next	التالي
+Select	تحديد
+Delete	حذف
+Space	مسافة
+Watch	مشاهدة
+Sound and power	الصوت والطاقة
+Play	لعب
+Game options	خيارات اللعبة
+Open	فتح
+Clips and stats	المقاطع والإحصائيات
+Search	بحث
+Window	النافذة
+Starting {0}	جارٍ تشغيل {0}
+Playing now	تلعبها الآن
+You played {0}	لعبت {0}
+Not open yet	لم تُفتح بعد
+{0} [[0|game|games]]	[[0|لعبة واحدة|لعبتان|{0} ألعاب|{0} لعبة]]
+No games yet	لا توجد ألعاب بعد
+Games	الألعاب
+{0}% slower than usual	أبطأ من المعتاد بنسبة {0}%
+{0}% faster than usual	أسرع من المعتاد بنسبة {0}%
+As fast as usual	بسرعتها المعتادة
+Last time, {0}	آخر مرة، {0}
+How it ran	كيف كان أداؤها
+Time played	وقت اللعب
+{0} this week	{0} هذا الأسبوع
+Not this week	لا شيء هذا الأسبوع
+Pause	إيقاف مؤقت
+Others	أخرى
+Controller battery: empty	بطارية يد التحكم: فارغة
+Controller battery: low	بطارية يد التحكم: ضعيفة
+Controller battery: half full	بطارية يد التحكم: نصف ممتلئة
+Controller battery: full	بطارية يد التحكم: ممتلئة
+Find a game	ابحث عن لعبة
+No game by that name	لا توجد لعبة بهذا الاسم
+That file isn't a picture Crit can show.	هذا الملف ليس صورة يستطيع Crit عرضها.
+Game Mode	وضع اللعبة
+Windows puts the game first and leaves updates for later.	اللعبة أولًا عند ويندوز، والتحديثات لاحقًا.
+Faster windowed games	ألعاب أسرع في وضع النافذة
+Less delay in borderless and windowed games.	تأخير أقل في الألعاب داخل نافذة أو بلا إطار.
+No Windows background recording	بدون تسجيل ويندوز في الخلفية
+Windows stops recording every game. Clips here still work.	يتوقف ويندوز عن تسجيل كل لعبة. المقاطع هنا تبقى تعمل.
+Steady mouse aim	تصويب ثابت بالماوس
+No mouse acceleration. Same move, same turn, every time.	بلا تسارع للماوس. نفس الحركة، نفس الدوران، كل مرة.
+No Sticky Keys pop-up	بدون نافذة «ثبات المفاتيح»
+Mash Shift all you like, no pop-up. Turn on all skips this one.	اضغط Shift كما تحب، بلا نوافذ مزعجة. زر «تشغيل الكل» يتخطى هذا الخيار.
+Faster menus	قوائم أسرع
+Windows menus open right away.	قوائم ويندوز تفتح فورًا.
+No window animations	بدون حركات النوافذ
+Windows open and minimize instantly.	تُفتح النوافذ وتُصغّر فورًا.
+Close frozen apps sooner	إغلاق التطبيقات المتجمدة أسرع
+Windows gives a frozen app 2 seconds, not 5.	التطبيق المتجمد له ثانيتان بدل 5.
+No suggestions or ads	بدون اقتراحات أو إعلانات
+No tips, app suggestions or promoted apps in Start, Settings and the lock screen.	بدون نصائح أو اقتراحات أو تطبيقات مروّجة في قائمة ابدأ والإعدادات وشاشة القفل.
+No web results in Start	بدون نتائج الويب في قائمة ابدأ
+Start only searches this PC.	قائمة ابدأ تبحث في هذا الجهاز فقط.
+No error reports or feedback prompts	بدون تقارير أخطاء أو طلبات رأي
+Windows stops sending crash reports and asking for feedback.	يتوقف ويندوز عن إرسال تقارير الأعطال وطلب رأيك.
+Less data for ads	بيانات أقل للإعلانات
+Turns off the advertising ID and tailored experiences.	يوقف معرّف الإعلانات والتجارب المخصصة.
+You	أنت
+Everyone on this PC	كل من يستخدم هذا الجهاز
+Clips only work in a game. Start one, then press the clip key.	المقاطع تعمل داخل الألعاب فقط. شغّل لعبة ثم اضغط زر المقطع.
+Closing Crit	جارٍ إغلاق Crit
+Copying files	جارٍ نسخ الملفات
+Adding to the Start menu	جارٍ الإضافة إلى قائمة ابدأ
+Done	تم
+Everything	الكل
+Game	اللعبة
+Game and mic	اللعبة والمايك
+Other apps	التطبيقات الأخرى
+Mic	المايك
+That clip is gone.	هذا المقطع لم يعد موجودًا.
+It stopped in the graphics driver	توقفت في تعريف كرت الشاشة
+Update the graphics driver and restart. Overclocked graphics card? Try it at normal speed.	حدّث تعريف كرت الشاشة وأعد تشغيل الجهاز. الكرت مكسور السرعة؟ جرّبه بسرعته العادية.
+Main screen	الشاشة الرئيسية
+Ready, but it could be faster	جاهز، ويمكن أن يكون أسرع
+Memory (RAM) runs at {0} MT/s, but it can do {1}.	الذاكرة (الرام) تعمل بسرعة {0} MT/s، وتقدر على {1}.
+Start a game first, then test it here.	شغّل لعبة أولًا، ثم اختبرها من هنا.
+Memory (RAM) runs at {0} MT/s, but it can do {1}	الذاكرة (الرام) تعمل بسرعة {0} MT/s، وتقدر على {1}
+One setting is off. Restart, press Delete or F2 as the PC starts, find XMP, EXPO or DOCP, switch it on, then save and exit.	هناك إعداد واحد متوقف. أعد التشغيل واضغط Delete أو F2 عند البداية، وابحث عن XMP أو EXPO أو DOCP وشغّله، ثم احفظ واخرج.
+The screen runs at {0} Hz but can do {1} Hz	الشاشة تعمل بتردد {0} Hz وتقدر على {1} Hz
+Games can't show more frames than the screen does.	لا تعرض الألعاب إطارات أكثر مما تعرضه الشاشة.
+Set to {0} Hz	ضبط على {0} Hz
+Open apps hold {0} of the graphics card's memory	تطبيقات مفتوحة تشغل {0} من ذاكرة كرت الشاشة
+That's {0}. The card has {1}, and games stutter when it's full. Boost can close them for a game and open them again after.	وهي {0}. في الكرت {1}، والألعاب تتقطع عندما يمتلئ. يمكن أن يغلقها Boost أثناء اللعب ثم يفتحها من جديد.
+{0} and {1}	{0} و{1}
+Let Boost close them	دع Boost يغلقها
+Background apps slow games down. Boost can close them for a game.	تطبيقات الخلفية تبطئ الألعاب. Boost يغلقها وقت اللعب.
+Boost	Boost
+Windows records every game in the background	ويندوز يسجل كل لعبة في الخلفية
+It keeps the graphics card busy for nothing. Clips here do the same job, so that one can go.	يشغل كرت الشاشة بلا فائدة. المقاطع هنا تقوم بالمهمة نفسها، فلا حاجة إليه.
+Turn it off	إيقاف
+Games are on fast drives	الألعاب على أقراص سريعة
+Full power in games, thanks to Boost	أقصى أداء في الألعاب بفضل Boost
+Game Mode is on	وضع اللعبة مشغّل
+That file is gone.	هذا الملف لم يعد موجودًا.
+Windows runs at full power	ويندوز يعمل بأقصى طاقة
+Back to “{0}” when {1} closes.	يعود إلى «{0}» عند إغلاق {1}.
+Boost closed {0}	أغلق Boost‏ {0}
+Opened again when {0} closes.	يُفتح من جديد عند إغلاق {0}.
+{0} doesn't start with Windows	لا يبدأ {0} مع ويندوز
+It still opens by hand.	لا يزال يُفتح يدويًا.
+Temporary files	ملفات مؤقتة
+App leftovers, over a day old.	بقايا تطبيقات، عمرها أكثر من يوم.
+DirectX graphics cache	ذاكرة DirectX المؤقتة للرسوم
+Games just make it again.	الألعاب تنشئها من جديد.
+NVIDIA graphics cache	ذاكرة NVIDIA المؤقتة للرسوم
+Old crash reports	تقارير أعطال قديمة
+From app crashes, over a week old.	من أعطال التطبيقات، عمرها أكثر من أسبوع.
+Rarely went below	نادرًا ما نزلت عن
+Hottest	أعلى حرارة
+Hottest the graphics card got	أعلى حرارة لكرت الشاشة
+Show the Crit bar	إظهار شريط Crit
+Start here	البداية هنا
+The last game is one press away. Free games and news are right below it.	آخر لعبة على بعد ضغطة. وتحتها الألعاب المجانية والأخبار.
+Every game, one place	كل الألعاب في مكان واحد
+Games from every store on this PC show up by themselves. Right-click one for more.	ألعاب كل المتاجر على هذا الجهاز تظهر وحدها. وبالزر الأيمن خيارات أكثر.
+Great moments, saved	أجمل اللحظات محفوظة
+One key in a game saves what just happened. It lands here, ready to cut and share.	زر واحد أثناء اللعب يحفظ ما حدث للتو. ويصل إلى هنا جاهزًا للقص والمشاركة.
+Everything for playing	كل ما يلزم للعب
+Boost, the FPS overlay, the crosshair and help with lag are all in here.	Boost ولوحة FPS وعلامة التصويب والمساعدة مع اللاق، كلها هنا.
+Can't find something?	شيء ضائع؟
+Type what it's for, like FPS or lag. Ctrl+K opens this from anywhere.	تكفي كتابة الغرض، مثل FPS أو لاق. و Ctrl+K يفتح هذا من أي مكان.
+Lost? Press this	ضائع؟ اضغط هنا
+It lists what Crit can do, by what it's for. The tour is in there too.	قائمة بما يفعله Crit حسب الغرض. والجولة هنا أيضًا.
+Simple or Full?	بسيط أم كامل؟
+Simple keeps to games and clips. Full adds stats, news, every tool and setting. Preferences can switch it any time.	الوضع البسيط يكتفي بالألعاب والمقاطع. والكامل يضيف الإحصائيات والأخبار وكل الأدوات والإعدادات. ويمكن التبديل بينهما في التفضيلات في أي وقت.
+Simple	بسيط
+Full	كامل
+What do you want to do?	ماذا تريد أن تفعل؟
+Show me around	جولة سريعة
+In a game	أثناء اللعبة
+Around Crit	حول Crit
+Full puts every tool in the menu.	الوضع الكامل يضع كل الأدوات في القائمة.
+Switch to Full	التبديل إلى الكامل
+Skip	تخطٍّ
+Normal	عادي
+Lock in	تركيز
+Talk	محادثة
+{0} volume	مستوى صوت {0}
+Muted	مكتوم
+Unmute	إلغاء الكتم
+Mute	كتم
+Sound	الصوت
+Kept for {0}	محفوظ للعبة {0}
+No game running	لا توجد لعبة تعمل
+Every app back to how it was before this game	كل تطبيق يعود كما كان قبل هذه اللعبة
+Put back	إرجاع
+Quick modes	أوضاع سريعة
+Nothing is playing sound right now.	لا يوجد شيء يصدر صوتًا الآن.
+Stats	الإحصائيات
+Crosshair	علامة التصويب
+Screenshot	لقطة شاشة
+Save clip	حفظ مقطع
+Clips only work in a game	المقاطع تعمل داخل الألعاب فقط
+Open another window	فتح نافذة أخرى
+Game page	صفحة اللعبة
+Remove from Favorites	إزالة من المفضلة
+Add to Favorites	إضافة إلى المفضلة
+Remove from Play Later	إزالة من «العب لاحقًا»
+Add to Play Later	إضافة إلى «العب لاحقًا»
+Lists…	القوائم…
+Select several	تحديد عدة ألعاب
+Unpin from Launchpad	إزالة من الرئيسية
+Pin to Launchpad	إضافة إلى الرئيسية
+Rename	إعادة التسمية
+Change pictures	تغيير الصور
+Open install folder	فتح مجلد اللعبة
+Open in {0}	فتح في {0}
+Show in Games	إظهار في الألعاب
+Hide	إخفاء
+Uninstall…	إزالة التثبيت…
+Remove from Crit	إزالة من Crit
+Remove {0}?	إزالة {0}؟
+The game stays on the PC, and its playtime stays in Stats.	تبقى اللعبة على الجهاز، ويبقى وقت لعبها في الإحصائيات.
+Remove	إزالة
+Steam asks one more time.	Steam يسأل مرة أخيرة.
+Epic Games opens. Uninstall it there.	يفتح Epic Games، وإزالة التثبيت من هناك.
+Ubisoft Connect asks one more time.	Ubisoft Connect يسأل مرة أخيرة.
+This takes a moment.	يستغرق هذا لحظات.
+Its own uninstaller opens and asks one more time.	يفتح برنامج إزالتها الخاص ويسأل مرة أخيرة.
+Uninstall {0}?	إزالة تثبيت {0}؟
+Takes the game off this PC and frees {0}. Playtime stays in Stats. {1}	يزيل اللعبة من هذا الجهاز ويوفر {0}. وقت اللعب يبقى في الإحصائيات. {1}
+Takes the game off this PC. Playtime stays in Stats. {0}	يزيل اللعبة من هذا الجهاز. وقت اللعب يبقى في الإحصائيات. {0}
+Uninstall	إزالة التثبيت
+Use a crosshair in {0}?	استخدام علامة التصويب في {0}؟
+{0} uses {1}. Anti-cheat can see anything drawn over the game, and some games don't allow crosshair overlays in their rules. Crit only draws a shape and never reads or changes the game, but a ban is decided by the game's makers, not by Crit. Turn it on only if you accept that risk. You can turn it off again here at any time.	تستخدم {0} برنامج مكافحة الغش {1}، وهو يستطيع رؤية أي شيء يُرسم فوق اللعبة. وبعض الألعاب تمنع علامات التصويب الخارجية في قوانينها. Crit يرسم شكلًا فقط ولا يقرأ اللعبة أو يغيّرها أبدًا، لكن قرار الحظر بيد صانعي اللعبة لا بيد Crit. شغّلها فقط إذا كنت تقبل هذا الخطر. يمكنك إيقافها من هنا في أي وقت.
+Got it, turn it on	تمام، شغّلها
+Only shows here. The store keeps its own name.	يظهر هنا فقط. المتجر يحتفظ باسمه.
+Use the store's name	استخدام اسم المتجر
+Cancel	إلغاء
+Save	حفظ
+Cover	الغلاف
+Tall picture on cards	الصورة الطولية على البطاقات
+Background	الخلفية
+Wide picture behind the game page	الصورة العريضة خلف صفحة اللعبة
+Logo	الشعار
+The game's name, drawn on the background	اسم اللعبة مرسومًا فوق الخلفية
+Pictures	الصور
+Find the real cover, or pick any picture.	ابحث عن الغلاف الحقيقي، أو اختر أي صورة.
+Choose…	اختيار…
+Use the store's	استخدام صورة المتجر
+Game name	اسم اللعبة
+Find covers	البحث عن أغلفة
+No store knows that one. Try a shorter name.	لا متجر يعرف هذا الاسم. جرّب اسمًا أقصر.
+Use the cover of {0} from {1}	استخدام غلاف {0} من {1}
+This is the start of the post.	هذه بداية المنشور.
+Read more	قراءة المزيد
+Played {0}	لعب {0}
+Has this game	يملك هذه اللعبة
+Hasn't played it on this PC	لم يلعبها على هذا الجهاز
+Signed in	مسجّل الدخول
+Steam will ask for its password	سيطلب Steam كلمة المرور
+Switch and play	تبديل ولعب
+Play {0} as…	لعب {0} بحساب…
+Picking another account restarts Steam, then starts the game.	اختيار حساب آخر يعيد تشغيل Steam ثم يشغّل اللعبة.
+Other accounts on this PC ({0})	حسابات أخرى على هذا الجهاز ({0})
+Remember for this game	تذكّر هذا الاختيار لهذه اللعبة
+Change it on the game's page.	غيّره من صفحة اللعبة.
+1 game here	لعبة واحدة هنا
+{0} games here	[[0|لعبة واحدة|لعبتان|{0} ألعاب|{0} لعبة]] هنا
+used {0}	استُخدم {0}
+Signs in next	سيُسجَّل دخوله في المرة القادمة
+Steam will ask for its password.	سيطلب Steam كلمة المرور.
+Switching…	جارٍ التبديل…
+Switch	تبديل
+Couldn't read the accounts	تعذّرت قراءة الحسابات
+Try again	حاول مرة أخرى
+No Steam accounts yet	لا توجد حسابات Steam بعد
+Steam isn't installed	Steam غير مثبّت
+Sign in to Steam once with each account and keep Remember me on.	سجّل الدخول إلى Steam مرة واحدة بكل حساب، وأبقِ خيار «تذكرني» مفعّلًا.
+Install Steam to switch accounts here.	ثبّت Steam لتبدّل بين الحسابات من هنا.
+Switching restarts Steam. Passwords stay with Steam, Crit never sees them.	التبديل يعيد تشغيل Steam. كلمات المرور تبقى عند Steam، وCrit لا يراها أبدًا.
+Other games	ألعاب أخرى
+Press Play in its launcher again to open another window.	اضغط Play مرة أخرى في مشغّل اللعبة لفتح نافذة أخرى.
+Open another	فتح نافذة أخرى
+Switch between up to five accounts in Roblox's own menu.	بدّل بين خمسة حسابات كحد أقصى من قائمة Roblox نفسها.
+Open Roblox	فتح Roblox
+Sign out and back in inside Epic.	سجّل الخروج ثم الدخول من داخل Epic.
+Open Epic Games	فتح Epic Games
+Open Crit	فتح Crit
+Buttons on the bar	أزرار الشريط
+Move it back	تقديمه
+Move it on	تأخيره
+Take it off	إزالته
+No buttons on it. Add some below.	لا أزرار عليه. أضف بعضها من الأسفل.
+Press a button on the bar to move it or take it off.	اضغط زرًا على الشريط لنقله أو إزالته.
+Six fit. Take one off to add another.	يتسع لستة أزرار. أزل واحدًا لإضافة غيره.
+Put it back: {0}	إرجاع: {0}
+Put it back	إرجاع
+Nothing is changed	لم يتغير شيء
+Windows is just as it was. What Boost, Tune-up or a game's colors change shows up here.	ويندوز كما كان تمامًا. ما يغيّره Boost أو تحسين ويندوز أو ألوان لعبة يظهر هنا.
+One thing is different from before Crit.	شيء واحد يختلف عمّا كان قبل Crit.
+{0} things are different from before Crit.	أشياء تختلف عمّا كانت قبل Crit:‏ {0}
+Put everything back	إرجاع كل شيء
+While the game runs	أثناء تشغيل اللعبة
+Until it's put back	حتى يُعاد كما كان
+Delete this clip?	حذف هذا المقطع؟
+Delete this screenshot?	حذف لقطة الشاشة هذه؟
+Delete {0} files?	حذف [[0|ملف واحد|ملفين|{0} ملفات|{0} ملفًا]]؟
+It goes to the Recycle Bin, just in case.	يذهب إلى سلة المحذوفات، احتياطًا.
+They go to the Recycle Bin, just in case.	تذهب إلى سلة المحذوفات، احتياطًا.
+Couldn't read the clips	تعذّرت قراءة المقاطع
+{0} free	{0} متاحة
+Clips {0}, screenshots {1}	المقاطع {0}، لقطات الشاشة {1}
+{0} used	{0} مستخدمة
+{0} [[0|clip|clips]]	[[0|مقطع واحد|مقطعان|{0} مقاطع|{0} مقطعًا]]
+{0} [[0|screenshot|screenshots]]	[[0|لقطة واحدة|لقطتان|{0} لقطات|{0} لقطة]]
+Recording is off	التسجيل متوقف
+Recording	جارٍ التسجيل
+Couldn't check the recorder	تعذّر فحص المسجّل
+Ready to record	جاهز للتسجيل
+Save moments after they happen	احفظ اللحظات بعد حدوثها
+{0} saves the last {1}	{0} يحفظ آخر {1}
+Starts with the game. {0} saves a clip	يبدأ مع اللعبة. {0} يحفظ مقطعًا
+Turn on	تشغيل
+Recording settings	إعدادات التسجيل
+Take a screenshot	التقاط صورة للشاشة
+Open the folder	فتح المجلد
+A clip holds the last	يحفظ المقطع آخر
+{0} s	{0} ث
+{0} min	{0} د
+Sits on the disk while the game runs, gone when it closes.	يبقى على القرص أثناء اللعبة، ويختفي عند إغلاقها.
+Up to {0} on the disk while the game runs, gone when it closes.	حتى {0} على القرص أثناء اللعبة، وتختفي عند إغلاقها.
+Record in games	التسجيل في الألعاب
+Smoothness	السلاسة
+Record the mic	تسجيل المايك
+Saved on its own, so a clip can still go without it.	يُحفظ وحده، فيمكن مشاركة المقطع من دونه لاحقًا.
+Quality	الجودة
+Standard	قياسية
+High	عالية
+Sound when a clip is saved	صوت عند حفظ مقطع
+Game, voice chat and mic are saved apart. Open a clip and pick what stays.	صوت اللعبة والمحادثة والمايك محفوظة كلٌّ على حدة. افتح مقطعًا واختر ما يبقى.
+Something crazy happens. Save it after.	حدث شيء مجنون؟ احفظه بعدها.
+Just play. When something's worth keeping, press:	العب كالعادة. وعندما يستحق شيء أن يُحفظ، اضغط:
+Saves the last {0}, right here.	يحفظ آخر {0} هنا.
+Something good happened? Press a key after, and it's saved. No account, no watermark, and nothing leaves this PC.	حدث شيء رائع؟ اضغط زرًا بعدها ويُحفظ. بلا حساب، بلا علامة مائية، ولا شيء يغادر هذا الجهاز.
+Turn on recording	تشغيل التسجيل
+Newest clip	أحدث مقطع
+Newest screenshot	أحدث لقطة
+View	عرض
+Share	مشاركة
+Screenshots	لقطات الشاشة
+Show	إظهار
+Find by name or game	ابحث بالاسم أو اللعبة
+Clear	مسح
+Newest	الأحدث
+Longest	الأطول
+Largest	الأكبر حجمًا
+Sort	ترتيب
+No favorites yet	لا توجد مفضلات بعد
+Press the heart on a clip or screenshot to keep it here.	اضغط القلب على أي مقطع أو لقطة لتحتفظ بها هنا.
+No screenshots yet	لا توجد لقطات بعد
+Take one in a game and it shows up here.	التقط صورة داخل لعبة وستظهر هنا.
+No clips yet	لا توجد مقاطع بعد
+Save one in a game and it shows up here.	احفظ مقطعًا داخل لعبة وسيظهر هنا.
+Nothing matches	لا توجد نتائج مطابقة
+Try another word, or look at everything.	جرّب كلمة أخرى، أو اعرض كل شيء.
+Show everything	عرض الكل
+Clip	مقطع
+Show in folder	إظهار في المجلد
+Selected	المحدد
+Done (Esc)	تم (Esc)
+Pick clips and screenshots	اختيار مقاطع ولقطات
+{0} selected · {1}	{0} محدد · {1}
+Select all	تحديد الكل
+Remove from favorites	إزالة من المفضلة
+Making your copy	جارٍ تجهيز نسختك
+Ready to share	جاهزة للمشاركة
+Copy file	نسخ الملف
+Couldn't make the copy	تعذّر إنشاء النسخة
+Add to favorites	إضافة إلى المفضلة
+Copy the file, to paste it in a chat	انسخ الملف لتلصقه في محادثة
+Desktop	سطح المكتب
+Today	اليوم
+Yesterday	أمس
+Jungle	غابة
+Desert	صحراء
+Snow	ثلج
+Night	ليل
+Classic	كلاسيكية
+Pinpoint	نقطة دقيقة
+Tight	متقاربة
+Sniper	قناص
+Halo	هالة
+Frame	إطار
+Arrow	سهم
+Neon	نيون
+Off in {0}: it has {1}. Turn it on below.	متوقفة في {0}: فيها {1}. شغّلها بالأسفل.
+It's on the screen now. Covered by the game? Set the game to borderless or windowed.	هي على الشاشة الآن. اللعبة تغطيها؟ اجعل اللعبة بلا إطار أو داخل نافذة.
+Can't see it in a game? Press Show now, or set the game to borderless or windowed.	لا تراها في اللعبة؟ اضغط «إظهار الآن»، أو اجعل اللعبة تعمل بلا إطار أو داخل نافذة.
+Hide it	إخفاؤها
+Show now	إظهار الآن
+Its real size in a game	حجمها الحقيقي في اللعبة
+Real size	الحجم الحقيقي
+On in games	تعمل في الألعاب
+Show it in games	إظهارها في الألعاب
+In every game without anti-cheat.	في كل لعبة بدون مكافحة غش.
+Show the crosshair in games	إظهار علامة التصويب في الألعاب
+Shape	الشكل
+Remove the background	إزالة الخلفية
+Works best when it's one plain color.	تكون النتيجة أفضل حين تكون الخلفية بلون واحد.
+How much	المقدار
+Another picture	صورة أخرى
+Pencil color	لون القلم
+Color	اللون
+Size	الحجم
+Length	الطول
+Height	الارتفاع
+Thickness	السُمك
+Gap	الفراغ
+Center dot	نقطة في الوسط
+Rotate	تدوير
+Glow	توهج
+Strength	القوة
+Outline	حدود خارجية
+Easy to see on anything.	واضحة فوق أي شيء.
+Width	العرض
+Rounded ends	أطراف مستديرة
+Position	الموضع
+For games that don't aim at the exact middle.	للألعاب التي لا تصوّب إلى الوسط تمامًا.
+Left, right	يسار، يمين
+Up, down	أعلى، أسفل
+Color {0}	اللون {0}
+Any color	أي لون
+Drawing grid. Arrow keys move, Space draws, Delete erases.	شبكة رسم. الأسهم للتحرك، وSpace للرسم، وDelete للمسح.
+Drawing tools	أدوات الرسم
+Draw	رسم
+Erase	ممحاة
+No mirror	بدون انعكاس
+Left and right	يمين ويسار
+All sides	كل الجهات
+Undo (Ctrl+Z)	تراجع (Ctrl+Z)
+Undo	تراجع
+A picture is too big for a code. Send the picture itself, and a friend can use it the same way.	الصورة أكبر من أن تدخل في رمز. أرسل الصورة نفسها ليستخدمها صديقك بالطريقة نفسها.
+Code copied. A friend can paste it right here.	نُسخ الرمز. يمكن لأي صديق لصقه هنا.
+Windows blocked the copy. Try again.	منع ويندوز النسخ. جرّب مرة أخرى.
+New crosshair, done	علامة تصويب جديدة، تم
+The old one is saved next to it.	القديمة محفوظة بجانبها.
+That code is a look. Paste it in Customize, under Share.	هذا رمز مظهر. الصقه في تخصيص، تحت مشاركة.
+No crosshair in there. Copy the whole code or link and try again.	لا توجد علامة تصويب هنا. انسخ الرمز أو الرابط كاملًا وجرّب مرة أخرى.
+Copy code	نسخ الرمز
+Paste a code or a link	الصق رمزًا أو رابطًا
+Code or link	رمز أو رابط
+Use	استخدام
+From a friend	من صديق
+Your crosshair	علامتك
+Remove this crosshair	إزالة هذه العلامة
+Crosshair deleted	حُذفت علامة التصويب
+{0} is the most. Delete one first.	الحد الأقصى {0}. احذف واحدًا أولًا.
+Saved	المحفوظة
+Save this one	حفظ هذه
+Off in games with anti-cheat	متوقفة في الألعاب التي فيها مكافحة غش
+Some don't allow overlays. Read the warning, then turn it on per game.	بعضها يمنع ما يظهر فوق اللعبة. اقرأ التحذير ثم شغّلها لكل لعبة على حدة.
+No game here has anti-cheat that Crit knows of.	لا توجد هنا لعبة فيها مكافحة غش يعرفها Crit.
+On anyway. Press to turn off.	تعمل رغم ذلك. اضغط للإيقاف.
+Off. Press to turn on.	متوقفة. اضغط للتشغيل.
+On	تشغيل
+Off	إيقاف
+Discover	اكتشف
+Checked {0}	آخر تحقق {0}
+Checking…	جارٍ التحقق…
+Check again	تحقق مرة أخرى
+Couldn't reach the news	تعذّر الوصول إلى الأخبار
+Couldn't load the free games.	تعذّر تحميل الألعاب المجانية.
+Game news	أخبار الألعاب
+Couldn't load the news.	تعذّر تحميل الأخبار.
+No news lately	لا أخبار مؤخرًا
+Quiet lately. No posts in the last two months.	هدوء هذه الأيام. لا منشورات في آخر شهرين.
+News from Steam games shows up here.	أخبار ألعاب Steam تظهر هنا.
+Already got it: {0}	موجودة أصلًا: {0}
+Already got {0}, in another edition	{0} موجودة أصلًا، بإصدار آخر
+Free now	مجانية الآن
+Free games	ألعاب مجانية
+From the Epic Games Store	من متجر Epic Games
+Free to keep	مجانية وتبقى لك
+Already yours. It's in Games.	موجودة أصلًا، ضمن الألعاب.
+Ends in {0}	ينتهي العرض بعد {0}
+See it in the store	عرضها في المتجر
+Get it	احصل عليها
+No free games right now.	لا ألعاب مجانية الآن.
+Already yours	موجودة أصلًا
+Free in {0}	مجانية بعد {0}
+Opens in your browser	يُفتح في متصفحك
+Also free	مجانية أيضًا
+Coming up	قريبًا
+This game isn't here anymore	هذه اللعبة لم تعد هنا
+Maybe it was uninstalled or moved.	ربما أُزيل تثبيتها أو نُقلت.
+Back to Games	العودة إلى الألعاب
+Playing for {0}	تلعب منذ {0}
+Hidden	مخفية
+Another window	نافذة أخرى
+Add to a list	إضافة إلى قائمة
+Pick this game's official pictures	اختر صور هذه اللعبة الرسمية
+Find its cover	البحث عن غلافها
+More	المزيد
+Steam is downloading it.	Steam ينزّلها الآن.
+See in Steam	عرض في Steam
+It's paused. Resume it in Steam.	متوقف مؤقتًا. استأنفه من Steam.
+Resume in Steam	استئناف في Steam
+Steam waits for Play. Start it now and skip the wait later.	Steam ينتظر زر «لعب». ابدأ التحديث الآن بدل الانتظار لاحقًا.
+Start in Steam	بدء في Steam
+No playtime yet	لا يوجد وقت لعب بعد
+Counts as long as Crit is running, however the game starts.	يُحسب ما دام Crit يعمل، مهما كانت طريقة تشغيل اللعبة.
+Counted by {0}	بحساب {0}
+Counted by Crit	بحساب Crit
+Last 7 days	آخر 7 أيام
+None	لا شيء
+Sessions	الجلسات
+Since {0}	منذ {0}
+The week before	الأسبوع السابق
+{0} weeks ago	قبل [[0|أسبوع|أسبوعين|{0} أسابيع|{0} أسبوعًا]]
+12 weeks ago	قبل 12 أسبوعًا
+This week	هذا الأسبوع
+{0}: {1} FPS, rarely below {2}	{0}: {1} FPS، نادرًا تحت {2}
+Check for stutter	افحص التقطيع
+ and 	 و
+{0} [[0|switch|switches]]	[[0|خيار واحد|خياران|{0} خيارات|{0} خيارًا]]
+{0} is on now	{0} يعمل الآن
+{0} is off now	{0} متوقف الآن
+From Tune-up. Easy to switch back there.	من «تحسين ويندوز». سهل الرجوع عنه من هناك.
+Plugged in now	موصول بالكهرباء الآن
+On battery, Windows slows the PC down to save power.	على البطارية، يبطئ ويندوز الجهاز لتوفير الطاقة.
+Memory (RAM) got faster: {0} to {1} MT/s	أصبحت الذاكرة (الرام) أسرع: من {0} إلى {1} MT/s
+Games that wait for the processor gain the most from it.	أكثر ما يستفيد منها الألعاب التي تنتظر المعالج.
+The graphics card runs cooler: {0}°C to {1}°C	كرت الشاشة أبرد: من {0}°C إلى {1}°C
+A cooler card can run faster for longer.	الكرت الأبرد يعمل بسرعة أعلى لوقت أطول.
+The screen went from {0} Hz to {1} Hz	الشاشة انتقلت من {0} Hz إلى {1} Hz
+With VSync on, a game never goes faster than your screen.	مع تشغيل VSync، لا تتجاوز اللعبة سرعة شاشتك أبدًا.
+New graphics driver: {0} to {1}	تعريف جديد لكرت الشاشة: من {0} إلى {1}
+New drivers often make new games faster.	التعريفات الجديدة تسرّع الألعاب الجديدة غالبًا.
+The game updated	حُدّثت اللعبة
+Its makers may have made it lighter.	ربما جعلها مطوّروها أخف.
+Windows updated	حُدّث Windows
+It changed since the slower session.	تغيّر هذا منذ الجلسة الأبطأ.
+The screen went from {0}×{1} to {2}×{3}	الشاشة انتقلت من {0}×{1} إلى {2}×{3}
+Fewer pixels take less work.	البكسلات الأقل تحتاج إلى جهد أقل.
+Boost was on this time	كان Boost مشغّلًا هذه المرة
+It was off when the game ran slower.	كان متوقفًا حين كانت اللعبة أبطأ.
+The PC was on battery	كان الجهاز على البطارية
+Windows slows things down to save power. Plug it in for games.	يبطئ ويندوز الأشياء لتوفير الطاقة. وصّل الشاحن وقت الألعاب.
+Memory (RAM) got slower: {0} to {1} MT/s	أصبحت الذاكرة (الرام) أبطأ: من {0} إلى {1} MT/s
+Happens a lot after a BIOS update. Turn XMP or EXPO back on in the BIOS.	يحدث كثيرًا بعد تحديث BIOS. شغّل XMP أو EXPO من جديد في BIOS.
+The graphics card got hotter: {0}°C to {1}°C	ارتفعت حرارة كرت الشاشة: من {0}°C إلى {1}°C
+Clean out the dust and check that the fans spin.	نظّف الغبار وتأكد أن المراوح تدور.
+Set it back in Windows Settings, under Display, Advanced display.	أعدها من إعدادات Windows: «العرض» ثم «العرض المتقدم».
+Was it fine before? Go back to the older one.	كانت جيدة قبله؟ ارجع إلى التعريف الأقدم.
+New versions can run slower at first, or reset the graphics settings.	الإصدارات الجديدة قد تكون أبطأ في البداية، أو تعيد ضبط إعدادات الرسومات.
+A restart helps when an update hasn't finished yet.	تفيد إعادة التشغيل إذا لم يكتمل التحديث بعد.
+More pixels take more work. Try a lower resolution in the game.	كلما زادت البكسلات زاد العمل. جرّب دقة أقل داخل اللعبة.
+Boost was off this time	كان Boost متوقفًا هذه المرة
+It was on when the game ran well.	كان يعمل عندما كانت اللعبة جيدة.
+What changed since {0}, when it ran slower	ما الذي تغيّر منذ {0}، حين كانت أبطأ
+What changed since {0}, when it ran well	ما الذي تغيّر منذ {0}، حين كانت تعمل جيدًا
+Nothing that shows: same game version, same graphics driver, same Windows. Maybe the map, the server or another app.	لا شيء ظاهر: نفس إصدار اللعبة، نفس تعريف كرت الشاشة، نفس ويندوز. ربما الخريطة أو الخادم أو تطبيق آخر.
+Clips and screenshots	المقاطع ولقطات الشاشة
+See it in Clips	عرضها في المقاطع
+See all {0} in Clips	عرض الكل ({0}) في المقاطع
+News	الأخبار
+On this PC	على هذا الجهاز
+Not known	غير معروف
+Folder	المجلد
+Steam app	رقم التطبيق في Steam
+Open folder	فتح المجلد
+Why did it crash?	لماذا توقفت؟
+Windows has no crash or freeze on record for this one.	لا يوجد لدى ويندوز أي تعطل أو تجمد مسجّل لهذه اللعبة.
+anti-cheat Crit couldn't check for	برنامج مكافحة غش لم يتمكن Crit من التحقق منه
+Default: on	الافتراضي: تشغيل
+Default: off	الافتراضي: إيقاف
+Has {0}	فيها {0}
+Couldn't check for anti-cheat.	تعذّر التحقق من وجود مكافحة غش.
+Default	افتراضي
+Stays open for this game	يبقى مفتوحًا لهذه اللعبة
+Closes when this game starts	يُغلق عند بدء هذه اللعبة
+stays open	يبقى مفتوحًا
+Closes for this game only. Press to keep it open	يُغلق لهذه اللعبة فقط. اضغط لإبقائه مفتوحًا
+Close it when this game starts	إغلاقه عند بدء هذه اللعبة
+When you play it	عندما تلعبها
+Closes for this game	يُغلق لهذه اللعبة
+Only for this game	لهذه اللعبة فقط
+No other apps are running.	لا توجد تطبيقات أخرى تعمل.
+Stats overlay	لوحة الأداء
+Default follows My PC and Clips. On or Off is just for this game.	«الافتراضي» يتبع «جهازي» و«المقاطع». «تشغيل» أو «إيقاف» لهذه اللعبة فقط.
+Use Cloudflare WARP	استخدام Cloudflare WARP
+On when the game is started here, off when it closes. Discord and downloads drop for a moment when it switches. Ping can go down or up, and a few games don't allow it.	يعمل عند تشغيل اللعبة من هنا ويتوقف عند إغلاقها. ينقطع Discord والتنزيلات للحظة عند التبديل. قد ينخفض الـ Ping أو يرتفع، وألعاب قليلة لا تسمح به.
+Play switches Steam to {0}.	زر «لعب» يبدّل Steam إلى {0}.
+Play asks when more than one account has it.	زر «لعب» يسألك إذا كانت عند أكثر من حساب.
+Steam account	حساب Steam
+Steam account for this game	حساب Steam لهذه اللعبة
+Ask	اسألني
+Has played this game here	لعب هذه اللعبة هنا
+Hasn't played this game on this PC	لم يلعب هذه اللعبة على هذا الجهاز
+Checking for new games…	جارٍ البحث عن ألعاب جديدة…
+{0} on this PC · checked {1}	{0} على هذا الجهاز · آخر تحقق {1}
+{0} on this PC	{0} على هذا الجهاز
+Check again (F5)	تحقق مرة أخرى (F5)
+Add a game	إضافة لعبة
+Can't decide? Get a random one from here	محتار؟ لعبة عشوائية من الموجود هنا
+Surprise me	فاجئني
+All	الكل
+Make, rename, order or delete lists	إنشاء القوائم أو تسميتها أو ترتيبها أو حذفها
+New list	قائمة جديدة
+Edit lists	تعديل القوائم
+Just start typing	ابدأ الكتابة مباشرة
+Every store	كل المتاجر
+Store	المتجر
+Group	تجميع
+Reverse the order	عكس الترتيب
+Cover size	حجم الغلاف
+Layout	طريقة العرض
+Covers	أغلفة
+List	قائمة
+Couldn't load the games.	تعذّر تحميل الألعاب.
+Nothing by that name	لا شيء بهذا الاسم
+No game here matches “{0}”.	لا توجد لعبة هنا تطابق «{0}».
+Open a game's menu and add it to Favorites.	افتح قائمة أي لعبة وأضفها إلى المفضلة.
+Nothing in Play Later	لا شيء في «العب لاحقًا»
+Open a game's menu and save it for later.	افتح قائمة أي لعبة واحفظها لوقت لاحق.
+Nothing hidden	لا شيء مخفي
+Hidden games show up here.	الألعاب المخفية تظهر هنا.
+This list is empty	هذه القائمة فارغة
+Point at a game's cover, press the check mark, then choose Add to list.	أشر إلى غلاف لعبة واضغط علامة الصح، ثم اختر «إضافة إلى قائمة».
+No games here	لا توجد ألعاب هنا
+Check again, or add one by hand.	تحقق مرة أخرى، أو أضف واحدة يدويًا.
+Show all games	عرض كل الألعاب
+{0} in total	{0} إجمالًا
+{0}, open game page	{0}، فتح صفحة اللعبة
+Select {0}	تحديد {0}
+Play {0}	لعب {0}
+Stores	المتاجر
+{0} stores on this PC	[[0|متجر واحد|متجران|{0} متاجر|{0} متجرًا]] على هذا الجهاز
+No games	لا توجد ألعاب
+Not installed	غير مثبّت
+Missing a game? Press Check again after installing it, or Add a game to pick its program. Steam libraries on other drives can be added in Preferences.	لعبة ناقصة؟ اضغط «تحقق مرة أخرى» بعد تثبيتها، أو «إضافة لعبة» لتختار برنامجها. يمكنك إضافة مكتبات Steam على الأقراص الأخرى من الإعدادات.
+Pinned	مثبّتة هنا
+Ready to play	جاهزة للعب
+Continue playing	تابع اللعب
+What Boost does in a game	ما يفعله Boost أثناء اللعبة
+Pick apps to close for games	اختر ما يُغلق وقت الألعاب
+Boost closes 1 app	Boost يغلق تطبيقًا واحدًا
+Boost closes {0} apps	Boost يغلق [[0|تطبيق واحد|تطبيقين|{0} تطبيقات|{0} تطبيقًا]]
+Your games	ألعابك
+Updating	جارٍ التحديث
+Update waiting	تحديث بالانتظار
+Steam is downloading the update.	Steam ينزّل التحديث الآن.
+The update is paused. Resume it in Steam.	التحديث متوقف مؤقتًا. استأنفه من Steam.
+Steam holds this update until Play. Start it now and skip the wait later.	Steam يؤجل هذا التحديث حتى زر «لعب». ابدأه الآن بدل الانتظار لاحقًا.
+1 game has an update waiting	لعبة واحدة لها تحديث بالانتظار
+{0} games have updates waiting	[[0|لعبة واحدة لها تحديث|لعبتان لهما تحديثات|{0} ألعاب لها تحديثات|{0} لعبة لها تحديثات]] بالانتظار
+Almost done	أوشك على الانتهاء
+{0} left to download	بقي {0} للتنزيل
+{0} to download · {1} not started	{0} للتنزيل · {1} لم تبدأ
+Update in Steam	تحديث في Steam
+Your PC	جهازك
+See how	شاهد كيف
+Open display settings	فتح إعدادات العرض
+Free up space	توفير مساحة
+Set up Boost	إعداد Boost
+{0}: {1} of memory right now. Boost can free it for games.	{0}: {1} من الذاكرة الآن. يحرّرها Boost وقت الألعاب.
+{0} Boost closes {1} [[1|app|apps]] for games.	{0} يغلق Boost [[1|تطبيقًا واحدًا|تطبيقين|{1} تطبيقات|{1} تطبيقًا]] وقت الألعاب.
+Choose apps	اختيار التطبيقات
+Open My PC	فتح جهازي
+Couldn't load the playtime	تعذّر تحميل وقت اللعب
+Open Stats to try again.	افتح الإحصائيات للمحاولة مرة أخرى.
+Most played: {0}	الأكثر لعبًا: {0}
+Play something and it shows here.	العب أي شيء وسيظهر هنا.
+Couldn't check	تعذّر التحقق
+Open Discover to check again.	افتح «اكتشف» للتحقق مرة أخرى.
+Nothing free right now	لا يوجد شيء مجاني الآن
+{0} is free in {1}.	ستصبح {0} مجانية بعد {1}.
+Free on Epic Games. Time left: {0}.	مجانية على Epic Games. الوقت المتبقي: {0}.
+Free on Epic Games, with {0} more. Time left: {1}.	مجانية على Epic Games، ومعها {0} أخرى. الوقت المتبقي: {1}.
+All news	كل الأخبار
+Finding your games…	جارٍ البحث عن ألعابك…
+No games found yet	لم يُعثر على ألعاب بعد
+Steam, Epic Games, Xbox, Battle.net and more are found on their own. Anything else goes in by hand.	ألعاب Steam وEpic Games وXbox وBattle.net وغيرها تظهر وحدها. وأي لعبة أخرى تُضاف يدويًا.
+{0} found	وُجدت {0}
+Updating, {0} to go	جارٍ التحديث، بقي {0}
+Unpacking the update	جارٍ فك ضغط التحديث
+Update paused, {0} to go	التحديث متوقف مؤقتًا، بقي {0}
+Update paused	التحديث متوقف مؤقتًا
+{0} update waiting	تحديث بالانتظار: {0}
+Paused	متوقف مؤقتًا
+Update	تحديث
+The connection keeps dropping	الاتصال ينقطع كل قليل
+Games may freeze or jump. Use a cable, or move closer to the router.	قد تتجمد الألعاب أو تقفز. استخدم كابلًا، أو اقترب من الراوتر.
+Games may freeze or jump. Restart the router, then check again.	قد تتجمد الألعاب أو تقفز. أعد تشغيل الراوتر ثم تحقق مرة أخرى.
+Great for online games	ممتاز للألعاب أونلاين
+Fast and steady. Nothing to fix.	سريع وثابت. لا شيء يحتاج إصلاحًا.
+Good for online games	جيد للألعاب أونلاين
+Most online games will feel smooth.	معظم الألعاب أونلاين ستكون سلسة.
+Fine for most games	مناسب لمعظم الألعاب
+Fast shooters may feel a little slow. A cable gives a steadier ping than Wi-Fi.	قد تشعر ببطء بسيط في ألعاب التصويب السريعة. الكابل يعطي Ping أثبت من الواي فاي.
+Fast shooters may feel a little slow. Pause downloads and check again.	قد تشعر ببطء بسيط في ألعاب التصويب السريعة. أوقف التنزيلات وتحقق مرة أخرى.
+Too slow for fast games	بطيء على الألعاب السريعة
+Online games may lag. Use a cable, or move closer to the router.	قد يحدث لاق في الألعاب. استخدم كابلًا، أو اقترب من الراوتر.
+Online games may lag. Pause downloads, or restart the router.	قد يحدث لاق في الألعاب. أوقف التنزيلات، أو أعد تشغيل الراوتر.
+under a minute	أقل من دقيقة
+Cable	كابل
+Wi-Fi	واي فاي
+Mobile data	بيانات الجوال
+VPN, which adds ping	VPN، وهو يزيد الـ Ping
+Connected	متصل
+Ping	Ping
+Game servers	خوادم الألعاب
+Download	التنزيل
+Upload	الرفع
+No connection	لا يوجد اتصال
+No internet. Check the cable or Wi-Fi, then try again.	لا يوجد إنترنت. تحقق من الكابل أو الواي فاي ثم جرّب مرة أخرى.
+How good is the connection?	ما جودة الاتصال؟
+Ping to where games are hosted, how steady it is, and download speed.	الـ Ping إلى أماكن خوادم الألعاب، وثباته، وسرعة التنزيل.
+Check my connection	افحص اتصالي
+Near you	قريب منك
+Whole world	العالم كله
+Takes about 20 seconds and up to 150 MB of data.	يستغرق نحو 20 ثانية ويستخدم حتى 150 MB من البيانات.
+In a match	أثناء المباراة
+{0} ms	{0} ms
+Fast	سريع
+Good	جيد
+Okay	مقبول
+Slow	بطيء
+Steadiness	الثبات
+Steady	ثابت
+Shaky	متذبذب
+Packet loss	فقدان الحزم
+{0} of {1}	{0} من {1}
+Fine	لا بأس
+Too many	كثير
+Low, steady ping makes online games feel quick. Lost packets make them jump.	الـ Ping المنخفض الثابت يجعل الألعاب أونلاين سريعة الاستجابة. والحزم المفقودة تجعلها تقفز.
+Downloads	التنزيلات
+to download {0} ({1})	لتنزيل {0} ({1})
+to download a 60 GB game	لتنزيل لعبة بحجم 60 GB
+Enough to stream	يكفي للبث المباشر
+Low for streaming	قليل للبث المباشر
+Measuring download speed…	جارٍ قياس سرعة التنزيل…
+Download speed, and how long the biggest game would take.	سرعة التنزيل، وكم تحتاج أكبر لعبة.
+Plays on {0}	تلعب على {0}
+After a check, online games show their nearest server here, next to the older checks.	بعد الفحص، تعرض الألعاب أقرب خادم لها هنا، بجانب الفحوصات السابقة.
+Ping, check by check	الـ Ping في كل فحص
+{0}: {1} ms, {2} Mbps. {3}	{0}: ‏{1} ms، ‏{2} Mbps. {3}
+The internet stayed steady. Still lagged? That was the game's own server.	الإنترنت ظل ثابتًا. ما زال هناك لاق؟ السبب خادم اللعبة نفسه.
+Ping stayed steady.	الـ Ping ظل ثابتًا.
+The jumps came from the home network. Use a cable, or move closer to the router.	القفزات من شبكة البيت. استخدم كابلًا، أو اقترب من الراوتر.
+The internet jumped. Maybe another device was downloading, or the provider had trouble.	الإنترنت تقطّع. ربما جهاز آخر كان ينزّل شيئًا، أو عند المزود مشكلة.
+Ping is high to everything, so it's the internet provider, not the game.	الـ Ping مرتفع إلى كل شيء، فالسبب مزود الإنترنت وليس اللعبة.
+That server is far away, so ping is high there. Pick a closer one if the game has it.	الخادم بعيد، لذلك الـ Ping مرتفع هناك. اختر خادمًا أقرب إن كان في اللعبة.
+The game's own server lagged, and everyone in it felt it. Try another one.	خادم اللعبة نفسه تأخر وشعر به كل من فيه. جرّب خادمًا آخر.
+Lag guard stays off	سيبقى واقي اللاق متوقفًا
+Windows needs an OK to slow a download.	يحتاج ويندوز إلى موافقة لإبطاء التنزيل.
+Lag guard	واقي اللاق
+Waiting for the OK in Windows' own window.	بانتظار الموافقة في نافذة ويندوز.
+When a download makes the game lag, it gets slowed down until ping is back. Windows asks for an OK once.	عندما يسبب تنزيلٌ لاقًا في اللعبة، يُبطَّأ حتى يعود الـ Ping. ويندوز يطلب الموافقة مرة واحدة.
+Slowing {0} so the game gets the internet.	يبطئ {0} لتأخذ اللعبة الإنترنت.
+Watching the ping. All clear.	يراقب الـ Ping. كل شيء تمام.
+Watching the ping.	يراقب الـ Ping.
+{0}: slowing {1} took ping from {2} to {3} ms.	{0}: إبطاء {1} خفّض الـ Ping من {2} إلى {3} ms.
+On from the next game.	يعمل من اللعبة القادمة.
+ms ping	ms Ping
+[[0|jump|jumps]]	[[0|قفزة|قفزتان|قفزات|قفزة]]
+PC	جهازك
+{0}: {1} ms	{0}: ‏{1} ms
+Lost	مفقودة
+Android phone	هاتف أندرويد
+Browser	متصفح
+The code to scan with the phone	الرمز الذي يُمسح بالهاتف
+The phone needs that permission. Nothing changed.	الهاتف يحتاج إلى هذا الإذن. لم يتغير شيء.
+FPS and temperatures next to the screen	FPS والحرارة بجانب الشاشة
+Save a clip, watch it on the phone	احفظ مقطعًا وشاهده على الهاتف
+Start a game from the couch	شغّل لعبة وأنت على الأريكة
+Turn the game down and voices up	اخفض صوت اللعبة وارفع صوت المحادثة
+The phone, right next to the game	الهاتف، بجانب اللعبة تمامًا
+Waiting for Windows…	في انتظار ويندوز…
+Only allowed phones on the same Wi-Fi get in. Nothing to install.	الهواتف المسموح لها على نفس الواي فاي فقط تدخل. لا شيء للتثبيت.
+Windows asks once to let phones on the Wi-Fi in. Nothing to install.	يسأل ويندوز مرة واحدة ليسمح لهواتف الشبكة بالدخول. لا شيء للتثبيت.
+{0} connected	تم توصيل {0}
+A phone wants to connect	هاتف يريد الاتصال
+{0} wants to connect	{0} يريد الاتصال
+It can start games, change the sound and see clips. Only allow a phone you know.	يمكنه تشغيل الألعاب وتغيير الصوت ورؤية المقاطع. اسمح فقط لهاتف تعرفه.
+Allow	سماح
+Don't allow	عدم السماح
+Phones can't connect yet	لا يمكن للهواتف الاتصال بعد
+Allow Crit	السماح لـ Crit
+Turn off	إيقاف
+Scan it with the phone's camera	امسحه بكاميرا الهاتف
+Phone and PC have to be on the same Wi-Fi.	الهاتف والجهاز يجب أن يكونا على نفس الواي فاي.
+On Android there's an app too.	على Android يوجد تطبيق أيضًا.
+Can't scan? Open this on the phone and type the numbers:	لا يمكن المسح؟ افتح هذا على الهاتف واكتب الأرقام:
+Phones	الهواتف
+Connected now	متصل الآن
+Seen {0}	آخر ظهور {0}
+Take back Windows' permission	إلغاء إذن ويندوز
+Empty	فارغة
+Selected games	الألعاب المحددة
+{0} selected	حددت {0}
+Add to list	إضافة إلى قائمة
+Remove from list	إزالة من القائمة
+Name a new list	سمِّ القائمة الجديدة
+Make list	إنشاء القائمة
+Lists	القوائم
+Lists show up next to Favorites. Deleting one keeps its games.	تظهر القوائم بجانب المفضلة. حذف القائمة لا يحذف ألعابها.
+List name	اسم القائمة
+Move up	نقل لأعلى
+Move down	نقل لأسفل
+Delete list	حذف القائمة
+Picking from {0}	الاختيار من {0}
+Last played {0} · {1} so far	آخر لعب {0} · {1} حتى الآن
+Never played this one	لم تُلعب من قبل
+Pick another	اختر غيرها
+Look	المظهر
+Library	المكتبة
+Playing	أثناء اللعب
+Shortcuts	الاختصارات
+Data	البيانات
+Updates and about	التحديثات وحول التطبيق
+Language	اللغة
+Simple or Full	بسيط أو كامل
+Animations	الحركات
+Update automatically	التحديث تلقائيًا
+Game folders	مجلدات الألعاب
+When a game starts	عند بدء لعبة
+Make room for the game	إفساح المجال للعبة
+Sound when you press Play	صوت عند ضغط «لعب»
+Show what Boost did	إظهار ما فعله Boost
+Count playtime	حساب وقت اللعب
+Size of the bar	حجم الشريط
+Where it is	مكانه
+The last game on it	آخر لعبة عليه
+Pictures and colors	الصور والألوان
+Hide by itself	يختفي من تلقاء نفسه
+Music and videos	الموسيقى والفيديو
+See-through	شفاف
+Tell me things	إخباري بالجديد
+Start with Windows	التشغيل مع ويندوز
+Start hidden	البدء مخفيًا
+Keep running when closed	الاستمرار بعد الإغلاق
+Turn on like a console	التشغيل مثل الكونسول
+Open it with a controller	افتحه عند استخدام يد التحكم
+Console start	بدء الكونسول
+Menu sounds	أصوات القائمة
+Volume of the menu sounds	مستوى أصوات القائمة
+Own menu sounds	أصوات قائمة خاصة
+Guide button in games	زر Guide داخل الألعاب
+Save a clip	حفظ مقطع
+Quick panel	اللوحة السريعة
+Bring Crit to the front	إحضار Crit إلى الأمام
+Crit's menu over a game	قائمة Crit فوق اللعبة
+Report a problem	الإبلاغ عن مشكلة
+Send crash reports	إرسال تقارير الأعطال
+Data folder	مجلد البيانات
+Save a backup	حفظ نسخة احتياطية
+Restore a backup	استعادة نسخة احتياطية
+Import from Anti-Gravity	استيراد من Anti-Gravity
+Clear playtime history	مسح سجل وقت اللعب
+Check for updates	البحث عن تحديثات
+Install updates automatically	تثبيت التحديثات تلقائيًا
+Steam library added. Looking for its games…	أُضيفت مكتبة Steam. جارٍ البحث عن ألعابها…
+Backup saved	تم حفظ النسخة الاحتياطية
+Keep it somewhere safe, or take it to another PC.	احتفظ بها في مكان آمن، أو انقلها إلى جهاز آخر.
+Backup restored	تمت استعادة النسخة الاحتياطية
+Settings and lists are back.	عادت الإعدادات والقوائم.
+Settings and lists are back, with {0} play [[0|session|sessions]].	عادت الإعدادات والقوائم، ومعها [[0|جلسة واحدة|جلستان|{0} جلسات|{0} جلسة]] لعب.
+Clear playtime history?	مسح سجل وقت اللعب؟
+Every counted session goes from Stats. A copy stays in the data folder.	كل جلسة محسوبة تُحذف من الإحصائيات. تبقى نسخة في مجلد البيانات.
+Clear history	مسح السجل
+Preferences	الإعدادات
+Find a setting	ابحث عن إعداد
+An update is ready	يوجد تحديث جاهز
+Make it yours	اجعله على ذوقك
+Colors, background, shapes, font, menu and home screen.	الألوان والخلفية والأشكال والخط والقائمة والرئيسية.
+Customize	تخصيص
+Own colors from Customize are on. Pick one here to swap.	ألوان «تخصيص» الخاصة مفعّلة. اختر لونًا هنا للتبديل.
+Games keep the names their stores give them.	الألعاب تحتفظ بأسمائها من متاجرها.
+Simple keeps to games and clips. Full adds stats, news, every tool and setting.	الوضع البسيط يكتفي بالألعاب والمقاطع. والكامل يضيف الإحصائيات والأخبار وكل الأدوات والإعدادات.
+Same as Windows follows the animation setting there.	«مثل ويندوز» يتبع إعداد الحركة هناك.
+Same as Windows	مثل ويندوز
+New games appear and uninstalled ones disappear within a few seconds.	تظهر الألعاب الجديدة وتختفي المحذوفة خلال ثوانٍ.
+Update the library automatically	تحديث المكتبة تلقائيًا
+Steam libraries are found on their own. Add one only if games are missing.	مكتبات Steam تُكتشف وحدها. أضف واحدة فقط إذا نقصت ألعاب.
+Add folder…	إضافة مجلد…
+Remove {0}	إزالة {0}
+What this window does. It comes back when the game closes.	ما تفعله هذه النافذة. تعود عند إغلاق اللعبة.
+Stay open	تبقى مفتوحة
+Minimize	تصغير
+When a game covers Crit, the window closes and a picture stands in, so the game gets the memory. One click and it's all back.	عندما تغطي لعبة نافذة Crit، تُغلق النافذة وتبقى صورة مكانها لتأخذ اللعبة الذاكرة. نقرة واحدة ويعود كل شيء.
+A short sound as the game starts.	صوت قصير عند بدء اللعبة.
+A small note in the corner when a game starts.	ملاحظة صغيرة في الزاوية عند بدء اللعبة.
+Counts the time, however a game starts.	يحسب الوقت، مهما كانت طريقة تشغيل اللعبة.
+Clip length, mic and picture.	مدة المقطع والمايك والصورة.
+Open Clips	فتح المقاطع
+The Crit bar	شريط Crit
+The clock, the music, quick buttons and the game's numbers in one small bar. Drag it to any edge or leave it floating. Right click for more.	الساعة والموسيقى وأزرار سريعة وأرقام اللعبة في شريط صغير واحد. اسحبه إلى أي حافة أو اتركه عائمًا. انقر بالزر الأيمن للمزيد.
+Small	صغير
+Medium	متوسط
+Large	كبير
+Top	أعلى
+Bottom	أسفل
+Left	يسار
+Right	يمين
+Floating	عائم
+One press plays it.	ضغطة واحدة تشغّلها.
+The game's picture and the song's colors light it up. Without them it's plain and dark.	صورة اللعبة وألوان الأغنية تضيئه. من دونها يبقى بسيطًا وداكنًا.
+Slips to the edge when a window needs its place. In a game it only comes out to say something.	ينزلق إلى الحافة عندما تحتاج نافذة إلى مكانه. وأثناء اللعب لا يظهر إلا ليقول شيئًا.
+Spotify, YouTube, Netflix and more: what's playing, with its volume.	Spotify وYouTube وNetflix وغيرها: ما يعمل الآن مع مستوى صوته.
+Lets a little of what's behind it show.	يُظهر قليلًا مما خلفه.
+When a game is done updating or installing, and when a drive is almost full. Never during a game.	عند انتهاء تحديث لعبة أو تثبيتها، وعندما يوشك قرص على الامتلاء. أبدًا أثناء اللعب.
+With a controller	مع يد التحكم
+All games on the whole screen, for a TV and a controller. F11 works too.	كل الألعاب على الشاشة كاملة، للتلفاز ويد التحكم. زر F11 يفتحه أيضًا.
+Press any button on the controller and console mode opens.	اضغط أي زر في يد التحكم ويُفتح وضع الكونسول.
+Sign in to Windows with a controller in hand and it's straight to console mode.	سجّل الدخول إلى ويندوز واليد معك، ومباشرة إلى وضع الكونسول.
+Its own start screen and sound. Any button skips it.	شاشة بدء وصوت خاصان به. أي زر يتخطاها.
+Short, soft sounds for moving, picking and going back in console mode.	أصوات قصيرة وناعمة للتنقل والاختيار والرجوع في وضع الكونسول.
+Put own files in this folder. The note in it says what to call them.	ضع ملفاتك في هذا المجلد. وفيه ملاحظة توضّح أسماءها.
+Read again	قراءة من جديد
+A light tick when moving, a short shake when picking. How strong is on the Controller page.	نقرة خفيفة عند التنقل واهتزاز قصير عند الاختيار. والقوة في صفحة يد التحكم.
+The Xbox button in the middle opens Crit's menu over the game. Windows' own Game Bar may open too: turn that off in Windows Settings, Gaming.	زر Xbox في الوسط يفتح قائمة Crit فوق اللعبة. وقد يفتح Game Bar من ويندوز أيضًا: يمكن إيقافه من إعدادات ويندوز، قسم الألعاب.
+In the background	في الخلفية
+So playtime and Boost work without opening Crit first.	ليعمل Boost وحساب الوقت بدون فتح Crit أولًا.
+Starts quietly, as a small icon next to the clock.	يبدأ بهدوء، أيقونة صغيرة بجانب الساعة.
+Closing the window keeps it running next to the clock. Quit from the icon there.	إغلاق النافذة يبقيه يعمل بجانب الساعة. الخروج من أيقونته هناك.
+In any game	في أي لعبة
+A picture of the game's screen.	صورة لشاشة اللعبة.
+The last moments of the game.	اللحظات الأخيرة من اللعبة.
+Shows or hides it.	يُظهرها أو يُخفيها.
+Large, for a controller too: volume, clip, overlay, close the game.	كبيرة وتناسب يد التحكم أيضًا: الصوت والمقطع ولوحة الأداء وإغلاق اللعبة.
+Each app's volume, and buttons for the overlay, crosshair and clips.	صوت كل تطبيق، وأزرار للوحة الأداء وعلامة التصويب والمقاطع.
+Click one, then press the new keys. Ctrl, Alt or Shift goes with it; F keys and mouse side buttons work alone.	انقر على واحد ثم اضغط الأزرار الجديدة. معها Ctrl أو Alt أو Shift، أما أزرار F وأزرار الماوس الجانبية فتعمل وحدها.
+Simple keeps the finer settings out of the way. Find a setting still finds them all.	الوضع البسيط يخفي الإعدادات الدقيقة. والبحث عن إعداد ما زال يجدها كلها.
+In Crit's window	داخل نافذة Crit
+Search everything	البحث في كل شيء
+Go to a page	الانتقال إلى صفحة
+Check for new games	البحث عن ألعاب جديدة
+Go back	رجوع
+Close what's open	إغلاق المفتوح
+Everything stays on this PC	كل شيء يبقى على هذا الجهاز
+No account, and nothing personal is sent. Goes online only for game pictures and news, free games, its own updates, Lag guard in a game, and the connection check when it's pressed.	بلا حساب، ولا يُرسل أي شيء شخصي. يستخدم الإنترنت فقط لصور الألعاب وأخبارها، والألعاب المجانية، وتحديثاته، وواقي اللاق أثناء اللعبة، وفحص الاتصال عند الضغط عليه.
+After a crash, send what broke and where, with the Crit and Windows versions. Never a name, PC, game or file.	بعد أي عطل، يرسل ما تعطل وأين، مع نسخة Crit وويندوز. لا يرسل أبدًا اسمًا أو جهازًا أو لعبة أو ملفًا.
+Write what happened, read exactly what's sent, then send it from the mail app.	اكتب ما حدث، واقرأ ما سيُرسل بالضبط، ثم أرسله من تطبيق البريد.
+Report…	إبلاغ…
+Settings, favorites, lists and playtime in one file. No pictures or clips.	الإعدادات والمفضلة والقوائم ووقت اللعب في ملف واحد. بلا صور ولا مقاطع.
+Save…	حفظ…
+Its settings and lists replace the ones here. Its playtime gets added.	إعداداتها وقوائمها تحل محل الموجود هنا، ووقت لعبها يُضاف.
+Restore…	استعادة…
+Playtime, favorites, hidden games and covers from Crit's old name. The old files stay as they are.	وقت اللعب والمفضلات والألعاب المخفية والأغلفة من اسم Crit القديم. تبقى الملفات القديمة كما هي.
+Import…	استيراد…
+Clears what Crit counted. Playtime from the stores stays.	يمسح ما حسبه Crit. وقت اللعب من المتاجر يبقى.
+Clear…	مسح…
+What's new	ما الجديد
+Updates	التحديثات
+The Microsoft Store keeps Crit up to date.	متجر Microsoft يحدّث Crit تلقائيًا.
+Looks for a newer version every few hours.	يبحث عن نسخة أحدث كل بضع ساعات.
+Goes in the next time Crit opens. Off means it waits for a press.	يُثبَّت عند فتح Crit في المرة القادمة. عند الإيقاف ينتظر ضغطة.
+Open-source parts	الأجزاء مفتوحة المصدر
+Crit is built with Rust, Tauri, Leptos, Serde, Tokio, sysinfo, NVML wrapper, xcap, ureq, notify, the windows crate and many smaller crates (mostly MIT or Apache 2.0), Lucide icons (ISC), store marks from Simple Icons (CC0) and Material Design Icons (Apache 2.0), and the Space Grotesk, Manrope, Chakra Petch, Cinzel, Nunito, Orbitron, Press Start 2P and Russo One typefaces (SIL Open Font License 1.1). Their full licenses are in the licences folder next to Crit.exe.	بُني Crit باستخدام Rust وTauri وLeptos وSerde وTokio وsysinfo وNVML wrapper وxcap وureq وnotify وحزمة windows وحزم أصغر كثيرة (معظمها برخصة MIT أو Apache 2.0)، وأيقونات Lucide (ISC)، وشعارات المتاجر من Simple Icons (CC0) وMaterial Design Icons (Apache 2.0)، وخطوط Space Grotesk وManrope وChakra Petch وCinzel وNunito وOrbitron وPress Start 2P وRusso One (SIL Open Font License 1.1). النصوص الكاملة للرخص في مجلد licences بجانب Crit.exe.
+No setting by that name	لا يوجد إعداد بهذا الاسم
+Try another word, like sound, color or startup.	جرّب كلمة أخرى، مثل الصوت أو اللون أو بدء التشغيل.
+games found	لعبة موجودة
+Add Ctrl, Alt or Shift, so typing in games doesn't set it off. F keys work on their own.	أضف Ctrl أو Alt أو Shift حتى لا تشغّله الكتابة داخل الألعاب. أزرار F تعمل وحدها.
+Use a letter, number or F key with it.	استخدم معه حرفًا أو رقمًا أو أحد أزرار F.
+Press keys or a mouse side button…	اضغط أزرارًا أو زرًا جانبيًا في الماوس…
+Mouse back	زر الماوس الخلفي
+Mouse forward	زر الماوس الأمامي
+Turn this shortcut off	إيقاف هذا الاختصار
+Checked {0}.	آخر تحقق {0}.
+Update checks are off	البحث عن التحديثات متوقف
+This is Crit {0}. Turn it on below for new versions.	هذه نسخة Crit {0}. شغّله بالأسفل لتصل النسخ الجديدة.
+Crit {0}	Crit {0}
+Checks a minute after opening, then every few hours.	يتحقق بعد دقيقة من فتحه، ثم كل بضع ساعات.
+Checking for updates…	جارٍ البحث عن تحديثات…
+This is Crit {0}.	هذه نسخة Crit {0}.
+All up to date	كل شيء محدّث
+Crit {0} is the newest version. {1}	Crit {0} هو أحدث نسخة. {1}
+Downloading Crit {0}	جارٍ تنزيل Crit {0}
+{0}% · Continues in the background.	{0}% · يستمر في الخلفية.
+Crit {0} is ready	Crit {0} جاهز
+Restart to install it. Takes a few seconds.	أعد التشغيل للتثبيت. يحتاج بضع ثوانٍ.
+Couldn't update	تعذّر التحديث
+Something went wrong.	حدث خطأ ما.
+Check now	تحقق الآن
+Restart to update	إعادة التشغيل للتحديث
+Report copied	نُسخ البلاغ
+Paste it in the mail with Ctrl V.	ألصقه في الرسالة بـ Ctrl V.
+Two short answers are enough. Next comes everything that would be sent, to read first.	تكفي إجابتان قصيرتان. وبعدها يظهر كل ما سيُرسل لقراءته أولًا.
+What happened?	ماذا حدث؟
+What was done right before it?	ماذا كان يحدث قبلها مباشرة؟
+See what's sent	عرض ما سيُرسل
+This is all of it. Nothing leaves the PC until it's sent from the mail app.	هذا كل شيء. لا يغادر شيء الجهاز حتى يُرسل من تطبيق البريد.
+With the last lines of Crit's log	مع آخر أسطر من سجل Crit
+Goes to	يُرسل إلى
+Save as a file	حفظ كملف
+Copy and open mail	نسخ وفتح البريد
+High end	قوي جدًا
+Strong	قوي
+Ready for most games	جاهز لمعظم الألعاب
+Light games	للألعاب الخفيفة
+Showing	ظاهرة
+On with games	تظهر مع الألعاب
+All good	كل شيء تمام
+{0} to fix	{0} تحتاج إصلاحًا
+Closes apps for a game, sets Windows up for games, and picks what starts with it.	يغلق التطبيقات للعبة، ويهيئ ويندوز للألعاب، ويحدد ما يبدأ معه.
+Stats overlay and crosshair	لوحة الأداء وعلامة التصويب
+FPS, temperatures or a crosshair, on top of the game.	FPS أو الحرارة أو علامة تصويب، فوق اللعبة.
+My PC	جهازي
+{0} The stutter check found {1} [[1|thing|things]] to fix.	{0} وجد فحص التقطيع [[1|شيئًا واحدًا يحتاج|شيئين يحتاجان|{1} أشياء تحتاج|{1} شيئًا يحتاج]] إلى إصلاح.
+How to fix it	كيف أصلحه
+Fix it in Settings	إصلاحه من الإعدادات
+Specs	المواصفات
+Processor	المعالج
+{0} cores	[[0|نواة واحدة|نواتان|{0} أنوية|{0} نواة]]
+Graphics	كرت الشاشة
+In use	قيد الاستخدام
+Memory	الذاكرة
+Video memory	ذاكرة كرت الشاشة
+Costing FPS right now	ما يضيّع FPS الآن
+For games	للألعاب
+For the PC	للكمبيوتر
+How games ran	أداء الألعاب
+Boosting {0}	Boost يعمل مع {0}
+Boost is off	Boost متوقف
+Ready for the next game	جاهز للعبة القادمة
+Nothing to close	لا يوجد ما يُغلق
+{0} didn't close	لم يُغلق {0}
+Closed {0} [[0|app|apps]], {1} freed	أُغلق [[0|تطبيق واحد|تطبيقان|{0} تطبيقات|{0} تطبيقًا]]، وتوفر {1}
+Closed {0} [[0|app|apps]]	أُغلق [[0|تطبيق واحد|تطبيقان|{0} تطبيقات|{0} تطبيقًا]]
+Still open: {0}. Nothing gets forced to close.	ما زال مفتوحًا: {0}. لا يُجبر أي تطبيق على الإغلاق.
+{0} stays open from now on	سيبقى {0} مفتوحًا من الآن
+For this game, {0} stays open.	لهذه اللعبة، يبقى {0} مفتوحًا.
+For this game, {0} closes too.	لهذه اللعبة، يُغلق {0} أيضًا.
+For this game, {0} stays open and {1} closes too.	لهذه اللعبة، يبقى {0} مفتوحًا ويُغلق {1} أيضًا.
+Off from the next game. This one stays boosted until it closes.	يتوقف من اللعبة القادمة. هذه تبقى معززة حتى تُغلق.
+All of this happens when a game starts and gets undone when it closes, even after a crash.	كل هذا يحدث عند بدء اللعبة ويُلغى عند إغلاقها، حتى بعد عطل مفاجئ.
+Full power	أقصى أداء
+Fastest Windows power plan, and the game goes first	أسرع خطة طاقة في ويندوز، واللعبة أولًا
+Off: the power plan stays as it is	متوقف: خطة الطاقة تبقى كما هي
+Close apps	إغلاق التطبيقات
+No apps picked yet: pick some below	لم تختر تطبيقات بعد: اختر بعضها بالأسفل
+Measures {0} picked [[0|app|apps]] first and closes only what uses something	يقيس أولًا [[0|تطبيقًا واحدًا مختارًا|تطبيقين مختارين|{0} تطبيقات مختارة|{0} تطبيقًا مختارًا]] ويغلق ما يستهلك شيئًا فقط
+Undo it all	إرجاع كل شيء
+Power plan back, closed apps open again	تعود خطة الطاقة وتُفتح التطبيقات المغلقة
+Power plan back. Closed apps stay closed	تعود خطة الطاقة. التطبيقات المغلقة تبقى مغلقة
+Apps to close	التطبيقات التي ستُغلق
+Closes them now, without waiting for a game	يغلقها الآن بدون انتظار لعبة
+Closing…	جارٍ الإغلاق…
+Close now, free {0}	إغلاق الآن وتوفير {0}
+Pick what's not needed in a game. Apps are asked to close, never forced. The game's own launcher stays open.	اختر ما لا تحتاجه اللعبة. يُطلب من التطبيقات أن تُغلق، بلا إجبار. مشغّل اللعبة نفسها يبقى مفتوحًا.
+Closed {0}	أُغلق {0}
+Open again	فتح من جديد
+Not running now	لا يعمل الآن
+Using {0} now. Tabs come back only if it's set to reopen them	يستخدم {0} الآن. تعود علامات التبويب فقط إذا كان مضبوطًا على إعادة فتحها
+Using {0} now	يستخدم {0} الآن
+Stop closing {0}	عدم إغلاق {0}
+No apps picked. Boost still switches to full power.	لم تختر أي تطبيق. Boost يعطي أقصى أداء مع ذلك.
+Running now	يعمل الآن
+For an app that isn't running	لتطبيق لا يعمل الآن
+Another app	تطبيق آخر
+Close {0} when a game starts	إغلاق {0} عند بدء لعبة
+Switched to {0}	تم التبديل إلى {0}
+, freed {0}	، وتوفر {0}
+Closed {0} [[0|app|apps]]{1}	أُغلق [[0|تطبيق واحد|تطبيقان|{0} تطبيقات|{0} تطبيقًا]]{1}
+Closed {0}{1}	أُغلق {0}{1}
+Didn't close: {0}	لم يُغلق: {0}
+Still running in the background: {0}	ما زال يعمل في الخلفية: {0}
+Left alone, they use next to nothing: {0}	تُركت لأنها لا تستهلك شيئًا يُذكر: {0}
+Kept open for this game: {0}	بقي مفتوحًا لهذه اللعبة: {0}
+Opened {0} again	أُعيد فتح {0}
+Nothing needed to change	لم يحتج شيء إلى تغيير
+Undone when the game closes	يعود كل شيء عند إغلاق اللعبة
+Everything was put back	عاد كل شيء كما كان
+Putting things back…	جارٍ إرجاع كل شيء…
+Boosting now	Boost يعمل الآن
+Last game	آخر لعبة
+Open them again now	فتحها من جديد الآن
+Quiet pop-ups	إسكات التنبيهات
+Windows can keep messages for after the game. Look for “When playing a game”.	يمكن لويندوز أن يؤجل الرسائل لما بعد اللعبة. ابحث عن «عند تشغيل لعبة».
+Open Windows settings	فتح إعدادات ويندوز
+Boost only runs during a game. Apps are asked to close, never forced, and everything goes back after, even if the PC crashes.	يعمل Boost أثناء اللعبة فقط. يُطلب من التطبيقات أن تُغلق، بلا إجبار، ويعود كل شيء بعدها حتى لو تعطل الجهاز.
+Everything is back the way it was	عاد كل شيء كما كان
+{0} [[0|switch|switches]] turned on	شُغّل [[0|خيار واحد|خياران|{0} خيارات|{0} خيارًا]]
+Saved. They stay on after Crit closes.	تم الحفظ. تبقى مشغّلة بعد إغلاق Crit.
+Windows didn't allow: {0}.	لم يسمح ويندوز بـ: {0}.
+of {0}	من {0}
+Reading the settings…	جارٍ قراءة الإعدادات…
+Fully tuned	محسّن بالكامل
+More to turn on	يوجد المزيد لتشغيله
+Saved in Windows itself, so they stay on without Crit. Turn one off and the old setting is back.	محفوظة في ويندوز نفسه، فتبقى تعمل من دون Crit. أوقف واحدًا ويعود الإعداد القديم.
+Turn them on again if a Windows update turns them off	شغّلها مرة أخرى إذا أوقفها تحديث لويندوز
+Turn on all	تشغيل الكل
+Couldn't read the Windows settings	تعذّرت قراءة إعدادات ويندوز
+Faster Windows	ويندوز أسرع
+Quieter Windows	ويندوز أهدأ
+{0} of {1} on	{0} من {1} مشغّلة
+Windows turned it off	أوقفها ويندوز
+{0} files were in use and weren't deleted.	[[0|ملف واحد قيد الاستخدام ولم يُحذف|ملفان قيد الاستخدام ولم يُحذفا|{0} ملفات قيد الاستخدام ولم تُحذف|{0} ملفًا قيد الاستخدام ولم تُحذف]].
+Freed {0}	توفر {0}
+Couldn't read the drives	تعذّرت قراءة الأقراص
+Local drive	قرص محلي
+ (hard drive)	 (قرص صلب HDD)
+{0} free of {1}	{0} متاحة من {1}
+{0} used by games, {1} free	{0} للألعاب، {1} متاحة
+Games: {0}	الألعاب: {0}
+Safe to clear: {0}	يمكن مسحه بأمان: {0}
+Everything else: {0}	كل ما عدا ذلك: {0}
+Uninstall {0}	إزالة تثبيت {0}
+{0} more	{0} أخرى
+{0} games take {1}	[[0|لعبة واحدة تأخذ|لعبتان تأخذان|{0} ألعاب تأخذ|{0} لعبة تأخذ]] {1}
+Not played in 3 months: {0}	لم تُلعب منذ 3 أشهر: {0}
+How to show games	طريقة عرض الألعاب
+Map	خريطة
+No installed games found yet.	لم يُعثر على ألعاب مثبّتة بعد.
+Safe to clear	يمكن مسحه بأمان
+Everything else	كل ما عدا ذلك
+Just leftovers. Windows and games make them again if they need to.	مجرد بقايا. ينشئها ويندوز والألعاب من جديد عند الحاجة.
+All clean	كله نظيف
+Nothing to clear right now.	لا يوجد ما يُمسح الآن.
+Clear {0}	مسح {0}
+Recycle Bin	سلة المحذوفات
+{0} in {1} [[1|item|items]]	{0} في [[1|عنصر واحد|عنصرين|{1} عناصر|{1} عنصرًا]]
+Couldn't be read	تعذّرت القراءة
+Empty the Recycle Bin?	إفراغ سلة المحذوفات؟
+This deletes {0} for good. There's no undo.	يحذف {0} نهائيًا. لا رجعة فيه.
+Empty it	إفراغ
+Empty…	إفراغ…
+Drives	الأقراص
+Graphics card	كرت الشاشة
+Screen	الشاشة
+Holds the games	مكان الألعاب
+SSDs load games faster than hard drives.	أقراص SSD تحمّل الألعاب أسرع من الأقراص الصلبة (HDD).
+Holds what the game is using	تحفظ ما تستخدمه اللعبة
+Games stutter when it runs out.	تتقطع الألعاب عندما تمتلئ.
+Runs the game	يشغّل اللعبة
+Its rules, physics and characters.	قوانينها وفيزياؤها وشخصياتها.
+Draws the picture	يرسم الصورة
+Most of the FPS comes from here.	أغلب الـ FPS من هنا.
+Shows the picture	تعرض الصورة
+Higher refresh rate, more frames, smoother motion.	تردد أعلى، إطارات أكثر، حركة أنعم.
+{0}\nProcessor: {1} ({2} cores, {3} threads)\nMemory: {4}\n	{0}\nالمعالج: {1} ({2} نواة، {3} خيط معالجة)\nالذاكرة: {4}\n
+Graphics: {0} ({1}){2}\n	كرت الشاشة: {0} ({1}){2}\n
+, driver {0}	، التعريف {0}
+Screen: {0}×{1} at {2} Hz\n	الشاشة: {0}×{1} بتردد {2} Hz\n
+Drive {0} {1} ({2} free)\n	القرص {0} {1} ({2} متاحة)\n
+None found	لم يُعثر على شيء
+{0} [[0|drive|drives]], {1}	[[0|قرص واحد|قرصان|{0} أقراص|{0} قرصًا]]، {1}
+{0} and {1} more	{0} و{1} أخرى
+in use	قيد الاستخدام
+Couldn't copy. Click inside Crit, then try again.	تعذّر النسخ. اضغط داخل Crit ثم حاول مرة أخرى.
+Couldn't read the PC's parts	تعذّرت قراءة قطع الجهاز
+Copy specs	نسخ المواصفات
+See the whole PC	عرض الجهاز كاملًا
+Free space	المساحة المتاحة
+Total	الإجمالي
+Cores	الأنوية
+Threads	خيوط المعالجة
+Temperature	الحرارة
+Driver	التعريف
+Refresh rate	معدل التحديث
+{0} can run at {1} Hz.	يمكن أن تعمل {0} بتردد {1} Hz.
+Display settings	إعدادات العرض
+Runs at {0} MT/s, but can run at {1}.	تعمل بسرعة {0} MT/s، ويمكنها أن تعمل بسرعة {1}.
+Plenty for any game.	أكثر من كافية لأي لعبة.
+Enough for most games.	كافية لمعظم الألعاب.
+Some new games need 16 GB.	بعض الألعاب الجديدة تحتاج 16 GB.
+Also in this PC: {0}	في هذا الجهاز أيضًا: {0}
+The last minute	الدقيقة الأخيرة
+Highest	الأعلى
+Hard drive	قرص صلب (HDD)
+Drive	قرص
+{0} · Windows is here	{0} · ويندوز هنا
+Screen {0}	الشاشة {0}
+Not needed at startup. It opens when you start one of its games.	لا حاجة إليه عند بدء التشغيل. يُفتح عندما تشغّل إحدى ألعابه.
+Off means messages and calls wait until it's opened.	عند الإيقاف، تنتظر الرسائل والمكالمات حتى يُفتح.
+Off means files don't sync until it's opened.	عند الإيقاف، لا تتزامن الملفات حتى يُفتح.
+Not needed at startup. Open it for music.	لا حاجة إليه عند بدء التشغيل. افتحه وقت الموسيقى.
+Not needed at startup. It opens a little slower the first time.	لا حاجة إليه عند بدء التشغيل. يُفتح أبطأ قليلًا أول مرة.
+Couldn't read the startup apps	تعذّرت قراءة تطبيقات بدء التشغيل
+Part of Windows or another program. It stays as it is.	جزء من ويندوز أو برنامج آخر. يبقى كما هو.
+This one can't be changed here.	لا يمكن تغيير هذا من هنا.
+No apps open with Windows	لا توجد تطبيقات تُفتح مع ويندوز
+1 app opens with Windows	تطبيق واحد يُفتح مع ويندوز
+{0} apps open with Windows	[[0|تطبيق واحد يُفتح|تطبيقان يُفتحان|{0} تطبيقات تُفتح|{0} تطبيقًا تُفتح]] مع ويندوز
+Turned off, they stay installed and still open anytime.	عند إيقافها تبقى مثبّتة وتُفتح في أي وقت.
+They're using {0} of memory right now. Turned off, an app stays installed and just doesn't start with the PC.	تستخدم {0} من الذاكرة الآن. التطبيق الذي يتوقف يبقى مثبّتًا، لكنه لا يبدأ مع الجهاز.
+Crit already does this	Crit يفعل هذا أصلًا
+Windows settings	إعدادات ويندوز
+Memory used by each startup app	الذاكرة التي يستخدمها كل تطبيق
+About the same as {0}.	تقريبًا مثل {0}.
+{0} times as much as {1}.	{0}× مقارنة بـ {1}.
+{0}% more than {1}.	أكثر من {1} بنسبة {0}%.
+{0}% less than {1}.	أقل من {1} بنسبة {0}%.
+All of it in {0}.	كله في {0}.
+Mostly {0}.	معظمه {0}.
+About half of it in {0}.	نحو نصفه في {0}.
+Top game: {0}.	الأكثر لعبًا: {0}.
+Longest session	أطول جلسة
+Best streak	أفضل سلسلة أيام
+{0} [[0|day|days]]	[[0|يوم واحد|يومان|{0} أيام|{0} يومًا]]
+played in a row	لعب متواصل
+Biggest day	أكثر يوم
+About {0} a day.	نحو {0} في اليوم.
+The last 7 days	آخر 7 أيام
+Played on {0} of {1} days.	لعب في {0} من {1} يومًا.
+Played on {0} [[0|day|days]].	لعب في [[0|يوم واحد|يومين|{0} أيام|{0} يومًا]].
+How far back	الفترة
+Week	أسبوع
+Month	شهر
+Year	سنة
+Playtime isn't being counted. Turn it on	وقت اللعب لا يُحسب الآن. شغّله
+Earlier	أقدم
+Later	أحدث
+Nothing played here yet	لم تلعب شيئًا هنا بعد
+Play something with Crit open, or look further back.	العب شيئًا وCrit مفتوح، أو انظر إلى فترة أقدم.
+Make a picture to share	إنشاء صورة للمشاركة
+Month by month	شهرًا بشهر
+Day by day	يومًا بيوم
+nothing played	لم تلعب
+Nothing	لا شيء
+Back to most played	العودة إلى الأكثر لعبًا
+Most played	الأكثر لعبًا
+Show fewer	عرض أقل
+Show all {0}	عرض الكل ({0})
+Nothing played	لم تلعب شيئًا
+No games ran on this day.	لم تعمل أي لعبة في هذا اليوم.
+{0} in {1} [[1|game|games]]	{0} في [[1|لعبة واحدة|لعبتين|{1} ألعاب|{1} لعبة]]
+{0} to {1}	من {0} إلى {1}
+See {0} [[0|clip or screenshot|clips and screenshots]]	عرض [[0|المقطع أو اللقطة|المقطعين أو اللقطتين|{0} مقاطع ولقطات|{0} مقطعًا ولقطة]]
+Doesn't start with Windows anymore	لم يعد يبدأ مع ويندوز
+Stop it starting with Windows	منعه من البدء مع ويندوز
+Starts for everyone on this PC. Task Manager can change that.	يبدأ لكل من يستخدم هذا الجهاز. يمكن تغيير ذلك من إدارة المهام.
+Open now, but not in Windows' startup list	مفتوح الآن، لكنه ليس في قائمة بدء ويندوز
+Doesn't start with Windows	لا يبدأ مع ويندوز
+None picked	لم يُختر شيء
+Stop {0} from starting with Windows	منع {0} من البدء مع ويندوز
+Turn them back on	إعادة تشغيلها
+Nothing gets uninstalled, and everything still opens by hand.	لا يُزال أي برنامج، وكل شيء يُفتح يدويًا كالعادة.
+No tools found here that Crit could replace.	لا توجد هنا أدوات يمكن أن يحل Crit محلها.
+Done. Boost asks them to close when a game starts and opens them again after.	تم. يطلب Boost إغلاقها عند بدء لعبة ثم يفتحها من جديد بعدها.
+Crit's clips are off. The switch is in Clips.	مقاطع Crit متوقفة. المفتاح في صفحة المقاطع.
+Done. Tune-up can put it back.	تم. يمكن إرجاعه من تحسين ويندوز.
+Done, from the game's next start. Crit checks then whether it worked.	تم، بدءًا من تشغيل اللعبة القادم. وعندها يتأكد Crit من نجاحه.
+The screen runs at {0} Hz now.	تعمل الشاشة الآن بتردد {0} Hz.
+Does the picture look right?	هل تبدو الصورة سليمة؟
+The screen runs at {0} Hz. Without an answer it goes back in {1} [[1|second|seconds]].	تعمل الشاشة بتردد {0} Hz. وبلا رد تعود كما كانت خلال [[1|ثانية واحدة|ثانيتين|{1} ثوانٍ|{1} ثانية]].
+Keep it	إبقاء
+Couldn't finish the check	تعذّر إكمال الفحص
+Nothing here should make games stutter	لا شيء هنا يسبب تقطيع الألعاب
+Looks good, with {0} [[0|thing|things]] worth a look	وضعك جيد، مع [[0|شيء واحد يستحق|شيئين يستحقان|{0} أشياء تستحق|{0} شيئًا يستحق]] نظرة
+One thing is likely to cause stutter	شيء واحد قد يسبب التقطيع
+{0} things are likely to cause stutter	[[0|شيء واحد قد يسبب|شيئان قد يسببان|{0} أشياء قد تسبب|{0} شيئًا قد تسبب]] التقطيع
+ to fix	 للإصلاح
+ worth a look	 تستحق نظرة
+ fine	 سليمة
+Nothing changes until a fix is pressed, and everything can go back.	لا يتغير شيء حتى يُضغط زر الإصلاح، وكل شيء يمكن إرجاعه.
+Already fine	سليمة من الأساس
+PlayStation controller	يد PlayStation
+Xbox controller	يد Xbox
+Controller	يد التحكم
+Create	Create
+Options	Options
+Menu	القائمة
+Paddle {0}	ذراع خلفي {0}
+Touchpad	لوحة اللمس
+Button {0}	زر {0}
+Centered · {0}% off	في الوسط · انحراف {0}%
+Possible drift: {0}% off center	انحراف محتمل: {0}% عن الوسط
+{0}% pushed	مضغوط {0}%
+No controller yet	لم تُوصَّل يد تحكم بعد
+Every button works.	كل الأزرار تعمل.
+{0} of {1} buttons pressed so far. Press the rest.	ضغطت {0} من {1} زرًا حتى الآن. اضغط الباقي.
+Connect it, then press any button.	وصّلها ثم اضغط أي زر.
+Vibration	الاهتزاز
+How strong it shakes	قوة الاهتزاز
+Vibrate	اهتزاز
+Start over	البدء من جديد
+Hold it for a second to go back	اضغط عليه ثانية كاملة للرجوع
+Left stick	العصا اليسرى
+Right stick	العصا اليمنى
+Extra buttons	أزرار إضافية
+Back paddles and other extra buttons show up here.	الأذرع الخلفية والأزرار الإضافية الأخرى تظهر هنا.
+None found. Elite paddles show here if they're unmapped in the Xbox Accessories app.	لم يُعثر على شيء. أذرع يد Elite تظهر هنا إذا لم تُعيَّن لها أزرار في تطبيق Xbox Accessories.
+This controller reports no buttons beyond the usual ones.	لا تُظهر هذه اليد أي أزرار غير المعتادة.
+This controller uses its own layout, so its buttons are numbered above. Some may also light up elsewhere.	لهذه اليد ترتيبها الخاص، لذلك أزرارها مرقّمة بالأعلى. وقد يضيء بعضها في مكان آخر أيضًا.
+The controller doesn't control Crit on this page.	لا تتحكم اليد في Crit داخل هذه الصفحة.
+Press a spot to move it. The FPS and ping here are an example.	اضغط على مكان لنقله. أرقام FPS والـ Ping هنا مجرد مثال.
+Top left	أعلى اليسار
+Top edge	أعلى الوسط
+Top right	أعلى اليمين
+Bottom left	أسفل اليسار
+Bottom right	أسفل اليمين
+Show it now	إظهارها الآن
+Or press {0} in any game.	أو اضغط {0} داخل أي لعبة.
+Show the stats overlay	إظهار لوحة الأداء
+In every game	في كل لعبة
+It stays away until the shortcut is pressed.	تبقى مخفية حتى تضغط الاختصار.
+Out of sight until the FPS drops, the graphics card gets hot or the ping jumps. Then only that number shows, for a few seconds.	مخفية حتى ينخفض FPS أو ترتفع حرارة كرت الشاشة أو يقفز الـ Ping. عندها يظهر ذلك الرقم فقط لبضع ثوانٍ.
+There from the start. It hides again when the game closes.	ظاهرة من البداية، وتختفي عند إغلاق اللعبة.
+If something's wrong	عند حدوث مشكلة
+Always	دائمًا
+Allow FPS	السماح بـ FPS
+FPS needs one OK from Windows. Press Allow, say yes, then restart the PC. The game is never touched.	يحتاج FPS إلى موافقة واحدة من ويندوز. اضغط «سماح» ووافق، ثم أعد تشغيل الجهاز. لا يلمس اللعبة أبدًا.
+Restart the PC to finish	أعد تشغيل الجهاز للإنهاء
+Windows said yes. FPS shows up after the restart.	وافق ويندوز. يظهر FPS بعد إعادة التشغيل.
+Readings	القراءات
+Just FPS	FPS فقط
+FPS and ping	FPS والـ Ping
+The whole PC	الجهاز كله
+Slowest moments (1% low)	أبطأ اللحظات (أدنى 1%)
+Graphics card (GPU)	كرت الشاشة (GPU)
+Graphics card temperature	حرارة كرت الشاشة
+Processor (CPU)	المعالج (CPU)
+Ping, with Lag guard on	الـ Ping، عند تشغيل واقي اللاق
+Time played so far	وقت اللعب حتى الآن
+Time	الوقت
+One line	سطر واحد
+Stacked	عمودي
+Card	بطاقة
+Clicks go straight through it to the game. What this PC can't measure is left out.	النقرات تمر من خلالها إلى اللعبة مباشرة. ما لا يستطيع هذا الجهاز قياسه لا يظهر.
+{0}% faster with Boost	أسرع بنسبة {0}% مع Boost
+More than the game's own ups and downs, so it's real.	أكثر من تقلبات اللعبة المعتادة، فالفرق حقيقي.
+{0}% slower with Boost	أبطأ بنسبة {0}% مع Boost
+It happens. Better off for this game.	يحدث أحيانًا. الأفضل إيقافه لهذه اللعبة.
+No difference	لا فرق
+The game holds one frame rate the whole time, so there was nothing to gain. A frame limit does that.	اللعبة ثابتة على معدل إطارات واحد طوال الوقت، فلم يكن هناك ما يُكسب. هذا ما يفعله حد الإطارات.
+No real difference	لا فرق حقيقي
+The PC has enough to give this game either way. Leaving Boost on does no harm.	الجهاز يكفي هذه اللعبة في الحالتين. لا ضرر من ترك Boost يعمل.
+Can't tell	النتيجة غير واضحة
+The game changed too much from round to round. Try again in one spot, such as a training map.	تغيّرت اللعبة كثيرًا بين جولة وأخرى. جرّب مرة ثانية في مكان واحد، مثل خريطة التدريب.
+Does it really help?	هل يفيد فعلًا؟
+Go back to {0}. The test starts by itself.	ارجع إلى {0}. يبدأ الاختبار وحده.
+Testing in {0}. Stay around the same spot.	الاختبار جارٍ في {0}. ابقَ قرب المكان نفسه.
+Get into a match, come back here and press Test. Boost's full power goes on and off for {0} minutes while the FPS is counted.	ادخل مباراة، ثم ارجع إلى هنا واضغط اختبار. تعمل طاقة Boost الكاملة وتتوقف بالتناوب لمدة {0} دقائق أثناء حساب الإطارات.
+Boost's full power goes on and off for {0} minutes while the FPS is counted.	تعمل طاقة Boost الكاملة وتتوقف بالتناوب لمدة {0} دقائق أثناء حساب الإطارات.
+Allow counting FPS first	اسمح بحساب الإطارات أولًا
+Test in {0}	اختبار في {0}
+{0} in slow moments	{0} في اللحظات البطيئة
+Turn Boost off for this game	إيقاف Boost لهذه اللعبة
+Give or take {0}%. Closing apps isn't part of the test.	بهامش {0}% تقريبًا. إغلاق التطبيقات ليس جزءًا من الاختبار.
+More than two runs of the same scene usually differ, so it's real.	أكبر من الفرق المعتاد بين مرتين للمشهد نفسه، فهو حقيقي.
+What's left is just playing it a little differently. The PC gives this game enough either way.	ما بقي سببه اختلاف بسيط في اللعب. الجهاز يكفي هذه اللعبة في الحالتين.
+The two runs were too different. Try a scene that goes the same way every time.	المرتان مختلفتان كثيرًا. جرّب مشهدًا يسير بالطريقة نفسها كل مرة.
+Before and after	قبل وبعد
+Play the same scene twice, {0} seconds each: once normal, once with Boost. Both runs land here side by side.	العب المشهد نفسه مرتين، {0} ثانية لكل مرة: مرة عادية ومرة مع Boost. وتظهر المرتان هنا جنبًا إلى جنب.
+Counting frames. Keep playing until the next note.	يعدّ الإطارات. تابع اللعب حتى الإشعار التالي.
+In the game, go to the start of a scene and press {0}.	في اللعبة، اذهب إلى بداية مشهد واضغط {0}.
+Boost is on. Same scene again: press {0} at its start.	Boost يعمل. المشهد نفسه مرة أخرى: اضغط {0} عند بدايته.
+The apps Boost closes were closed in both runs.	التطبيقات التي يغلقها Boost كانت مغلقة في المرتين.
+Closed only for the second run: {0}.	أُغلقت في المرة الثانية فقط: {0}.
+FPS over the scene, without Boost and with it	FPS خلال المشهد، بدون Boost ومعه
+Viewer	العارض
+Previous	السابق
+{0}p, {1} fps	{0}p، ‏{1} fps
+Close (Esc)	إغلاق (Esc)
+Name	الاسم
+Open in another app	فتح في تطبيق آخر
+Delete (Del)	حذف (Del)
+That sound couldn't be played.	تعذّر تشغيل هذا الصوت.
+Saved as a new clip	حُفظ كمقطع جديد
+Saved as a screenshot	حُفظ كلقطة شاشة
+This clip can't be played here. Open it in another app.	لا يمكن تشغيل هذا المقطع هنا. افتحه في تطبيق آخر.
+Mute (M)	كتم (M)
+Back 5 seconds	رجوع 5 ثوانٍ
+One frame back (,)	إطار واحد للخلف (,)
+Play or pause (Space)	تشغيل أو إيقاف مؤقت (Space)
+One frame forward (.)	إطار واحد للأمام (.)
+Forward 5 seconds	تقديم 5 ثوانٍ
+Speed	السرعة
+Repeat (L)	تكرار (L)
+Loop	تكرار
+Save this frame as a screenshot (S)	حفظ هذا الإطار كلقطة شاشة (S)
+Leave full screen	الخروج من ملء الشاشة
+Full screen	ملء الشاشة
+Full screen (F)	ملء الشاشة (F)
+Start the clip here (I)	بداية المقطع هنا (I)
+Start	البداية
+End	النهاية
+End the clip here (O)	نهاية المقطع هنا (O)
+End here	النهاية هنا
+{0} Playing everything.	{0} يُشغَّل كل شيء.
+Whole clip	المقطع كاملًا
+{0} s picked	حددت {0} ث
+Saves this part, with this sound, as a new clip	يحفظ هذا الجزء بهذا الصوت كمقطع جديد
+Save as new clip	حفظ كمقطع جديد
+Wide	عريض
+The whole picture	الصورة كاملة
+Tall	طولي
+For phones	للجوالات
+A copy to share	نسخة للمشاركة
+Made from the picked part. The clip stays as it is.	من الجزء المختار. المقطع الأصلي يبقى كما هو.
+Largest size	أكبر حجم
+Any	أي حجم
+Discord takes up to {0} without Nitro.	يقبل Discord حتى {0} من دون Nitro.
+As good as the clip, about {0}	بجودة المقطع، نحو {0}
+Making a copy…	جارٍ إنشاء النسخة…
+Make the copy	إنشاء النسخة
+Launchpad	الرئيسية
+What can Crit do?	ماذا يفعل Crit؟
+Customize Crit	تخصيص Crit
+Save a clip of the last moments	حفظ مقطع من اللحظات الأخيرة
+Show or hide the stats overlay	إظهار أو إخفاء لوحة الأداء
+Volume of each app	صوت كل تطبيق
+Check for news	البحث عن الأخبار
+Search games, pages and actions…	ابحث عن الألعاب والصفحات والأوامر…
+Nothing found. Try a game, a page or a setting.	لا توجد نتائج. جرّب لعبة أو صفحة أو إعدادًا.
+Go to	انتقال
+Do	تنفيذ
+ · {0} played	 · لُعبت {0}
+ to choose	 للاختيار
+ to play or open	 للعب أو الفتح
+ for a game's page	 لصفحة اللعبة
+Back to the game	العودة إلى اللعبة
+It's still open. It may be asking something.	ما زالت مفتوحة. ربما تسأل عن شيء.
+Crit's menu	قائمة Crit
+Clip saved	حُفظ المقطع
+Getting ready	جارٍ التجهيز
+Removing Crit	جارٍ إزالة Crit
+Installing Crit	جارٍ تثبيت Crit
+Crit is removed	تمت إزالة Crit
+Crit is ready	Crit جاهز
+The games are still on the PC.	الألعاب ما زالت على الجهاز.
+The games are waiting. Crit is in the Start menu too.	الألعاب بالانتظار. وCrit في قائمة ابدأ أيضًا.
+Crit couldn't be removed	تعذّرت إزالة Crit
+Setup couldn't finish	تعذّر إكمال التثبيت
+Update to {0}	التحديث إلى {0}
+This PC has {0}. Games, playtime and settings stay as they are.	النسخة هنا {0}. الألعاب ووقت اللعب والإعدادات تبقى كما هي.
+Anti-Gravity is now Crit	Anti-Gravity أصبح Crit
+One press uninstalls the old version and installs Crit. Playtime and lists are kept and can come along.	ضغطة واحدة تزيل النسخة القديمة وتثبّت Crit. وقت اللعب والقوائم محفوظة ويمكن نقلها.
+One press uninstalls the old version and installs Crit. Favorites, playtime and settings come along.	ضغطة واحدة تزيل النسخة القديمة وتثبّت Crit. المفضلة ووقت اللعب والإعدادات تنتقل معها.
+All your games, one place	كل ألعابك في مكان واحد
+Anti-Gravity is open. It gets closed first, and playtime is saved.	Anti-Gravity مفتوح. يُغلق أولًا ويُحفظ وقت اللعب.
+Crit is open. It gets closed first, and playtime is saved.	Crit مفتوح. يُغلق أولًا ويُحفظ وقت اللعب.
+Uninstall and get Crit	إلغاء تثبيت القديم وتثبيت Crit
+Install	تثبيت
+{0} games found on this PC, ready to play. No account needed.	عدد الألعاب التي وجدناها على هذا الكمبيوتر: {0}، وهي جاهزة للعب. لا تحتاج إلى حساب.
+Free, with no account and nothing to sign in to.	مجاني، بدون حساب ولا تسجيل دخول.
+By installing, you agree to the {0}	بالتثبيت، أنت توافق على {0}
+terms	الشروط
+Setup options	خيارات التثبيت
+Install to	مكان التثبيت
+Change…	تغيير…
+Desktop shortcut	اختصار على سطح المكتب
+Crit is always in the Start menu.	Crit موجود دائمًا في قائمة ابدأ.
+Remove Crit?	إزالة Crit؟
+The games stay. Only Crit and its shortcuts go.	الألعاب تبقى. فقط Crit واختصاراته تُزال.
+Also delete playtime, settings and pictures	احذف أيضًا وقت اللعب والإعدادات والصور
+Leave it off and they're back if Crit ever returns.	اتركه متوقفًا وتجدها كما هي إذا عاد Crit يومًا.
+Delete the data	حذف البيانات
+Keep Crit	إبقاء Crit
+Crit is open. It closes first, and playtime is saved.	Crit مفتوح. يُغلق أولًا ويُحفظ وقت اللعب.
+Nothing is being saved right now	لا يُحفظ أي شيء الآن
+Another program holds Crit's files. Restart Crit, and it should save again.	برنامج آخر يستخدم ملفات Crit. أعد تشغيل Crit وسيعود الحفظ.
+Make it look like anything	غيّر شكله كما تحب
+Back (Alt+Left)	رجوع (Alt+Left)
+Search games, pages and actions	البحث عن الألعاب والصفحات والأوامر
+Crit {0} is here. Restart to install it.	وصلت نسخة Crit {0}. أعد التشغيل للتثبيت.
+Console mode (F11)	وضع الكونسول (F11)
+Restore	استعادة الحجم
+Maximize	تكبير
+Boost on: apps are open again	Boost يعمل: عادت التطبيقات مفتوحة
+Boost on: full power	Boost يعمل: أقصى أداء
+, {0} freed	، وتوفر {0}
+Boost on: {0} [[0|app|apps]] closed{1}	Boost يعمل: أُغلق [[0|تطبيق واحد|تطبيقان|{0} تطبيقات|{0} تطبيقًا]]{1}
+Until the game closes	حتى تُغلق اللعبة
+: power plan {0}	: خطة الطاقة {0}
+, closed {0}	، وأُغلق {0}
+Starting…	جارٍ البدء…
+Just played	لعبتها للتو
+Playtime starts counting as soon as it opens.	يبدأ حساب الوقت فور فتحها.
+Volume of your game and each app	صوت لعبتك وكل تطبيق
+App volumes	أصوات التطبيقات
+Back to game	العودة إلى اللعبة
+Show the whole bar	إظهار الشريط كاملًا
+Make this bar small	تصغير هذا الشريط
+Longest session this week	أطول جلسة هذا الأسبوع
+{0} sessions today	[[0|جلسة واحدة|جلستان|{0} جلسات|{0} جلسة]] اليوم
+: power plan back to {0}	: عادت خطة الطاقة إلى {0}
+, and 	، و
+{0} opened again	أُعيد فتح {0}
+Boost is off, everything's back to normal	توقف Boost، وعاد كل شيء كما كان
+ and freed {0}	 ووفر {0}
+Boost closed {0} [[0|app|apps]]{1}	أغلق Boost [[0|تطبيق واحد|تطبيقين|{0} تطبيقات|{0} تطبيقًا]]{1}
+Lag guard slowed {0}: {1} to {2} ms	أبطأ واقي اللاق {0}: من {1} إلى {2} ms
+See where the lag came from	اعرف من أين جاء اللاق
+Show it again	إظهارها مرة أخرى
+ in total	 إجمالًا
+{0}% slower than usual, see why	أبطأ من المعتاد بنسبة {0}%، اعرف السبب
+{0}% faster than usual, see why	أسرع من المعتاد بنسبة {0}%، اعرف السبب
+ on average	 في المتوسط
+ ping	 Ping
+{0} saved	حفظت {0}
+Play again	العب مرة أخرى
+On its way.	في الطريق.
+Its launcher is opening it.	مشغّل اللعبة يفتحها الآن.
+Take a look	إلقاء نظرة
+They're open already	مفتوحة أصلًا
+the game	اللعبة
+Close {0}?	إغلاق {0}؟
+Save first. Force close is for a game that's stuck: it ends right away, and anything not saved is lost.	احفظ أولًا. فرض الإغلاق للعبة المعلّقة: تُغلق فورًا ويضيع كل ما لم يُحفظ.
+Closing {0}…	جارٍ إغلاق {0}…
+{0} is closed.	أُغلقت {0}.
+{0} is still open	ما زال {0} مفتوحًا
+It may be asking something, or it's stuck. Force close ends it right away, and anything not saved is lost.	ربما تسأل عن شيء، أو أنها معلّقة. فرض الإغلاق ينهيها فورًا ويضيع كل ما لم يُحفظ.
+Press Play in the Minecraft launcher for another window.	اضغط Play في مشغّل Minecraft لفتح نافذة أخرى.
+{0} is already starting.	{0} قيد التشغيل بالفعل.
+Steam is still switching accounts.	ما زال Steam يبدّل الحسابات.
+Steam will update {0} first ({1}), then start it.	سيحدّث Steam لعبة {0} أولًا ({1}) ثم يشغّلها.
+Steam will update {0} first, then start it.	سيحدّث Steam لعبة {0} أولًا ثم يشغّلها.
+Switching Steam to {0}. The game starts after that.	جارٍ تبديل Steam إلى {0}. اللعبة تبدأ بعدها.
+Steam is starting as {0}	يبدأ Steam بحساب {0}
+{0} added to Favorites	أُضيفت {0} إلى المفضلة
+{0} removed from Favorites	أُزيلت {0} من المفضلة
+{0} added to Play Later	أُضيفت {0} إلى «العب لاحقًا»
+{0} removed from Play Later	أُزيلت {0} من «العب لاحقًا»
+{0} hidden	أُخفيت {0}
+{0} back in Games	عادت {0} إلى الألعاب
+{0} deleted. Its games are still here.	حُذفت {0}. ألعابها ما زالت هنا.
+{0} unpinned from Launchpad	أُزيلت {0} من الرئيسية
+{0} pinned to Launchpad	أُضيفت {0} إلى الرئيسية
+Screenshot saved	حُفظت لقطة الشاشة
+Stats overlay on	لوحة الأداء ظاهرة
+Stats overlay off	لوحة الأداء مخفية
+Removed from Crit. The game itself is still on the PC.	أُزيلت من Crit. اللعبة نفسها ما زالت على الجهاز.
+Uninstalling {0}…	جارٍ إزالة تثبيت {0}…
+Playtime history cleared. A copy stays in the data folder.	مُسح سجل وقت اللعب. تبقى نسخة في مجلد البيانات.
+Recycle Bin emptied	أُفرغت سلة المحذوفات
+{0} moved to the Recycle Bin	نُقل {0} إلى سلة المحذوفات
+Moved to the Recycle Bin	نُقلت إلى سلة المحذوفات
+Looks	المظاهر
+Your colors	ألوانك
+Background color	لون الخلفية
+What's behind Crit	ما يظهر خلف Crit
+Tint with the colors	صبغها بالألوان
+Blur it	تمويهها
+What floats in the light	ما يطفو في الضوء
+Corners	الزوايا
+Buttons	الأزرار
+Font	الخط
+Sizes	الأحجام
+Panels	اللوحات
+Animation when Crit opens	حركة عند فتح Crit
+Menu position	مكان القائمة
+Pages in the menu	الصفحات في القائمة
+Below the game	أسفل اللعبة
+Start page	صفحة البداية
+Delete this look	حذف هذا المظهر
+{0} deleted	حُذف {0}
+My look {0}	مظهري {0}
+{0} is this look now	أصبح {0} بهذا المظهر الآن
+Shared look	مظهر مشارَك
+It's on the Crosshair page, with the one you had.	تجدها في صفحة علامة التصويب، مع علامتك السابقة.
+That's not a look code. Copy the whole thing and try again.	هذا ليس رمز مظهر. انسخه كاملًا وجرّب مرة أخرى.
+Yours	مظاهرك
+By Crit	من Crit
+Keep this look	الاحتفاظ بهذا المظهر
+Name it	سمِّه
+Copy this look as a code	نسخ هذا المظهر كرمز
+Paste a code	لصق رمز
+Code	الرمز
+No game picture on screen to take colors from.	لا توجد صورة لعبة على الشاشة لأخذ الألوان منها.
+Main	الأساسي
+Second	الثاني
+Slide through every color	مرّر بين كل الألوان
+Every color	كل الألوان
+Use the game picture's colors	استخدام ألوان صورة اللعبة
+Ready-made	جاهزة
+The game's art	صورة اللعبة
+Your picture	صورتك
+Plain	سادة
+Pick another picture	اختيار صورة أخرى
+Use the desktop background	خلفية سطح المكتب
+Sharp	حادة
+Soft	ناعمة
+Round	مستديرة
+Bubble	فقاعية
+Game covers	أغلفة الألعاب
+Fit more on screen	عرض المزيد على الشاشة
+How solid	درجة التعتيم
+Opening	الافتتاح
+Show names	إظهار الأسماء
+Hidden pages still open from Search.	الصفحات المخفية تُفتح من البحث.
+Game updates	تحديثات الألعاب
+Each one appears only when it has something to show.	لا يظهر أي منها إلا عندما يكون لديه ما يعرضه.
+Drag to move	اسحب للنقل
+Move {0}. Use the up and down arrows.	نقل {0}. استخدم السهمين لأعلى وأسفل.
+Working	جارٍ العمل
+Welcome	مرحبًا
+Welcome to Crit	مرحبًا بك في Crit
+All your games in one place. Closes other apps for a game, saves clips and finds what slows the PC down.	كل ألعابك في مكان واحد. يغلق التطبيقات الأخرى وقت اللعب، ويحفظ المقاطع، ويعرف ما يبطئ الجهاز.
+No games found yet. Add them in Games.	لم يُعثر على ألعاب بعد. أضفها من «الألعاب».
+Get started	لنبدأ
+No account. Everything stays on this PC.	بلا حساب. كل شيء يبقى على هذا الجهاز.
+Bring the old stuff over?	ننقل الأشياء القديمة؟
+Crit used to be Anti-Gravity, and the playtime, favorites and covers from back then are still on this PC. The old files stay as they are.	كان اسم Crit سابقًا Anti-Gravity، ووقت اللعب والمفضلة والأغلفة من تلك الأيام ما زالت على هذا الجهاز. الملفات القديمة تبقى كما هي.
+Playtime history	سجل وقت اللعب
+Favorites and Play Later	المفضلة و«العب لاحقًا»
+Hidden games	الألعاب المخفية
+Picked covers	الأغلفة المختارة
+Added games	الألعاب المضافة
+Import	استيراد
+{0} play [[0|session|sessions]]	[[0|جلسة واحدة|جلستان|{0} جلسات|{0} جلسة]] لعب
+{0} [[0|favorite|favorites]]	{0} في المفضلة
+{0} in Play Later	{0} في «العب لاحقًا»
+{0} added [[0|game|games]]	[[0|لعبة واحدة مضافة|لعبتان مضافتان|{0} ألعاب مضافة|{0} لعبة مضافة]]
+{0} [[0|cover|covers]]	[[0|غلاف واحد|غلافان|{0} أغلفة|{0} غلافًا]]
+{0} Steam [[0|library|libraries]]	[[0|مكتبة واحدة|مكتبتان|{0} مكتبات|{0} مكتبة]] Steam
+Nothing new to import	لا يوجد جديد لاستيراده
+Imported	تم الاستيراد
+Pick a look	اختر مظهرًا
+Every part of it can change later in Customize.	كل جزء منه يتغير لاحقًا من «تخصيص».
+These are on this PC too. One less thing to start with Windows is one less thing running next to a game.	هذه موجودة على الجهاز أيضًا. كل ما لا يبدأ مع ويندوز لا يعمل بجانب اللعبة.
+Off, because {0} records already. One is enough.	متوقف لأن {0} يسجّل بالفعل. واحد يكفي.
+Keeps the last {0} seconds, so {1} can save them.	يحتفظ بآخر [[0|ثانية|ثانيتين|{0} ثوانٍ|{0} ثانية]]، ليحفظها {1}.
+When you play	عندما تلعب
+These apps are open now. Pick the ones to close when a game starts. They open again after. Chrome brings its tabs back only if it's set to.	هذه التطبيقات مفتوحة الآن. اختر ما يُغلق عند بدء اللعبة. تُفتح من جديد بعدها. يعيد Chrome علامات تبويبه فقط إذا كان مضبوطًا على ذلك.
+Boost when a game starts	Boost عند بدء لعبة
+Closes the picked apps and gives the game full power. Everything goes back after.	يغلق التطبيقات المختارة ويعطي اللعبة أقصى أداء. يعود كل شيء بعدها.
+Save clips	حفظ المقاطع
+So Boost, clips and playtime always work. It's just a small icon next to the clock.	ليعمل Boost والمقاطع وحساب الوقت دائمًا. مجرد أيقونة صغيرة بجانب الساعة.
+Start playing	ابدأ اللعب
+{0} [[0|game|games]] found on this PC.	وُجدت [[0|لعبة واحدة|لعبتان|{0} ألعاب|{0} لعبة]] على هذا الجهاز.
+{0} [[0|game|games]] found, from {1} and more.	وُجدت [[0|لعبة واحدة|لعبتان|{0} ألعاب|{0} لعبة]] من {1} وغيرها.
+{0} [[0|game|games]] found, from {1}.	وُجدت [[0|لعبة واحدة|لعبتان|{0} ألعاب|{0} لعبة]] من {1}.
+{0} [[0|game|games]] found, from {1} and {2}.	وُجدت [[0|لعبة واحدة|لعبتان|{0} ألعاب|{0} لعبة]] من {1} و{2}.
+Sharing a clip remembers the size and says what fits Discord.	مشاركة المقطع تتذكر الحجم وتقول ما يناسب Discord.
+Pull the FPS off the Crit bar and it comes along as a drop, then opens where it's put. Hold it close to the bar and it melts back in.	اسحب FPS من شريط Crit فيأتي كقطرة ثم يفتح حيث يوضع. وقرّبه من الشريط فيذوب فيه من جديد.
+New specks float over the background, and the screens rest when nobody touches them. That makes Crit lighter.	ذرّات جديدة تطفو فوق الخلفية، والشاشات ترتاح عندما لا يلمسها أحد. هذا يجعل Crit أخف.
+Boost looks first now. It closes only the apps that use something, and opens them again after the game.	Boost ينظر أولًا الآن. يغلق فقط التطبيقات التي تستهلك شيئًا، ثم يفتحها من جديد بعد اللعبة.
+New sounds, soft and quiet, that all belong together. The controller feels them too.	أصوات جديدة، ناعمة وهادئة، وكلها متناسقة مع بعضها. ويد التحكم تهتز معها أيضًا.
+Something broken? Preferences, under Data, has a way to say so. Everything that's sent is there to read first.	شيء لا يعمل؟ في الإعدادات، تحت البيانات، طريقة للإبلاغ. وكل ما يُرسل يمكن قراءته أولًا.
+Simple keeps the menu to games and clips. Everything else is still a search away. New people start with it; here it's in Preferences.	الوضع البسيط يجعل القائمة للألعاب والمقاطع فقط، وكل ما عداها يظهر بالبحث. يبدأ به كل من يثبّت Crit لأول مرة، وهنا يوجد في التفضيلات.
+What Crit changed	ما غيّره Crit
+One page lists everything Crit set on this PC, each with a way back, and one press for all of it.	صفحة واحدة فيها كل ما ضبطه Crit على هذا الكمبيوتر، ولكل شيء طريق رجوع، وضغطة واحدة لإرجاع كل شيء.
+Lost? Press the question mark	ضائع؟ اضغط علامة الاستفهام
+It lists what Crit can do and shows the way around. Boost, Tune-up and Startup apps are one page now, and so are the overlay and the crosshair.	تعرض ما يفعله Crit وتأخذك في جولة. Boost وتحسين ويندوز وتطبيقات بدء التشغيل صارت صفحة واحدة، وكذلك لوحة الأداء وعلامة التصويب.
+Got a clip recorder, a RAM cleaner or an FPS overlay? One press keeps them from starting with Windows. Nothing gets uninstalled.	عندك مسجّل مقاطع أو منظّف رام أو لوحة FPS؟ ضغطة واحدة تمنعها من البدء مع ويندوز. ولا يُزال أي برنامج.
+What costs FPS	ما الذي يضيّع FPS
+My PC finds slow RAM, a screen below its speed or a game on the weak graphics card. What Windows allows is fixed with one press.	صفحة جهازي تجد الرام البطيئة، والشاشة دون سرعتها، واللعبة على كرت الشاشة الأضعف. وما يسمح به ويندوز يُصلح بضغطة.
+Play the same scene twice, without Boost and with it. Both runs land side by side, and when there's no difference, it says so.	العب المشهد نفسه مرتين، بدون Boost ومعه. تظهر المرتان جنبًا إلى جنب، وإن لم يوجد فرق يقول ذلك.
+A menu over the game	قائمة فوق اللعبة
+Alt+Shift+Q opens it, for a controller too: volume, clip, overlay, close the game. The Xbox button can open it as well, that's in Preferences.	يفتحها Alt+Shift+Q، وتناسب يد التحكم أيضًا: الصوت والمقطع ولوحة الأداء وإغلاق اللعبة. ويمكن أن يفتحها زر Xbox أيضًا، من الإعدادات.
+The Crit bar is alive	شريط Crit صار حيًا
+It holds on to any edge of the screen, stands up at the sides or floats free. The clock, the song, the game's FPS, saved clips and the stats overlay all come out of it now.	يتمسك بأي حافة من الشاشة، ويقف عند الجانبين أو يبقى عائمًا. الساعة والأغنية وFPS اللعبة والمقاطع المحفوظة ولوحة الأداء كلها تخرج منه الآن.
+Console mode turns on	الكونسول يشتغل
+Like a real console: its own start screen and its own sound. Press F11 and turn the volume up.	مثل كونسول حقيقي: شاشة بدء وصوت خاصان به. اضغط F11 وارفع الصوت.
+Close a game from here	أغلق اللعبة من هنا
+Crit asks the game to close, like its own X does. Stuck? Force close ends it right away.	يطلب Crit من اللعبة أن تُغلق، مثل زر X فيها. معلّقة؟ فرض الإغلاق ينهيها فورًا.
+Clips sound right	صوت المقاطع صار صحيحًا
+Recording clips with the mic on doesn't turn the game and friends down anymore. A quiet mic is louder in clips, and so is the sound for a saved clip.	تسجيل المقاطع مع الميكروفون لم يعد يخفض صوت اللعبة والأصدقاء. الميكروفون الهادئ أعلى في المقاطع، وصوت حفظ المقطع أعلى أيضًا.
+The phone app updates itself	تطبيق الهاتف يحدّث نفسه
+Crit on Android updates itself from the PC now. Get it from the phone page one more time.	تطبيق Crit على أندرويد يتحدث الآن تلقائيًا من الكمبيوتر. نزّله من صفحة الهاتف مرة أخيرة.
+Games fill the whole screen, made for a TV and a controller. Press F11, or the controller at the top of the window.	الألعاب تملأ الشاشة، للتلفاز ويد التحكم. اضغط F11، أو رمز اليد أعلى النافذة.
+A new stats overlay	لوحة أداء جديدة
+Now a card too, with the last minute of FPS and how low it drops in the slowest moments.	صارت بطاقة أيضًا، فيها FPS آخر دقيقة وكم ينزل في أبطأ اللحظات.
+What changed?	ما الذي تغيّر؟
+When a game runs slower than usual, its page says what changed on the PC since it ran well. It learns while the stats overlay shows.	عندما تعمل لعبة أبطأ من المعتاد، تقول صفحتها ما الذي تغيّر في الجهاز. يتعلم ذلك ولوحة الأداء ظاهرة.
+Way more to customize	أشياء أكثر بكثير للتخصيص
+New fonts, buttons, menus and layouts, more things that float in the light, and the game's picture in every look.	خطوط وأزرار وقوائم وأشكال جديدة، وأشياء أكثر تطفو في الضوء، وصورة اللعبة في كل مظهر.
+Also new	جديد أيضًا
+The Crit bar is at the top of the screen now.	شريط Crit الآن أعلى الشاشة.
+Improvements	تحسينات
+What's new in Crit {0}	الجديد في Crit {0}
+Try it	جرّبه
+Pages	الصفحات
+Cloudflare WARP is on	Cloudflare WARP يعمل
+See the FPS	رؤية FPS
+Stop lag	إيقاف اللاق
+Save what just happened	حفظ ما حدث للتو
+Clip recorder	مسجّل المقاطع
+RAM cleaner	منظّف الرام
+FPS overlay	لوحة FPS
+Gets the PC ready for a game, then puts it all back.	يجهّز الجهاز للعبة، ثم يعيد كل شيء كما كان.
+Make games run better	ألعاب بأداء أفضل
+FPS, temperatures and more, on top of the game.	FPS والحرارة وغيرها، فوق اللعبة.
+Connection check	فحص الاتصال
+Ping, packet loss, speed and game servers.	الـ Ping وفقدان الحزم والسرعة وخوادم الألعاب.
+Stutter check	فحص التقطيع
+Find what makes games stutter and how to fix it.	اعرف سبب تقطيع الألعاب وكيف تصلحه.
+Find out why a game stutters	معرفة سبب تقطيع لعبة
+One key saves a clip. They all land in Clips.	زر واحد يحفظ مقطعًا. وكلها في صفحة المقاطع.
+A crosshair in the middle of the screen. Stays off in games with anti-cheat.	علامة تصويب في وسط الشاشة. تبقى متوقفة في الألعاب التي فيها مكافحة غش.
+Add a crosshair	إضافة علامة تصويب
+Sound of each app	صوت كل تطبيق
+Tune-up	تحسين ويندوز
+Windows settings that help games, each easy to undo.	إعدادات في ويندوز تساعد الألعاب، وكلها سهلة التراجع.
+Startup apps	تطبيقات بدء التشغيل
+Choose which apps start with Windows.	اختر التطبيقات التي تبدأ مع ويندوز.
+Colors, backgrounds, fonts and menus.	الألوان والخلفيات والخطوط والقوائم.
+Change how Crit looks	تغيير شكل Crit
+The clock, music, FPS and quick buttons.	الساعة والموسيقى و FPS وأزرار سريعة.
+Keep a small bar on the desktop	شريط صغير على سطح المكتب
+Console mode, for a TV and a controller.	وضع الكونسول، للتلفاز ويد التحكم.
+Play from the couch	اللعب من الأريكة
+Phone	الهاتف
+The phone as a second screen and a remote.	الهاتف شاشة ثانية وجهاز تحكم.
+Connect a phone	ربط هاتف
+Everything Crit set on this PC, each with a way back.	كل ما ضبطه Crit على هذا الكمبيوتر، ولكل شيء طريق رجوع.
+Undo what Crit changed	التراجع عمّا غيّره Crit
+Storage	التخزين
+See what fills the drives, clear old files, uninstall games.	ما الذي يملأ الأقراص، مع مسح القديم وإزالة الألعاب.
+Accounts	الحسابات
+Switch Steam accounts in one click.	بدّل حسابات Steam بضغطة واحدة.
+Change Steam accounts	تبديل حسابات Steam
+The PC's parts and how hard they're working.	قطع الجهاز وكم تتعب الآن.
+Controller check	فحص يد التحكم
+Test every button and stick.	اختبر كل زر وعصا.
+minute	60 ثانية
+{0} [[0|second|seconds]]	[[0|ثانية واحدة|ثانيتين|{0} ثوانٍ|{0} ثانية]]
+{0}½ minutes	{0}½ دقيقة
+{0} [[0|minute|minutes]]	[[0|دقيقة واحدة|دقيقتين|{0} دقائق|{0} دقيقة]]
+Pick a part that's longer than that.	اختر جزءًا أطول من ذلك.
+This clip's picture couldn't be read.	تعذّرت قراءة صورة هذا المقطع.
+This clip's picture is too wide to change.	صورة هذا المقطع أعرض من أن تُغيَّر.
+That part is too long to look good at {0} MB. Pick up to {1}, or a larger size.	هذا الجزء طويل ولن يبدو جيدًا بحجم {0} MB. اختر حتى {1}، أو حجمًا أكبر.
+{0} by {1}	{0} على {1}
+{0} at {1} fps, about {2}	{0} بمعدل {1} fps، نحو {2}
+1 minute	دقيقة واحدة
+Cross	علامة زائد
+Dot	نقطة
+Circle	دائرة
+Draw your own	ارسم علامتك
+Use a picture	استخدم صورة
+Own launcher	مشغّل خاص
+Added by you	أضفتها أنت
+{0} of memory	{0} من الذاكرة
+{0} of the graphics card's	{0} من ذاكرة كرت الشاشة
+{0}% of the processor	{0}% من المعالج
+Windows kept its power plan	أبقى ويندوز خطة الطاقة كما هي
+{0} apps are still open	ما زال [[0|تطبيق واحد مفتوحًا|تطبيقان مفتوحين|{0} تطبيقات مفتوحة|{0} تطبيقًا مفتوحًا]]
+Boost on · {0}	Boost يعمل · {0}
+Boost on	Boost يعمل
+Boost on · {0} [[0|app|apps]] closed, {1} freed	Boost يعمل · أُغلق [[0|تطبيق واحد|تطبيقان|{0} تطبيقات|{0} تطبيقًا]]، وتوفر {1}
+Boost on · {0} [[0|app|apps]] closed	Boost يعمل · أُغلق [[0|تطبيق واحد|تطبيقان|{0} تطبيقات|{0} تطبيقًا]]
+Ignite	لهب
+Ion	أيون
+Aurora	شفق
+Nova	نوفا
+Pulse	نبض
+Solar	شمس
+Moon	قمر
+Router	الراوتر
+Game server	خادم اللعبة
+Internet	الإنترنت
+The internet is steady. Still lagging? It's the game's own server.	الإنترنت ثابت. ما زال هناك لاق؟ السبب خادم اللعبة نفسه.
+Steady all the way to the game.	الاتصال ثابت حتى خادم اللعبة.
+It's the home network. Use a cable, or move closer to the router.	السبب شبكة البيت. استخدم كابلًا، أو اقترب من الراوتر.
+It's the internet. Something may be filling it, or the provider has trouble.	السبب الإنترنت. ربما شيء يستهلكه، أو عند المزود مشكلة.
+Ping is high to everything, so it's the internet provider.	الـ Ping مرتفع إلى كل شيء، فالسبب مزود الإنترنت.
+The game's server is far away. Pick a closer one if the game has it.	خادم اللعبة بعيد. اختر أقرب منه إن كان في اللعبة.
+It's the game's own server. Everyone in it feels it.	السبب خادم اللعبة نفسه، ويشعر بذلك كل من فيه.
+No sound	بدون صوت
+{0} h	{0} س
+{0} h {1} min	{0} س {1} د
+just now	الآن
+{0} min ago	قبل {0} د
+{0} h ago	قبل {0} س
+yesterday	أمس
+{0} [[0|day|days]] ago	قبل [[0|يوم|يومين|{0} أيام|{0} يومًا]]
+{0} [[0|week|weeks]] ago	قبل [[0|أسبوع|أسبوعين|{0} أسابيع|{0} أسبوعًا]]
+{0} [[0|month|months]] ago	قبل [[0|شهر|شهرين|{0} أشهر|{0} شهرًا]]
+a year ago	قبل سنة
+{0} [[0|year|years]] ago	قبل [[0|سنة|سنتين|{0} سنوات|{0} سنة]]
+Give the list a name.	اكتب اسمًا للقائمة.
+Keep the name to {0} letters or fewer.	اجعل الاسم {0} حرفًا أو أقل.
+There's already a list called {0}.	توجد قائمة باسم {0} أصلًا.
+That's {0} lists already. Delete one first.	صارت القوائم {0}. احذف واحدة أولًا.
+My list	قائمتي
+A to Z	أبجديًا
+Last played	آخر لعب
+Biggest	الأكبر
+No groups	بدون تجميع
+By store	حسب المتجر
+By last played	حسب آخر لعب
+By letter	حسب الحرف
+Last 30 days	آخر 30 يومًا
+Last 12 months	آخر 12 شهرًا
+Longer ago	قبل ذلك
+Other	أخرى
+Ink	حبر
+Black	أسود
+Navy	كحلي
+Plum	برقوقي
+Wine	خمري
+Forest	غابة
+Coffee	قهوة
+Slate	أردوازي
+Indigo	نيلي
+Teal	أزرق مخضر
+Rose	وردي
+Graphite	غرافيت
+Windows	ويندوز
+Racing	سباق
+Terminal	Terminal
+Story	قصة
+Comic	كوميكس
+Rounded	مستدير
+Esports	رياضات إلكترونية
+Bold	عريض
+Fantasy	خيالي
+Pixel	بكسل
+Dust	غبار
+Embers	شرر
+Petals	بتلات
+Stars	نجوم
+Bright	ساطعة
+Flat	مسطحة
+Glass	زجاجية
+Centered	في الوسط
+Cinema	سينمائي
+Big covers	أغلفة كبيرة
+Allow in Crit	السماح في Crit
+Restart your PC	أعد تشغيل جهازك
+Crit saves clips with one key, and cuts and shares them.	يحفظ Crit المقاطع بزر واحد، ويقصّها ويشاركها.
+Boost closes the apps that fill the memory, and opens them again after the game.	يغلق Boost التطبيقات التي تملأ الذاكرة، ثم يفتحها من جديد بعد اللعبة.
+The stats overlay shows FPS, temperatures and load over the game.	تعرض لوحة الأداء FPS والحرارة ونسبة العمل فوق اللعبة.
+Crit has its own crosshair, and a picture works too.	لدى Crit علامة تصويب خاصة به، وتصلح صورة أيضًا.
+Games from every store are already in Crit.	ألعاب كل المتاجر موجودة في Crit أصلًا.
+Crit starts its games, and the store opens by itself when a game needs it.	يشغّل Crit ألعابه، ويُفتح المتجر وحده عندما تحتاجه لعبة.
+Clips with a link online stay its job.	أما المقاطع برابط على الإنترنت فتبقى مهمته.
+Fan curves and overclocking stay its job.	أما سرعة المراوح وكسر السرعة فيبقيان مهمته.
+Without it, friends see this PC as offline until a game starts.	بدونه يراك الأصدقاء غير متصل حتى تبدأ لعبة.
+Its other tools stay its job.	أما أدواته الأخرى فتبقى مهمته.
+Steam's list of accounts couldn't be read.	تعذّرت قراءة قائمة الحسابات في Steam.
+That account isn't on this PC anymore. Sign in to it once in Steam.	هذا الحساب لم يعد على هذا الجهاز. سجّل الدخول به مرة واحدة في Steam.
+Steam didn't close. Close it from its icon by the clock, then try again.	لم يُغلق Steam. أغلقه من أيقونته بجانب الساعة ثم حاول مرة أخرى.
+That account isn't on this PC anymore.	هذا الحساب لم يعد على هذا الجهاز.
+That picture is too large. Pick one under 12 MB.	هذه الصورة كبيرة جدًا. اختر واحدة أقل من 12 MB.
+That file isn't a picture Crit can show (JPEG, PNG, WebP or BMP).	هذا الملف ليس صورة يمكن لـ Crit عرضها (JPEG أو PNG أو WebP أو BMP).
+The picture couldn't be saved.	تعذّر حفظ الصورة.
+That picture can't be used.	لا يمكن استخدام هذه الصورة.
+Couldn't get the picture. Check the connection and try again.	تعذّر جلب الصورة. تحقق من الاتصال وجرّب مرة أخرى.
+Couldn't reach the stores. Check the connection and try again.	تعذّر الوصول إلى المتاجر. تحقق من الاتصال وجرّب مرة أخرى.
+That picture is too large. Pick one under 40 MB.	هذه الصورة كبيرة جدًا. اختر واحدة أقل من 40 MB.
+This file isn't a Crit backup.	هذا الملف ليس نسخة احتياطية من Crit.
+This backup is damaged or from a newer Crit.	هذه النسخة الاحتياطية تالفة أو من نسخة أحدث من Crit.
+Couldn't see the screens ({0}).	تعذّرت رؤية الشاشات ({0}).
+No screen found.	لم يُعثر على شاشة.
+The screen couldn't be captured ({0}).	تعذّر التقاط الشاشة ({0}).
+The picture couldn't be read.	تعذّرت قراءة الصورة.
+The screenshot couldn't be saved ({0}).	تعذّر حفظ لقطة الشاشة ({0}).
+There's already one with that name.	يوجد ملف بهذا الاسم من قبل.
+It couldn't be renamed ({0}).	تعذّرت إعادة تسميته ({0}).
+It couldn't be moved to the Recycle Bin ({0}).	تعذّر نقله إلى سلة المحذوفات ({0}).
+Back to how it was when {0} closes.	يعود كما كان عند إغلاق {0}.
+They stay closed after {0}, as picked in Boost.	تبقى مغلقة بعد {0}، كما اختير في Boost.
+Off again when {0} closes. Turning it off now cuts the match for a moment.	يتوقف عند إغلاق {0}. إيقافه الآن يقطع المباراة للحظة.
+Some apps are louder or quieter	بعض التطبيقات أعلى أو أخفض صوتًا
+As set for a game. Back to before when it closes.	كما ضُبط للعبة. يعود كما كان عند إغلاقها.
+{0} runs on the strong graphics card	يعمل {0} على بطاقة الرسوميات القوية
+Back to letting Windows choose, from its next start.	العودة إلى اختيار ويندوز، من التشغيل التالي.
+Some Epic games couldn't be read.	تعذّرت قراءة بعض ألعاب Epic.
+Couldn't be read this time.	تعذّرت القراءة هذه المرة.
+Riot games couldn't be read.	تعذّرت قراءة ألعاب Riot.
+Some Steam games couldn't be read.	تعذّرت قراءة بعض ألعاب Steam.
+Screen at its fastest, {0} Hz	الشاشة بأقصى سرعتها، {0} Hz
+{0} runs at {1} Hz but can do {2} Hz	{0} تعمل بتردد {1} Hz وتقدر على {2} Hz
+It only matters for games played on that screen.	يهم هذا فقط للألعاب على تلك الشاشة.
+{0} runs on the weak graphics card	{0} تعمل على كرت الشاشة الأضعف
+Last time it used {0}, not {1}. It takes one switch in Windows, from the game's next start.	في المرة الأخيرة استخدمت {0} وليس {1}. يكفي مفتاح واحد في ويندوز، بدءًا من تشغيل اللعبة القادم.
+Use the strong one	استخدام الأقوى
+The screen is plugged into the motherboard	الشاشة موصولة باللوحة الأم
+Every frame takes a detour through the processor. Move the cable to a port on {0}, usually lower on the back of the PC.	كل إطار يمر بالمعالج أولًا. انقل السلك إلى منفذ في {0}، وغالبًا يكون أسفل في خلفية الجهاز.
+Boost frees the graphics card's memory for games	يفرّغ Boost ذاكرة كرت الشاشة للألعاب
+{0}, {1} and {2} more	{0} و{1} و{2} أخرى
+{0} {1} on a hard drive	{0} {1} على قرص صلب
+Hard drives load game data slowly. An SSD helps most.	الأقراص الصلبة تحمّل بيانات الألعاب ببطء. قرص SSD هو الحل الأفضل.
+See Storage	عرض التخزين
+Memory at full speed, {0} MT/s	الذاكرة بأقصى سرعتها، {0} MT/s
+{0}% of the memory is in use	{0}% من الذاكرة مستخدمة
+Games stutter when memory runs full. Close a few things, or let Boost do it.	تتقطع الألعاب عندما تمتلئ الذاكرة. أغلق بعض الأشياء، أو دع Boost يتكفل بها.
+{0} of memory free	{0} من الذاكرة متاحة
+Boost closes the busy apps for games	Boost يغلق التطبيقات المشغولة وقت الألعاب
+ and {0} more	 و{0} غيره
+{0} is using {1}% of the processor{2}	{0} يستخدم {1}% من المعالج{2}
+Nothing busy in the background	لا شيء يعمل بقوة في الخلفية
+Windows is on full power	ويندوز على أقصى أداء
+Windows is on {0} power	ويندوز على طاقة {0}
+The processor slows down to save power. Boost goes to full power just for games.	المعالج يبطئ لتوفير الطاقة. Boost يعطي أقصى أداء وقت الألعاب فقط.
+Game Mode is off	وضع اللعبة متوقف
+With it on, Windows holds back updates and background work while a game runs.	عند تشغيله، يؤجل ويندوز التحديثات والأعمال في الخلفية أثناء اللعب.
+{0} and Crit both record games	{0} وCrit يسجّلان الألعاب معًا
+One is enough. Keep one: turn Crit's clips off here, or close {0}.	واحد يكفي. إمّا إيقاف مقاطع Crit من هنا أو إغلاق {0}.
+Turn Crit's off	إيقاف مقاطع Crit
+The Windows drive is nearly full	قرص ويندوز ممتلئ تقريبًا
+Only {0} left. Windows and games slow down when it runs out.	بقي {0} فقط. يصبح ويندوز والألعاب أبطأ عندما تنفد المساحة.
+Anti-Gravity is still open. Close it, then try again.	ما زال Anti-Gravity مفتوحًا. أغلقه ثم حاول مجددًا.
+Crit is installed, but the old version couldn't be removed. Remove Anti-Gravity in Settings, Apps.	تم تثبيت Crit، لكن تعذّرت إزالة النسخة القديمة. أزل Anti-Gravity من الإعدادات، التطبيقات.
+This setup is missing {0}. Download it again.	برنامج التثبيت هذا ينقصه {0}. نزّله مرة أخرى.
+{0} couldn't be written ({1}).	تعذّرت كتابة {0} ({1}).
+{0} is in use and couldn't be replaced ({1}). Close Crit and try again.	{0} قيد الاستخدام وتعذّر استبداله ({1}). أغلق Crit وحاول مرة أخرى.
+{0} couldn't be removed ({1}). Close Crit and try again.	تعذّرت إزالة {0} ({1}). أغلق Crit وحاول مرة أخرى.
+That isn't Crit's data folder.	هذا ليس مجلد بيانات Crit.
+Some data couldn't be removed ({0}).	تعذّرت إزالة بعض البيانات ({0}).
+The shortcut couldn't be made ({0}).	تعذّر إنشاء الاختصار ({0}).
+Every game on the PC, one launchpad.	كل لعبة على الجهاز، في مكان واحد.
+This game can't be started from here anymore. Check for new games, or start it from its store.	لم يعد ممكنًا تشغيل هذه اللعبة من هنا. ابحث عن ألعاب جديدة، أو شغّلها من متجرها.
+Only secure web links can be opened.	يمكن فتح روابط الويب الآمنة فقط.
+That settings page isn't one Crit opens.	صفحة الإعدادات هذه لا يفتحها Crit.
+That folder isn't there anymore.	هذا المجلد لم يعد موجودًا.
+Web app	تطبيق ويب
+Couldn't reach the internet. Check the cable or Wi-Fi and try again.	تعذّر الوصول إلى الإنترنت. تحقق من الكابل أو الواي فاي وحاول مرة أخرى.
+The speed test couldn't finish. Try again in a moment.	تعذّر إكمال اختبار السرعة. حاول مرة أخرى بعد قليل.
+Another app is using the connection Crit needs. Restart your PC and try again.	يستخدم تطبيق آخر الاتصال الذي يحتاجه Crit. أعد تشغيل جهازك وحاول مرة أخرى.
+Press Allow on the PC	اضغط «سماح» على الجهاز
+The PC asks first, so only known phones get in.	الجهاز يسأل أولًا، فلا يدخل إلا هاتف معروف.
+Type the numbers from the PC	اكتب الأرقام الظاهرة على الجهاز
+Open Crit on the PC and go to My PC, then Phone.	افتح Crit على الجهاز ثم «جهازي» ثم «الهاتف».
+Wrong numbers. The PC shows new ones.	الأرقام خطأ. الجهاز يعرض أرقامًا جديدة.
+Open the Phone page in Crit on the PC, then try again.	افتح صفحة الهاتف في Crit على الجهاز ثم جرّب مرة أخرى.
+The PC said no. Try again?	الجهاز قال لا. نجرّب مرة ثانية؟
+Can't reach the PC. It may be off, asleep or on another Wi-Fi.	لا يمكن الوصول إلى الجهاز. ربما هو مطفأ أو نائم أو على واي فاي آخر.
+Jump back in	عُد إلى اللعب
+Latest clips	أحدث المقاطع
+Still running:	ما زالت تعمل:
+Nothing playing	لا توجد لعبة قيد التشغيل
+Starting on the PC…	تبدأ على الجهاز…
+Not started yet. Look at the PC, its store may be asking something.	لم تبدأ بعد. انظر إلى الجهاز، ربما يسأل المتجر عن شيء.
+Can't reach the PC	لا يمكن الوصول إلى الجهاز
+Turn on FPS in Crit on the PC: My PC, then Stats overlay.	شغّل FPS في Crit على الجهاز: «جهازي» ثم «لوحة الأداء».
+Saving clip	جارٍ حفظ المقطع
+Turn on clips in Crit on the PC first.	شغّل المقاطع في Crit على الجهاز أولًا.
+The whole phone saves clips	الهاتف كله يحفظ المقاطع
+Touch anywhere. Push down to go back.	المس أي مكان. اسحب للأسفل للرجوع.
+It's the PC, not the internet. FPS is low.	السبب الجهاز وليس الإنترنت. FPS منخفض.
+The game closed.	أُغلقت اللعبة.
+See it	عرض
+Put Crit on the phone	ضع Crit على الهاتف
+Its own icon, the whole screen and no browser around it.	أيقونة خاصة به، وشاشة كاملة من دون متصفح.
+Download the app	تنزيل التطبيق
+Press Download the app	اضغط على تنزيل التطبيق
+Open the file and press Install. Android may ask to allow apps from the browser first.	افتح الملف واضغط «تثبيت». قد يطلب Android السماح بالتطبيقات من المتصفح أولًا.
+Come back here and press Open the app	عُد إلى هنا واضغط على فتح التطبيق
+Open the app	فتح التطبيق
+Get the newer app	تنزيل التطبيق الأحدث
+The one on this phone is older than the one on the PC.	التطبيق على هذا الهاتف أقدم من الموجود على الكمبيوتر.
+Just this once. After that it updates by itself.	هذه المرة فقط. بعدها يتحدث تلقائيًا.
+Open the file when it's here and press Install.	افتح الملف عند وصوله واضغط على تثبيت.
+The app didn't open. Is it installed?	لم يُفتح التطبيق. هل هو مثبّت؟
+Not now	ليس الآن
+Press Share in Safari, then Add to Home Screen.	اضغط على مشاركة في Safari، ثم على إضافة إلى الشاشة الرئيسية.
+The game	اللعبة
+Nothing is making sound right now.	لا يوجد صوت قيد التشغيل الآن.
+Search games	البحث في الألعاب
+No game by that name.	لا توجد لعبة بهذا الاسم.
+Not in favorites.	ليست في المفضلة.
+Show all	إظهار الكل
+Games show up here once they're found.	تظهر الألعاب هنا بعد العثور عليها.
+Pick for me	اختر لي
+Pick again	اختيار لعبة أخرى
+Last times played	آخر مرات اللعب
+Saved clips and screenshots show up here.	المقاطع ولقطات الشاشة المحفوظة تظهر هنا.
+Save to phone	حفظ في الهاتف
+Send	إرسال
+How big should it be?	ما الحجم الذي تريده؟
+10 MB or less, so it fits in most chats	10 ميغابايت أو أقل، ليناسب معظم الدردشات
+Full quality	جودة كاملة
+Making a small copy	يجري إعداد نسخة صغيرة
+Coming from the PC	قادم من الجهاز
+Ready to send	جاهز للإرسال
+The game's picture	صورة اللعبة
+Trim	قص
+Put the PC to sleep?	وضع الجهاز في السكون؟
+The phone can't wake it up again.	لا يستطيع الهاتف إيقاظه بعدها.
+A game is running. Close it on the PC first.	هناك لعبة تعمل. أغلقها على الجهاز أولًا.
+The PC is going to sleep.	الجهاز ذاهب إلى السكون.
+Turn animations on	تشغيل الحركات
+Turn animations off	إيقاف الحركات
+This phone asks apps to keep still. Battery saver does that too.	هذا الهاتف يطلب من التطبيقات تقليل الحركة. وضع توفير البطارية يفعل ذلك أيضًا.
+Keep the screen on	إبقاء الشاشة مضاءة
+The screen stays on.	الشاشة تبقى مضاءة.
+The screen turns off as usual.	الشاشة تنطفئ كالعادة.
+The clip was closed.	أُغلق المقطع.
+Without the mic	من دون المايك
+Clips this long need {0} free on this disk, and {1} is left. Pick a shorter length or free up space.	المقاطع بهذا الطول تحتاج {0} متاحة على هذا القرص، وبقي {1}. اختر مدة أقصر أو وفّر مساحة.
+Crit couldn't make its recording folder ({0}).	تعذّر على Crit إنشاء مجلد التسجيل ({0}).
+Nothing was recorded yet. Give it a few seconds.	لم يُسجَّل شيء بعد. انتظر بضع ثوانٍ.
+The screen couldn't be recorded ({0}).	تعذّر تسجيل الشاشة ({0}).
+There isn't enough free space on this disk for a copy.	لا توجد مساحة كافية على هذا القرص لإنشاء نسخة.
+The copy didn't come out whole, so it wasn't kept.	لم تكتمل النسخة، لذلك لم تُحفظ.
+It couldn't be made that small. Pick a shorter part or a larger size.	لا يمكن جعله بهذا الصغر. اختر جزءًا أقصر أو حجمًا أكبر.
+Another copy is still being made.	ما زالت نسخة أخرى قيد الإنشاء.
+That's too long to fit in {0} MB. Trim it first, or send it in full quality.	المقطع أطول من أن يتسع في {0} ميغابايت. قصّه أولًا، أو أرسله بجودة كاملة.
+Pick a game's program file (.exe).	اختر ملف برنامج اللعبة (‎.exe).
+This startup app can't be changed here.	لا يمكن تغيير هذا التطبيق من هنا.
+This startup app is protected. Change it in Task Manager.	هذا التطبيق محمي. غيّره من «إدارة المهام».
+That startup app is no longer on this PC.	هذا التطبيق لم يعد على هذا الجهاز.
+NVIDIA OpenGL cache	ذاكرة NVIDIA OpenGL المؤقتة
+AMD graphics cache	ذاكرة AMD المؤقتة للرسوم
+AMD compiler cache	ذاكرة AMD المؤقتة للمترجم
+AMD Vulkan cache	ذاكرة AMD Vulkan المؤقتة
+Windows didn't empty the Recycle Bin.	لم يُفرغ ويندوز سلة المحذوفات.
+The file is too large to be a settings file.	الملف أكبر من أن يكون ملف إعدادات.
+Another program holds this file. Restart Crit to save again.	برنامج آخر يستخدم هذا الملف. أعد تشغيل Crit ليعود الحفظ.
+The file is too large.	الملف كبير جدًا.
+This PC	هذا الجهاز
+The screen can do {0} Hz	الشاشة تقدر على {0} Hz
+It's set to {0} Hz. Turning it up makes every game feel smoother.	هي مضبوطة على {0} Hz. رفعه يجعل كل لعبة أسلس.
+Only {0} left. Games and Windows slow down when it runs out.	بقي {0} فقط. تصبح الألعاب وويندوز أبطأ عندما تنفد المساحة.
+Memory is almost all in use	الذاكرة ممتلئة تقريبًا
+Close a few apps before the next game.	أغلق بعض التطبيقات قبل اللعبة القادمة.
+The PC is ready	الجهاز جاهز
+Screen, drive and memory are fine.	الشاشة والقرص والذاكرة تمام.
+Epic Games opened. In Library, pick the three dots on the game, then Uninstall.	فُتح Epic Games. في المكتبة، اضغط النقاط الثلاث على اللعبة ثم Uninstall.
+Crit couldn't tell which app that game is, so nothing was removed.	لم يعرف Crit أي تطبيق هو هذه اللعبة، لذلك لم يُحذف شيء.
+Windows couldn't start the removal ({0}).	تعذّر على ويندوز بدء الإزالة ({0}).
+Windows says that game is already gone.	يقول ويندوز إن هذه اللعبة أُزيلت من قبل.
+Windows couldn't uninstall it. Close the game and the Xbox app, then try again.	تعذّر على ويندوز إزالتها. أغلق اللعبة وتطبيق Xbox ثم حاول مرة أخرى.
+Couldn't reach the update server.	تعذّر الوصول إلى خادم التحديث.
+The update server's answer was cut off.	انقطع رد خادم التحديث.
+The update information didn't look right, so nothing was downloaded.	بدت معلومات التحديث غير صحيحة، لذلك لم يُنزَّل شيء.
+The update information didn't look right.	بدت معلومات التحديث غير صحيحة.
+Couldn't make the updates folder ({0}).	تعذّر إنشاء مجلد التحديثات ({0}).
+Couldn't download the update.	تعذّر تنزيل التحديث.
+Couldn't save the update ({0}).	تعذّر حفظ التحديث ({0}).
+The download stopped. It will try again later.	توقف التنزيل. سيحاول مرة أخرى لاحقًا.
+The download didn't match what was expected, so it was deleted.	لم يطابق التنزيل المتوقع، لذلك حُذف.
+Update the game, then verify or repair its files in its store. Using mods? Try without them.	حدّث اللعبة، ثم تحقق من ملفاتها أو أصلحها من متجرها. تستخدم مودات؟ جرّب من دونها.
+It stopped responding	توقفت عن الاستجابة
+This usually means the game got stuck loading or waiting for something.	يعني هذا غالبًا أن اللعبة علقت أثناء التحميل أو انتظار شيء ما.
+Keeps happening? Restart the PC. {0}	يتكرر؟ أعد تشغيل الجهاز. {0}
+This usually means a problem with the {0} graphics driver, or the game asking too much of it.	يعني هذا غالبًا مشكلة في تعريف كرت الشاشة {0}، أو أن اللعبة تطلب منه فوق طاقته.
+It stopped while drawing	توقفت أثناء الرسم
+This usually means a problem between the game and the graphics driver.	يعني هذا غالبًا مشكلة بين اللعبة وتعريف كرت الشاشة.
+It stopped in another app's overlay	توقفت بسبب نافذة تطبيق آخر فوقها
+This usually means the {0} overlay and the game don't get along.	يعني هذا غالبًا أن نافذة {0} فوق اللعبة لا تتوافق معها.
+Turn off the {0} overlay for this game and try again.	أوقف نافذة {0} لهذه اللعبة وحاول مرة أخرى.
+A game file couldn't be read	تعذّرت قراءة أحد ملفات اللعبة
+This usually means the drive had trouble reading, or was disconnected.	يعني هذا غالبًا أن القرص واجه صعوبة في القراءة أو انفصل.
+Check that the game's drive is connected, then verify or repair the game in its store.	تأكد من أن قرص اللعبة موصول، ثم تحقق من ملفات اللعبة أو أصلحها من متجرها.
+It couldn't start	لم تستطع البدء
+This usually means a file the game needs is missing or damaged.	يعني هذا غالبًا أن ملفًا تحتاجه اللعبة ناقص أو تالف.
+Verify or repair the game in its store, then restart the PC.	تحقق من ملفات اللعبة أو أصلحها من متجرها، ثم أعد تشغيل الجهاز.
+It asked for something the processor can't do	طلبت اللعبة شيئًا لا يقدر عليه المعالج
+This usually means the game needs a newer processor, or an overclock isn't stable.	يعني هذا غالبًا أن اللعبة تحتاج معالجًا أحدث، أو أن كسر السرعة غير مستقر.
+Check the game's requirements. Overclocked processor or memory? Try normal speeds.	راجع متطلبات اللعبة. المعالج أو الذاكرة مكسورة السرعة؟ جرّب السرعة العادية.
+It ran out of memory	نفدت الذاكرة
+This usually means other apps were using too much memory.	يعني هذا غالبًا أن تطبيقات أخرى كانت تستخدم ذاكرة كثيرة.
+Close other apps first. Boost can do that.	أغلق التطبيقات الأخرى أولًا. Boost يتكفل بذلك.
+The game closed with an error	أُغلقت اللعبة بسبب خطأ
+This usually means a bug in the game, a damaged file or a mod.	يعني هذا غالبًا خللًا في اللعبة أو ملفًا تالفًا أو مودًا.
+Windows keeps the crash log.	يحتفظ ويندوز بسجل العطل.
+That screen isn't connected anymore.	تلك الشاشة لم تعد متصلة.
+The screen didn't take it. Try it in Windows' display settings.	لم تقبل الشاشة ذلك. جرّب من إعدادات العرض في ويندوز.
+The clip couldn't be saved	تعذّر حفظ المقطع
+Windows wouldn't go to sleep.	تعذّر على ويندوز الدخول في وضع السكون.
+Windows didn't turn off. Try it from Start.	لم يُغلق Windows. جرّب من قائمة «ابدأ».
+Windows couldn't open that. The store it belongs to may not be installed.	تعذّر على ويندوز فتح ذلك. ربما المتجر الذي يخصه غير مثبّت.
+Windows couldn't start it ({0}).	تعذّر على ويندوز تشغيله ({0}).
+Windows couldn't start the game's uninstaller.	تعذّر على ويندوز بدء برنامج إزالة اللعبة.
+Windows couldn't ask for permission ({0}).	تعذّر على ويندوز طلب الإذن ({0}).
+Windows didn't make the change (code {0}).	لم ينفذ ويندوز التغيير (الرمز {0}).
+It couldn't be copied ({0}).	تعذّر نسخه ({0}).
+Updated and ready to play	تم التحديث وجاهزة للعب
+{0} games are updated	تم تحديث {0} من الألعاب
+Installed and ready to play	تم التثبيت وجاهزة للعب
+{0} is almost full	{0} على وشك الامتلاء
+{0} left. See what can go	بقي {0}. شاهد ما يمكن حذفه
+Back to {0}	العودة إلى {0}
+Customize the bar	تخصيص الشريط
+Turn this bar off	إيقاف هذا الشريط
+Boost is on	Boost يعمل
+From the next game on	بدءًا من اللعبة القادمة
+WARP didn't turn off. Its own window can do it.	لم يتوقف WARP. يمكن إيقافه من نافذته.
+That's already back.	هذا عاد كما كان بالفعل.
+“{0}” is already used by another shortcut.	«{0}» مستخدم في اختصار آخر.
+Windows didn't say which picture is on the desktop.	لم يحدد ويندوز صورة سطح المكتب.
+Pick a background	اختر خلفية
+Pick a Crit backup	اختر نسخة احتياطية من Crit
+The old app's data folder isn't on this PC.	مجلد بيانات التطبيق القديم ليس على هذا الجهاز.
+That game isn't in the library anymore.	هذه اللعبة لم تعد في المكتبة.
+{0} is already running.	{0} تعمل بالفعل.
+Windows wouldn't switch to the game. Press Alt Tab to go back to it.	لم ينتقل ويندوز إلى اللعبة. اضغط Alt Tab للعودة إليها.
+Windows didn't let Crit close it. Press Ctrl Shift Esc and end it there.	لم يسمح Windows لـ Crit بإغلاقها. اضغط Ctrl Shift Esc وأنهِها من هناك.
+That game opens one window at a time.	هذه اللعبة تفتح نافذة واحدة فقط في كل مرة.
+Steam isn't installed on this PC.	Steam غير مثبّت على هذا الجهاز.
+Close {0} first. Switching accounts restarts Steam.	أغلق {0} أولًا. تبديل الحسابات يعيد تشغيل Steam.
+Switch that store's account in its own app.	بدّل حساب هذا المتجر من تطبيقه.
+Keep the name under 120 letters.	اجعل الاسم أقل من 120 حرفًا.
+This game's folder isn't known.	مجلد هذه اللعبة غير معروف.
+This store has no page to open.	هذا المتجر ليس له صفحة لفتحها.
+Pick the game's program	اختر برنامج اللعبة
+Pick a Steam library folder	اختر مجلد مكتبة Steam
+Only games added by hand can be removed here. Hide the others.	الألعاب المضافة يدويًا فقط تُزال من هنا. أخفِ غيرها.
+Close {0} first, then uninstall it.	أغلق {0} أولًا، ثم أزل تثبيتها.
+{0} is uninstalled.	أُزيل تثبيت {0}.
+Ubisoft Connect is asking about uninstalling {0}.	يسألك Ubisoft Connect عن إزالة {0}.
+Steam is asking about uninstalling {0}.	يسألك Steam عن إزالة {0}.
+{0}'s uninstaller is open. Follow its steps.	فُتح برنامج إزالة {0}. اتبع خطواته.
+Installed apps is open. Find {0} there and pick Uninstall.	فُتحت صفحة التطبيقات المثبّتة. ابحث عن {0} واختر إزالة التثبيت.
+Pick a picture	اختر صورة
+That day doesn't exist.	هذا اليوم غير موجود.
+Pick an app for Boost to close	اختر تطبيقًا ليغلقه Boost
+Windows didn't say where the pictures folder is.	لم يحدد ويندوز مكان مجلد الصور.
+The video couldn't be made.	تعذّر إعداد الفيديو.
+Paste the report here with Ctrl V, then press Send.	ألصق البلاغ هنا بـ Ctrl V ثم اضغط إرسال.
+{0} is still running. Close it first.	{0} ما زالت قيد التشغيل. أغلقها أولًا.
+Off here: this game has {0}	متوقفة هنا: هذه اللعبة فيها {0}
+Windows didn't show the crosshair. Restart Crit and try again.	لم يُظهر Windows علامة التصويب. أعد تشغيل Crit وحاول مرة أخرى.
+A part of Crit is missing. Install Crit again.	جزء من Crit مفقود. ثبّت Crit مرة أخرى.
+Windows downloads	تنزيلات Windows
+Something went wrong inside Crit ({0}).	حدث خطأ داخل Crit ({0}).
+Crit couldn't open, even in safe mode.\n\n{0}\n\nRestarting the PC often fixes this. Open the folder with Crit's log?	تعذّر فتح Crit، حتى في الوضع الآمن.\n\n{0}\n\nإعادة تشغيل الجهاز تحل هذا غالبًا. هل تريد فتح المجلد الذي فيه سجل Crit؟
+Crit couldn't open.\n\n{0}\n\nTry again in safe mode? It starts the screens fresh, without the graphics card.	تعذّر فتح Crit.\n\n{0}\n\nهل تريد المحاولة في الوضع الآمن؟ يبدأ الشاشات من جديد بدون كرت الشاشة.
+Crit needs Microsoft Edge WebView2, a free part of Windows that draws its screens. It isn't on this PC (or it was removed).\n\nOpen the download page now? Open Crit again once it's installed.	يحتاج Crit إلى Microsoft Edge WebView2، وهو جزء مجاني من ويندوز يرسم شاشاته. وهو غير موجود على هذا الجهاز (أو أُزيل).\n\nهل تريد فتح صفحة التنزيل الآن؟ افتح Crit مرة أخرى بعد تثبيته.
+Quit Crit	إنهاء Crit
+Its screens didn't load.	لم تُحمَّل شاشاته.
+Windows said: {0}	قال ويندوز: {0}
+Start a game from Crit first.	شغّل لعبة من Crit أولًا.
+Windows' firewall is keeping phones out. Allow Crit and try again.	يمنع جدار حماية ويندوز الهواتف من الدخول. اسمح لـ Crit وحاول مرة أخرى.
+The PC isn't on a home network. Put it on the same Wi-Fi or router as the phone.	الجهاز ليس على شبكة منزلية. ضعه على نفس الواي فاي أو الراوتر مع الهاتف.
+FPS is off in Crit	خيار FPS متوقف في Crit
+The graphics card is at {0}. Give the PC some air.	حرارة كرت الشاشة {0}. الجهاز يحتاج إلى هواء.
+The game isn't running anymore.	لم تعد اللعبة قيد التشغيل.
+Crit Setup	تثبيت Crit
+Uninstall Crit	إزالة تثبيت Crit
+Choose where to install Crit	اختر مكان تثبيت Crit
+This window removes Crit.	هذه النافذة تزيل Crit.
+Adding to Settings, Apps	جارٍ الإضافة إلى الإعدادات، التطبيقات
+Replacing Anti-Gravity	جارٍ استبدال Anti-Gravity
+Setup stopped unexpectedly. Try again.	توقف التثبيت فجأة. حاول مرة أخرى.
+This window installs Crit.	هذه النافذة تثبّت Crit.
+Removing shortcuts	جارٍ إزالة الاختصارات
+Removing files	جارٍ إزالة الملفات
+Removing the data	جارٍ إزالة البيانات
+Removing stopped unexpectedly. Try again.	توقفت الإزالة فجأة. حاول مرة أخرى.
+Crit isn't installed yet.	Crit غير مثبّت بعد.
+It couldn't be opened ({0}).	تعذّر فتحه ({0}).
+“{0}” needs Ctrl, Alt or Shift with it, so typing in games doesn't set it off. F keys work on their own.	«{0}» يحتاج معه Ctrl أو Alt أو Shift حتى لا تشغّله الكتابة داخل الألعاب. أزرار F تعمل وحدها.
+“{0}” isn't a shortcut Crit understands.	«{0}» ليس اختصارًا يفهمه Crit.
+{0} is already used by another app.	{0} مستخدم في تطبيق آخر.
+No screenshot	لا توجد لقطة
+Last {0}	آخر {0}
+No clip	لا يوجد مقطع
+Saved, but it couldn't be read back.	حُفظ، لكن تعذّرت قراءته.
+The clip stopped unexpectedly.	توقف المقطع فجأة.
+The screenshot stopped unexpectedly.	توقفت لقطة الشاشة فجأة.
+Windows has to let Crit count frames first. That's on the Stats overlay page.	يجب أن يسمح Windows لـ Crit بحساب الإطارات أولًا. تجد ذلك في صفحة لوحة الأداء.
+Boost test done	انتهى اختبار Boost
+No real difference with Boost	لا فرق حقيقي مع Boost
+The game changed too much to tell	تغيّرت اللعبة كثيرًا فلم تتضح النتيجة
+The game closed before the test was done.	أُغلقت اللعبة قبل انتهاء الاختبار.
+The power plan was changed during the test.	تغيّرت خطة الطاقة أثناء الاختبار.
+Windows already runs on its fastest power plan, and Crit leaves games with anti-cheat alone. There's nothing to compare.	يعمل Windows أصلًا على أسرع خطة طاقة، وCrit لا يلمس الألعاب المحمية ضد الغش. لا يوجد ما نقارنه.
+The game wasn't on the screen, so the test stopped.	لم تكن اللعبة على الشاشة، فتوقف الاختبار.
+Boost test: {0} minutes. Stay around the same spot.	اختبار Boost: ‏{0} دقائق. ابقَ قرب المكان نفسه.
+Too few frames could be counted in this game.	عدد الإطارات التي أمكن حسابها في هذه اللعبة قليل جدًا.
+Another app holds the keys this test needs. Close it and try again.	تطبيق آخر يستخدم الأزرار التي يحتاجها هذا الاختبار. أغلقه وحاول من جديد.
+Both runs are in	المرتان جاهزتان
+Boost has nothing to change for this game on this PC, so both runs would be the same.	ليس لدى Boost ما يغيّره لهذه اللعبة على هذا الجهاز، فستكون المرتان متطابقتين.
+That run didn't count. Back to the start of the scene, then press {0}.	لم تُحسب تلك المرة. عد إلى بداية المشهد ثم اضغط {0}.
+Go to the start of a scene, then press {0} and play it for {1} seconds.	اذهب إلى بداية مشهد، ثم اضغط {0} والعبه لمدة {1} ثانية.
+Boost is on now. Play the same scene again and press {0} at its start.	Boost يعمل الآن. العب المشهد نفسه مرة أخرى واضغط {0} عند بدايته.
+Nobody started the next run, so the test stopped.	لم تبدأ المرة التالية، فتوقف الاختبار.
+Close the game first. The update goes in after.	أغلق اللعبة أولًا. التحديث يُثبَّت بعدها.
+There's no update ready yet.	لا يوجد تحديث جاهز بعد.
+The update couldn't start ({0}).	تعذّر بدء التحديث ({0}).
+Cloudflare WARP couldn't connect.	تعذّر اتصال Cloudflare WARP.

@@ -161,7 +161,7 @@
 
 /* A game on its way: everything steps back and its picture has the screen */
 .co.busy :is(.co-row, .co-cards, .co-hints, .co-tabs, .co-panel, .co-scrim, .co-grid, .co-find, .co-facts) { opacity: 0; transition: opacity 420ms ease-out; pointer-events: none; }
-.app.on-console:has(.co.busy) .behind-shade { opacity: 0.55; } .co .co-about { transition: translate 700ms cubic-bezier(0.2, 0.8, 0.2, 1); } .co.busy .co-about { translate: 0 14em; }
+.app.on-console:has(.co.busy) .behind-shade { opacity: 0.4; } .app.on-console:has(.co) .behind-all { transition: transform 1600ms cubic-bezier(0.16, 1, 0.3, 1); } .app.on-console:has(.co.busy) .behind-all { transform: scale(1.07); } .co .co-about { transition: translate 700ms cubic-bezier(0.2, 0.8, 0.2, 1); } .co.busy .co-about { translate: 0 14em; }
 .co-start { position: absolute; z-index: 6; inset-inline-start: var(--pad); bottom: 5.4em; width: 30em; display: grid; gap: 0.8em; animation: fade-in 420ms 240ms ease-out both; }
 .co-start b { font: 750 1.7em/1.2 var(--display); } .co-start span { color: rgba(255, 255, 255, 0.74); font-size: 1.1em; }
 .co-start i { height: 0.28em; border-radius: 1em; background: rgba(255, 255, 255, 0.2); overflow: hidden; } .co-start i::before { content: ""; display: block; height: 100%; border-radius: inherit; background: var(--grad); transform-origin: var(--start) 50%; animation: co-load 14s cubic-bezier(0.1, 0.7, 0.2, 1) both; }
@@ -177,3 +177,11 @@
 /* A message in console mode: big enough for a sofa, and away from the sections. */
 .app.on-console .toasts { inset-inline: auto var(--co-pad, 44px); top: auto; bottom: 5.6vh; align-items: flex-end; }
 .app.on-console .toast { min-height: 3.4em; max-width: 34em; font-size: clamp(15px, 0.95vw, 22px); } .app.on-console .toast-text { font-size: 1em; } .app.on-console .toast-detail { font-size: 0.86em; }
+
+/* Crit's menu over a game: big rows, read from the sofa. */
+.qk { max-width: 520px; gap: 12px; padding: 24px; animation: qk-in 180ms cubic-bezier(.2, .8, .2, 1); } @keyframes qk-in { from { opacity: 0; transform: translateY(14px) scale(.98); } }
+.qk h2 { margin: 0 8px; font: 700 26px/1.15 var(--display); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.qk-rows { display: grid; gap: 4px; } .qk-row { display: flex; align-items: center; gap: 16px; min-height: 58px; padding: 0 18px; border-radius: var(--r); color: var(--text-2); font-size: 19px; font-weight: 600; text-align: start; transition: background 110ms, color 110ms, transform 140ms cubic-bezier(.2, .8, .2, 1); }
+.qk-row .ic { width: 24px; height: 24px; flex: none; } .qk-row.on { background: var(--grad); color: var(--a-ink); transform: scale(1.02); } .qk-row.off { opacity: .5; }
+.qk-row .range { width: 190px; } .qk .mx-bad { margin: 0 8px; min-height: 1.4em; font-size: 15px; }
+@media (prefers-reduced-motion: reduce) { .qk { animation: none; } .qk-row { transition: none; } .qk-row.on { transform: none; } }

@@ -1,0 +1,2121 @@
+That didn't work. Try again?
+That came back weird. Try again?
+played in {0} [[0|game|games]] over {1} [[1|day|days]]
+New pick, so the old video stopped.
+Copied
+Ready to paste in a chat. Also saved in {0}.
+Video saved
+Couldn't make the picture.
+Picture saved
+Here's the picture
+Show it off
+Copy it into a chat, or save it for later.
+Send as
+Video
+Picture
+Making the video
+Copy video
+Copy picture
+Stop
+Save video
+Save picture
+Close
+Turn the sound off
+Turn the sound on
+Which 8 seconds
+{0} FPS
+Without
+With Boost
+Average FPS
+1% low
+Hitches
+Give or take {0}%.
+Home
+All games
+Favorites
+Play Later
+Clips
+Close game
+Close it? Press again
+Force close
+Not saved is lost. Press again
+Favorite
+First on Home
+Boost for this game
+Open its page in the window
+Volume
+Menu sounds · {0}%
+Boost in games
+Stats overlay in games
+Controller vibration
+Back to the window
+Sleep
+Restart
+Restart? Press again
+Shut down
+Shut down? Press again
+Last played {0}
+Not played yet
+{0} played
+Console mode
+Sections
+Back
+Next
+Select
+Delete
+Space
+Watch
+Sound and power
+Play
+Game options
+Open
+Clips and stats
+Search
+Window
+Starting {0}
+Playing now
+You played {0}
+Not open yet
+{0} [[0|game|games]]
+No games yet
+Games
+{0}% slower than usual
+{0}% faster than usual
+As fast as usual
+Last time, {0}
+How it ran
+Time played
+{0} this week
+Not this week
+Pause
+Others
+Controller battery: empty
+Controller battery: low
+Controller battery: half full
+Controller battery: full
+Find a game
+No game by that name
+That file isn't a picture Crit can show.
+Game Mode
+Windows puts the game first and leaves updates for later.
+Faster windowed games
+Less delay in borderless and windowed games.
+No Windows background recording
+Windows stops recording every game. Clips here still work.
+Steady mouse aim
+No mouse acceleration. Same move, same turn, every time.
+No Sticky Keys pop-up
+Mash Shift all you like, no pop-up. Turn on all skips this one.
+Faster menus
+Windows menus open right away.
+No window animations
+Windows open and minimize instantly.
+Close frozen apps sooner
+Windows gives a frozen app 2 seconds, not 5.
+No suggestions or ads
+No tips, app suggestions or promoted apps in Start, Settings and the lock screen.
+No web results in Start
+Start only searches this PC.
+No error reports or feedback prompts
+Windows stops sending crash reports and asking for feedback.
+Less data for ads
+Turns off the advertising ID and tailored experiences.
+You
+Everyone on this PC
+Clips only work in a game. Start one, then press the clip key.
+Closing Crit
+Copying files
+Adding to the Start menu
+Done
+Everything
+Game
+Game and mic
+Other apps
+Mic
+That clip is gone.
+It stopped in the graphics driver
+Update the graphics driver and restart. Overclocked graphics card? Try it at normal speed.
+Main screen
+Ready, but it could be faster
+Memory (RAM) runs at {0} MT/s, but it can do {1}.
+Start a game first, then test it here.
+Memory (RAM) runs at {0} MT/s, but it can do {1}
+One setting is off. Restart, press Delete or F2 as the PC starts, find XMP, EXPO or DOCP, switch it on, then save and exit.
+The screen runs at {0} Hz but can do {1} Hz
+Games can't show more frames than the screen does.
+Set to {0} Hz
+Open apps hold {0} of the graphics card's memory
+That's {0}. The card has {1}, and games stutter when it's full. Boost can close them for a game and open them again after.
+{0} and {1}
+Let Boost close them
+Background apps slow games down. Boost can close them for a game.
+Boost
+Windows records every game in the background
+It keeps the graphics card busy for nothing. Clips here do the same job, so that one can go.
+Turn it off
+Games are on fast drives
+Full power in games, thanks to Boost
+Game Mode is on
+That file is gone.
+Temporary files
+App leftovers, over a day old.
+DirectX graphics cache
+Games just make it again.
+NVIDIA graphics cache
+Old crash reports
+From app crashes, over a week old.
+Rarely went below
+Hottest
+Hottest the graphics card got
+In a game
+Make games run better
+See the FPS
+Stop lag
+Find out why a game stutters
+Save what just happened
+One key saves a clip. They all land in Clips.
+Add a crosshair
+Around Crit
+Change how Crit looks
+Colors, backgrounds, fonts and menus.
+Keep a small bar on the desktop
+The clock, music, FPS and quick buttons.
+Show the Crit bar
+Play from the couch
+Console mode, for a TV and a controller.
+Connect a phone
+Free up space
+Change Steam accounts
+Start here
+The last game is one press away. Free games and news are right below it.
+Every game, one place
+Games from every store on this PC show up by themselves. Right-click one for more.
+Great moments, saved
+One key in a game saves what just happened. It lands here, ready to cut and share.
+Everything for playing
+Boost, the FPS overlay, the crosshair and help with lag are all in here.
+Can't find something?
+Type what it's for, like FPS or lag. Ctrl+K opens this from anywhere.
+Lost? Press this
+It lists what Crit can do, by what it's for. The tour is in there too.
+What do you want to do?
+Show me around
+Skip
+Normal
+Lock in
+Talk
+{0} volume
+Muted
+Unmute
+Mute
+Sound
+Kept for {0}
+No game running
+Every app back to how it was before this game
+Put back
+Quick modes
+Nothing is playing sound right now.
+Stats
+Crosshair
+Screenshot
+Save clip
+Clips only work in a game
+Open another window
+Game page
+Remove from Favorites
+Add to Favorites
+Remove from Play Later
+Add to Play Later
+Lists…
+Select several
+Unpin from Launchpad
+Pin to Launchpad
+Rename
+Change pictures
+Open install folder
+Open in {0}
+Show in Games
+Hide
+Uninstall…
+Remove from Crit
+Remove {0}?
+The game stays on the PC, and its playtime stays in Stats.
+Remove
+Steam asks one more time.
+Epic Games opens. Uninstall it there.
+Ubisoft Connect asks one more time.
+This takes a moment.
+Its own uninstaller opens and asks one more time.
+Uninstall {0}?
+Takes the game off this PC and frees {0}. Playtime stays in Stats. {1}
+Takes the game off this PC. Playtime stays in Stats. {0}
+Uninstall
+Use a crosshair in {0}?
+{0} uses {1}. Anti-cheat can see anything drawn over the game, and some games don't allow crosshair overlays in their rules. Crit only draws a shape and never reads or changes the game, but a ban is decided by the game's makers, not by Crit. Turn it on only if you accept that risk. You can turn it off again here at any time.
+Got it, turn it on
+Only shows here. The store keeps its own name.
+Use the store's name
+Cancel
+Save
+Cover
+Tall picture on cards
+Background
+Wide picture behind the game page
+Logo
+The game's name, drawn on the background
+Pictures
+Find the real cover, or pick any picture.
+Choose…
+Use the store's
+Game name
+Find covers
+No store knows that one. Try a shorter name.
+Use the cover of {0} from {1}
+This is the start of the post.
+Read more
+Played {0}
+Has this game
+Hasn't played it on this PC
+Signed in
+Steam will ask for its password
+Switch and play
+Play {0} as…
+Picking another account restarts Steam, then starts the game.
+Other accounts on this PC ({0})
+Remember for this game
+Change it on the game's page.
+1 game here
+{0} games here
+used {0}
+Signs in next
+Steam will ask for its password.
+Switching…
+Switch
+Couldn't read the accounts
+Try again
+No Steam accounts yet
+Steam isn't installed
+Sign in to Steam once with each account and keep Remember me on.
+Install Steam to switch accounts here.
+Switching restarts Steam. Passwords stay with Steam, Crit never sees them.
+Other games
+Press Play in its launcher again to open another window.
+Open another
+Switch between up to five accounts in Roblox's own menu.
+Open Roblox
+Sign out and back in inside Epic.
+Open Epic Games
+Stats overlay
+Phone
+Open Crit
+Buttons on the bar
+Move it back
+Move it on
+Take it off
+No buttons on it. Add some below.
+Press a button on the bar to move it or take it off.
+Six fit. Take one off to add another.
+Delete this clip?
+Delete this screenshot?
+Delete {0} files?
+It goes to the Recycle Bin, just in case.
+They go to the Recycle Bin, just in case.
+Couldn't read the clips
+{0} free
+Clips {0}, screenshots {1}
+{0} used
+{0} [[0|clip|clips]]
+{0} [[0|screenshot|screenshots]]
+Recording is off
+Recording
+Couldn't check the recorder
+Ready to record
+Save moments after they happen
+{0} saves the last {1}
+Starts with the game. {0} saves a clip
+Turn on
+Recording settings
+Take a screenshot
+Open the folder
+A clip holds the last
+{0} s
+{0} min
+Sits on the disk while the game runs, gone when it closes.
+Up to {0} on the disk while the game runs, gone when it closes.
+Record in games
+Smoothness
+Record the mic
+Saved on its own, so a clip can still go without it.
+Quality
+Standard
+High
+Sound when a clip is saved
+Game, voice chat and mic are saved apart. Open a clip and pick what stays.
+Something crazy happens. Save it after.
+Just play. When something's worth keeping, press:
+Saves the last {0}, right here.
+Something good happened? Press a key after, and it's saved. No account, no watermark, and nothing leaves this PC.
+Turn on recording
+Newest clip
+Newest screenshot
+View
+Share
+Screenshots
+Show
+Find by name or game
+Clear
+Newest
+Longest
+Largest
+Sort
+No favorites yet
+Press the heart on a clip or screenshot to keep it here.
+No screenshots yet
+Take one in a game and it shows up here.
+No clips yet
+Save one in a game and it shows up here.
+Nothing matches
+Try another word, or look at everything.
+Show everything
+Clip
+Show in folder
+Selected
+Done (Esc)
+Pick clips and screenshots
+{0} selected · {1}
+Select all
+Remove from favorites
+Making your copy
+Ready to share
+Copy file
+Couldn't make the copy
+Add to favorites
+Copy the file, to paste it in a chat
+Desktop
+Today
+Yesterday
+Jungle
+Desert
+Snow
+Night
+Classic
+Pinpoint
+Tight
+Sniper
+Halo
+Frame
+Arrow
+Neon
+Off in {0}: it has {1}. Turn it on below.
+It's on the screen now. Covered by the game? Set the game to borderless or windowed.
+Can't see it in a game? Press Show now, or set the game to borderless or windowed.
+Hide it
+Show now
+Its real size in a game
+Real size
+On in games
+Show it in games
+In every game without anti-cheat.
+Show the crosshair in games
+Shape
+Remove the background
+Works best when it's one plain color.
+How much
+Another picture
+Pencil color
+Color
+Size
+Length
+Height
+Thickness
+Gap
+Center dot
+Rotate
+Glow
+Strength
+Outline
+Easy to see on anything.
+Width
+Rounded ends
+Position
+For games that don't aim at the exact middle.
+Left, right
+Up, down
+Color {0}
+Any color
+Drawing grid. Arrow keys move, Space draws, Delete erases.
+Drawing tools
+Draw
+Erase
+No mirror
+Left and right
+All sides
+Undo (Ctrl+Z)
+Undo
+A picture is too big for a code. Send the picture itself, and a friend can use it the same way.
+Code copied. A friend can paste it right here.
+Windows blocked the copy. Try again.
+New crosshair, done
+The old one is saved next to it.
+That code is a look. Paste it in Customize, under Share.
+No crosshair in there. Copy the whole code or link and try again.
+Copy code
+Paste a code or a link
+Code or link
+Use
+From a friend
+Your crosshair
+Remove this crosshair
+Crosshair deleted
+{0} is the most. Delete one first.
+Saved
+Save this one
+Off in games with anti-cheat
+Some don't allow overlays. Read the warning, then turn it on per game.
+No game here has anti-cheat that Crit knows of.
+On anyway. Press to turn off.
+Off. Press to turn on.
+On
+Off
+Discover
+Checked {0}
+Checking…
+Check again
+Couldn't reach the news
+Couldn't load the free games.
+Game news
+Couldn't load the news.
+No news lately
+Quiet lately. No posts in the last two months.
+News from Steam games shows up here.
+Already got it: {0}
+Already got {0}, in another edition
+Free now
+Free games
+From the Epic Games Store
+Free to keep
+Already yours. It's in Games.
+Ends in {0}
+See it in the store
+Get it
+No free games right now.
+Already yours
+Free in {0}
+Opens in your browser
+Also free
+Coming up
+This game isn't here anymore
+Maybe it was uninstalled or moved.
+Back to Games
+Playing for {0}
+Hidden
+Another window
+Add to a list
+Pick this game's official pictures
+Find its cover
+More
+Steam is downloading it.
+See in Steam
+It's paused. Resume it in Steam.
+Resume in Steam
+Steam waits for Play. Start it now and skip the wait later.
+Start in Steam
+No playtime yet
+Counts as long as Crit is running, however the game starts.
+Counted by {0}
+Counted by Crit
+Last 7 days
+None
+Sessions
+Since {0}
+The week before
+{0} weeks ago
+12 weeks ago
+This week
+{0}: {1} FPS, rarely below {2}
+Check for stutter
+ and 
+{0} [[0|switch|switches]]
+{0} is on now
+{0} is off now
+From Tune-up. Easy to switch back there.
+Plugged in now
+On battery, Windows slows the PC down to save power.
+Memory (RAM) got faster: {0} to {1} MT/s
+Games that wait for the processor gain the most from it.
+The graphics card runs cooler: {0}°C to {1}°C
+A cooler card can run faster for longer.
+The screen went from {0} Hz to {1} Hz
+With VSync on, a game never goes faster than your screen.
+New graphics driver: {0} to {1}
+New drivers often make new games faster.
+The game updated
+Its makers may have made it lighter.
+Windows updated
+It changed since the slower session.
+The screen went from {0}×{1} to {2}×{3}
+Fewer pixels take less work.
+Boost was on this time
+It was off when the game ran slower.
+The PC was on battery
+Windows slows things down to save power. Plug it in for games.
+Memory (RAM) got slower: {0} to {1} MT/s
+Happens a lot after a BIOS update. Turn XMP or EXPO back on in the BIOS.
+The graphics card got hotter: {0}°C to {1}°C
+Clean out the dust and check that the fans spin.
+Set it back in Windows Settings, under Display, Advanced display.
+Was it fine before? Go back to the older one.
+New versions can run slower at first, or reset the graphics settings.
+A restart helps when an update hasn't finished yet.
+More pixels take more work. Try a lower resolution in the game.
+Boost was off this time
+It was on when the game ran well.
+What changed since {0}, when it ran slower
+What changed since {0}, when it ran well
+Nothing that shows: same game version, same graphics driver, same Windows. Maybe the map, the server or another app.
+Clips and screenshots
+See it in Clips
+See all {0} in Clips
+News
+On this PC
+Not known
+Folder
+Steam app
+Open folder
+Why did it crash?
+Windows has no crash or freeze on record for this one.
+anti-cheat Crit couldn't check for
+Default: on
+Default: off
+Has {0}
+Couldn't check for anti-cheat.
+Default
+Stays open for this game
+Closes when this game starts
+stays open
+Closes for this game only. Press to keep it open
+Close it when this game starts
+When you play it
+Closes for this game
+Only for this game
+No other apps are running.
+Default follows My PC and Clips. On or Off is just for this game.
+Use Cloudflare WARP
+On when the game is started here, off when it closes. Discord and downloads drop for a moment when it switches. Ping can go down or up, and a few games don't allow it.
+Play switches Steam to {0}.
+Play asks when more than one account has it.
+Steam account
+Steam account for this game
+Ask
+Has played this game here
+Hasn't played this game on this PC
+Checking for new games…
+{0} on this PC · checked {1}
+{0} on this PC
+Check again (F5)
+Add a game
+Can't decide? Get a random one from here
+Surprise me
+All
+Make, rename, order or delete lists
+New list
+Edit lists
+Just start typing
+Every store
+Store
+Group
+Reverse the order
+Cover size
+Layout
+Covers
+List
+Couldn't load the games.
+Nothing by that name
+No game here matches “{0}”.
+Open a game's menu and add it to Favorites.
+Nothing in Play Later
+Open a game's menu and save it for later.
+Nothing hidden
+Hidden games show up here.
+This list is empty
+Point at a game's cover, press the check mark, then choose Add to list.
+No games here
+Check again, or add one by hand.
+Show all games
+{0} in total
+{0}, open game page
+Select {0}
+Play {0}
+Stores
+{0} stores on this PC
+No games
+Not installed
+Missing a game? Press Check again after installing it, or Add a game to pick its program. Steam libraries on other drives can be added in Preferences.
+Pinned
+Ready to play
+Continue playing
+What Boost does in a game
+Pick apps to close for games
+Boost closes 1 app
+Boost closes {0} apps
+Your games
+Updating
+Update waiting
+Steam is downloading the update.
+The update is paused. Resume it in Steam.
+Steam holds this update until Play. Start it now and skip the wait later.
+1 game has an update waiting
+{0} games have updates waiting
+Almost done
+{0} left to download
+{0} to download · {1} not started
+Update in Steam
+Your PC
+See how
+Open display settings
+Set up Boost
+{0}: {1} of memory right now. Boost can free it for games.
+{0} Boost closes {1} [[1|app|apps]] for games.
+Choose apps
+Open My PC
+Couldn't load the playtime
+Open Stats to try again.
+Most played: {0}
+Play something and it shows here.
+Couldn't check
+Open Discover to check again.
+Nothing free right now
+{0} is free in {1}.
+Free on Epic Games. Time left: {0}.
+Free on Epic Games, with {0} more. Time left: {1}.
+All news
+Finding your games…
+No games found yet
+Steam, Epic Games, Xbox, Battle.net and more are found on their own. Anything else goes in by hand.
+{0} found
+Updating, {0} to go
+Unpacking the update
+Update paused, {0} to go
+Update paused
+{0} update waiting
+Paused
+Update
+The connection keeps dropping
+Games may freeze or jump. Use a cable, or move closer to the router.
+Games may freeze or jump. Restart the router, then check again.
+Great for online games
+Fast and steady. Nothing to fix.
+Good for online games
+Most online games will feel smooth.
+Fine for most games
+Fast shooters may feel a little slow. A cable gives a steadier ping than Wi-Fi.
+Fast shooters may feel a little slow. Pause downloads and check again.
+Too slow for fast games
+Online games may lag. Use a cable, or move closer to the router.
+Online games may lag. Pause downloads, or restart the router.
+under a minute
+Cable
+Wi-Fi
+Mobile data
+VPN, which adds ping
+Connected
+Ping
+Game servers
+Download
+Upload
+No connection
+No internet. Check the cable or Wi-Fi, then try again.
+How good is the connection?
+Ping to where games are hosted, how steady it is, and download speed.
+Check my connection
+Near you
+Whole world
+Takes about 20 seconds and up to 150 MB of data.
+In a match
+{0} ms
+Fast
+Good
+Okay
+Slow
+Steadiness
+Steady
+Shaky
+Packet loss
+{0} of {1}
+Fine
+Too many
+Low, steady ping makes online games feel quick. Lost packets make them jump.
+Downloads
+to download {0} ({1})
+to download a 60 GB game
+Enough to stream
+Low for streaming
+Measuring download speed…
+Download speed, and how long the biggest game would take.
+Plays on {0}
+After a check, online games show their nearest server here, next to the older checks.
+Ping, check by check
+{0}: {1} ms, {2} Mbps. {3}
+The internet stayed steady. Still lagged? That was the game's own server.
+Ping stayed steady.
+The jumps came from the home network. Use a cable, or move closer to the router.
+The internet jumped. Maybe another device was downloading, or the provider had trouble.
+Ping is high to everything, so it's the internet provider, not the game.
+That server is far away, so ping is high there. Pick a closer one if the game has it.
+The game's own server lagged, and everyone in it felt it. Try another one.
+Lag guard stays off
+Windows needs an OK to slow a download.
+Lag guard
+Waiting for the OK in Windows' own window.
+When a download makes the game lag, it gets slowed down until ping is back. Windows asks for an OK once.
+Slowing {0} so the game gets the internet.
+Watching the ping. All clear.
+Watching the ping.
+{0}: slowing {1} took ping from {2} to {3} ms.
+On from the next game.
+ms ping
+[[0|jump|jumps]]
+PC
+{0}: {1} ms
+Lost
+Android phone
+Browser
+The code to scan with the phone
+The phone needs that permission. Nothing changed.
+FPS and temperatures next to the screen
+Save a clip, watch it on the phone
+Start a game from the couch
+Turn the game down and voices up
+The phone, right next to the game
+Waiting for Windows…
+Only allowed phones on the same Wi-Fi get in. Nothing to install.
+Windows asks once to let phones on the Wi-Fi in. Nothing to install.
+{0} connected
+A phone wants to connect
+{0} wants to connect
+It can start games, change the sound and see clips. Only allow a phone you know.
+Allow
+Don't allow
+Phones can't connect yet
+Allow Crit
+Turn off
+Scan it with the phone's camera
+Phone and PC have to be on the same Wi-Fi.
+On Android there's an app too.
+Can't scan? Open this on the phone and type the numbers:
+Phones
+Connected now
+Seen {0}
+Take back Windows' permission
+Empty
+Selected games
+{0} selected
+Add to list
+Remove from list
+Name a new list
+Make list
+Lists
+Lists show up next to Favorites. Deleting one keeps its games.
+List name
+Move up
+Move down
+Delete list
+Picking from {0}
+Last played {0} · {1} so far
+Never played this one
+Pick another
+Look
+Library
+Playing
+Shortcuts
+Data
+Updates and about
+Language
+Animations
+Update automatically
+Game folders
+When a game starts
+Make room for the game
+Sound when you press Play
+Show what Boost did
+Count playtime
+Size of the bar
+Where it is
+The last game on it
+Pictures and colors
+Hide by itself
+Music and videos
+See-through
+Tell me things
+Start with Windows
+Start hidden
+Keep running when closed
+Turn on like a console
+Open it with a controller
+Console start
+Save a clip
+Quick panel
+Bring Crit to the front
+Send crash reports
+Data folder
+Save a backup
+Restore a backup
+Import from Anti-Gravity
+Clear playtime history
+Check for updates
+Install updates automatically
+Steam library added. Looking for its games…
+Backup saved
+Keep it somewhere safe, or take it to another PC.
+Backup restored
+Settings and lists are back.
+Settings and lists are back, with {0} play [[0|session|sessions]].
+Clear playtime history?
+Every counted session goes from Stats. A copy stays in the data folder.
+Clear history
+Preferences
+Find a setting
+An update is ready
+Make it yours
+Colors, background, shapes, font, menu and home screen.
+Customize
+Own colors from Customize are on. Pick one here to swap.
+Games keep the names their stores give them.
+Same as Windows follows the animation setting there.
+Same as Windows
+New games appear and uninstalled ones disappear within a few seconds.
+Update the library automatically
+Steam libraries are found on their own. Add one only if games are missing.
+Add folder…
+Remove {0}
+What this window does. It comes back when the game closes.
+Stay open
+Minimize
+When a game covers Crit, the window closes and a picture stands in, so the game gets the memory. One click and it's all back.
+A short sound as the game starts.
+A small note in the corner when a game starts.
+Counts the time, however a game starts.
+Clip length, mic and picture.
+Open Clips
+The Crit bar
+The clock, the music, quick buttons and the game's numbers in one small bar. Drag it to any edge or leave it floating. Right click for more.
+Small
+Medium
+Large
+Top
+Bottom
+Left
+Right
+Floating
+One press plays it.
+The game's picture and the song's colors light it up. Without them it's plain and dark.
+Slips to the edge when a window needs its place. In a game it only comes out to say something.
+Spotify, YouTube, Netflix and more: what's playing, with its volume.
+Lets a little of what's behind it show.
+When a game is done updating or installing, and when a drive is almost full. Never during a game.
+With a controller
+All games on the whole screen, for a TV and a controller. F11 works too.
+Press any button on the controller and console mode opens.
+Sign in to Windows with a controller in hand and it's straight to console mode.
+Its own start screen and sound. Any button skips it.
+Menu sounds
+Short, soft sounds for moving, picking and going back in console mode.
+Volume of the menu sounds
+Own menu sounds
+Put own files in this folder. The note in it says what to call them.
+Read again
+A light tick when moving, a short shake when picking. How strong is on the Controller page.
+Guide button in games
+The Xbox button in the middle opens Crit's menu over the game. Windows' own Game Bar may open too: turn that off in Windows Settings, Gaming.
+In the background
+So playtime and Boost work without opening Crit first.
+Starts quietly, as a small icon next to the clock.
+Closing the window keeps it running next to the clock. Quit from the icon there.
+In any game
+A picture of the game's screen.
+The last moments of the game.
+Shows or hides it.
+Crit's menu over a game
+Large, for a controller too: volume, clip, overlay, close the game.
+Each app's volume, and buttons for the overlay, crosshair and clips.
+Click one, then press the new keys. Ctrl, Alt or Shift goes with it; F keys and mouse side buttons work alone.
+In Crit's window
+Search everything
+Go to a page
+Check for new games
+Go back
+Close what's open
+Everything stays on this PC
+No account, and nothing personal is sent. Goes online only for game pictures and news, free games, its own updates, Lag guard in a game, and the connection check when it's pressed.
+After a crash, send what broke and where, with the Crit and Windows versions. Never a name, PC, game or file.
+Report a problem
+Write what happened, read exactly what's sent, then send it from the mail app.
+Report…
+Settings, favorites, lists and playtime in one file. No pictures or clips.
+Save…
+Its settings and lists replace the ones here. Its playtime gets added.
+Restore…
+Playtime, favorites, hidden games and covers from Crit's old name. The old files stay as they are.
+Import…
+Clears what Crit counted. Playtime from the stores stays.
+Clear…
+What's new
+Looks for a newer version every few hours.
+Goes in the next time Crit opens. Off means it waits for a press.
+Open-source parts
+Crit is built with Rust, Tauri, Leptos, Serde, Tokio, sysinfo, NVML wrapper, xcap, ureq, notify, the windows crate and many smaller crates (mostly MIT or Apache 2.0), Lucide icons (ISC), store marks from Simple Icons (CC0) and Material Design Icons (Apache 2.0), and the Space Grotesk, Manrope, Chakra Petch, Cinzel, Nunito, Orbitron, Press Start 2P and Russo One typefaces (SIL Open Font License 1.1). Their full licenses are in the licences folder next to Crit.exe.
+No setting by that name
+Try another word, like sound, color or startup.
+games found
+Add Ctrl, Alt or Shift, so typing in games doesn't set it off. F keys work on their own.
+Use a letter, number or F key with it.
+Press keys or a mouse side button…
+Mouse back
+Mouse forward
+Turn this shortcut off
+Checked {0}.
+Update checks are off
+This is Crit {0}. Turn it on below for new versions.
+Crit {0}
+Checks a minute after opening, then every few hours.
+Checking for updates…
+This is Crit {0}.
+All up to date
+Crit {0} is the newest version. {1}
+Downloading Crit {0}
+{0}% · Continues in the background.
+Crit {0} is ready
+Restart to install it. Takes a few seconds.
+Couldn't update
+Something went wrong.
+Check now
+Restart to update
+Report copied
+Paste it in the mail with Ctrl V.
+Two short answers are enough. Next comes everything that would be sent, to read first.
+What happened?
+What was done right before it?
+See what's sent
+This is all of it. Nothing leaves the PC until it's sent from the mail app.
+With the last lines of Crit's log
+Goes to
+Save as a file
+Copy and open mail
+High end
+Strong
+Ready for most games
+Light games
+Showing
+On with games
+All good
+{0} to fix
+Closes apps for a game, sets Windows up for games, and picks what starts with it.
+Stats overlay and crosshair
+FPS, temperatures or a crosshair, on top of the game.
+My PC
+{0} The stutter check found {1} [[1|thing|things]] to fix.
+How to fix it
+Fix it in Settings
+Specs
+Processor
+{0} cores
+Graphics
+In use
+Memory
+Video memory
+Costing FPS right now
+For games
+For the PC
+How games ran
+Boosting {0}
+Boost is off
+Ready for the next game
+Nothing to close
+{0} didn't close
+Closed {0} [[0|app|apps]], {1} freed
+Closed {0} [[0|app|apps]]
+Still open: {0}. Nothing gets forced to close.
+{0} stays open from now on
+For this game, {0} stays open.
+For this game, {0} closes too.
+For this game, {0} stays open and {1} closes too.
+Off from the next game. This one stays boosted until it closes.
+All of this happens when a game starts and gets undone when it closes, even after a crash.
+Full power
+Fastest Windows power plan, and the game goes first
+Off: the power plan stays as it is
+Close apps
+No apps picked yet: pick some below
+Measures {0} picked [[0|app|apps]] first and closes only what uses something
+Undo it all
+Power plan back, closed apps open again
+Power plan back. Closed apps stay closed
+Apps to close
+Closes them now, without waiting for a game
+Closing…
+Close now, free {0}
+Pick what's not needed in a game. Apps are asked to close, never forced. The game's own launcher stays open.
+Closed {0}
+Open again
+Not running now
+Using {0} now. Tabs come back only if it's set to reopen them
+Using {0} now
+Stop closing {0}
+No apps picked. Boost still switches to full power.
+Running now
+For an app that isn't running
+Another app
+Close {0} when a game starts
+Switched to {0}
+, freed {0}
+Closed {0} [[0|app|apps]]{1}
+Closed {0}{1}
+Didn't close: {0}
+Still running in the background: {0}
+Left alone, they use next to nothing: {0}
+Kept open for this game: {0}
+Opened {0} again
+Nothing needed to change
+Undone when the game closes
+Everything was put back
+Putting things back…
+Boosting now
+Last game
+Open them again now
+Quiet pop-ups
+Windows can keep messages for after the game. Look for “When playing a game”.
+Open Windows settings
+Boost only runs during a game. Apps are asked to close, never forced, and everything goes back after, even if the PC crashes.
+Everything is back the way it was
+{0} [[0|switch|switches]] turned on
+Saved. They stay on after Crit closes.
+Windows didn't allow: {0}.
+of {0}
+Reading the settings…
+Fully tuned
+More to turn on
+Saved in Windows itself, so they stay on without Crit. Turn one off and the old setting is back.
+Turn them on again if a Windows update turns them off
+Turn on all
+Put everything back
+Couldn't read the Windows settings
+Faster Windows
+Quieter Windows
+{0} of {1} on
+Windows turned it off
+{0} files were in use and weren't deleted.
+Freed {0}
+Couldn't read the drives
+Local drive
+ (hard drive)
+{0} free of {1}
+{0} used by games, {1} free
+Games: {0}
+Safe to clear: {0}
+Everything else: {0}
+Uninstall {0}
+{0} more
+{0} games take {1}
+Not played in 3 months: {0}
+How to show games
+Map
+No installed games found yet.
+Safe to clear
+Everything else
+Just leftovers. Windows and games make them again if they need to.
+All clean
+Nothing to clear right now.
+Clear {0}
+Recycle Bin
+{0} in {1} [[1|item|items]]
+Couldn't be read
+Empty the Recycle Bin?
+This deletes {0} for good. There's no undo.
+Empty it
+Empty…
+Drives
+Graphics card
+Screen
+Holds the games
+SSDs load games faster than hard drives.
+Holds what the game is using
+Games stutter when it runs out.
+Runs the game
+Its rules, physics and characters.
+Draws the picture
+Most of the FPS comes from here.
+Shows the picture
+Higher refresh rate, more frames, smoother motion.
+{0}\nProcessor: {1} ({2} cores, {3} threads)\nMemory: {4}\n
+Graphics: {0} ({1}){2}\n
+, driver {0}
+Screen: {0}×{1} at {2} Hz\n
+Drive {0} {1} ({2} free)\n
+None found
+{0} [[0|drive|drives]], {1}
+{0} and {1} more
+in use
+Couldn't copy. Click inside Crit, then try again.
+Couldn't read the PC's parts
+Copy specs
+See the whole PC
+Free space
+Total
+Cores
+Threads
+Temperature
+Driver
+Refresh rate
+{0} can run at {1} Hz.
+Display settings
+Runs at {0} MT/s, but can run at {1}.
+Plenty for any game.
+Enough for most games.
+Some new games need 16 GB.
+Also in this PC: {0}
+The last minute
+Highest
+Hard drive
+Drive
+{0} · Windows is here
+Screen {0}
+Not needed at startup. It opens when you start one of its games.
+Off means messages and calls wait until it's opened.
+Off means files don't sync until it's opened.
+Not needed at startup. Open it for music.
+Not needed at startup. It opens a little slower the first time.
+Couldn't read the startup apps
+Part of Windows or another program. It stays as it is.
+This one can't be changed here.
+No apps open with Windows
+1 app opens with Windows
+{0} apps open with Windows
+Turned off, they stay installed and still open anytime.
+They're using {0} of memory right now. Turned off, an app stays installed and just doesn't start with the PC.
+What Crit replaces
+Windows settings
+Memory used by each startup app
+About the same as {0}.
+{0} times as much as {1}.
+{0}% more than {1}.
+{0}% less than {1}.
+All of it in {0}.
+Mostly {0}.
+About half of it in {0}.
+Top game: {0}.
+Longest session
+Best streak
+{0} [[0|day|days]]
+played in a row
+Biggest day
+About {0} a day.
+The last 7 days
+Played on {0} of {1} days.
+Played on {0} [[0|day|days]].
+How far back
+Week
+Month
+Year
+Playtime isn't being counted. Turn it on
+Earlier
+Later
+Nothing played here yet
+Play something with Crit open, or look further back.
+Make a picture to share
+Month by month
+Day by day
+nothing played
+Nothing
+Back to most played
+Most played
+Show fewer
+Show all {0}
+Nothing played
+No games ran on this day.
+{0} in {1} [[1|game|games]]
+{0} to {1}
+See {0} [[0|clip or screenshot|clips and screenshots]]
+Doesn't start with Windows anymore
+Stop it starting with Windows
+Starts for everyone on this PC. Task Manager can change that.
+Open now, but not in Windows' startup list
+Doesn't start with Windows
+None picked
+Stop {0} from starting with Windows
+Turn them back on
+Nothing gets uninstalled, and everything still opens by hand.
+Crit already does this
+No tools found here that Crit could replace.
+Done. Boost asks them to close when a game starts and opens them again after.
+Done. Tune-up can put it back.
+Done, from the game's next start. Crit checks then whether it worked.
+The screen runs at {0} Hz now.
+Does the picture look right?
+The screen runs at {0} Hz. Without an answer it goes back in {1} [[0|second|seconds]].
+Put it back
+Keep it
+Couldn't finish the check
+Nothing here should make games stutter
+Looks good, with {0} [[0|thing|things]] worth a look
+One thing is likely to cause stutter
+{0} things are likely to cause stutter
+ to fix
+ worth a look
+ fine
+Nothing changes until a fix is pressed, and everything can go back.
+Already fine
+PlayStation controller
+Xbox controller
+Controller
+Create
+Options
+Menu
+Paddle {0}
+Touchpad
+Button {0}
+Centered · {0}% off
+Possible drift: {0}% off center
+{0}% pushed
+No controller yet
+Every button works.
+{0} of {1} buttons pressed so far. Press the rest.
+Connect it, then press any button.
+Vibration
+How strong it shakes
+Vibrate
+Start over
+Left stick
+Right stick
+Extra buttons
+Back paddles and other extra buttons show up here.
+None found. Elite paddles show here if they're unmapped in the Xbox Accessories app.
+This controller reports no buttons beyond the usual ones.
+This controller uses its own layout, so its buttons are numbered above. Some may also light up elsewhere.
+The controller doesn't control Crit on this page.
+Press a spot to move it. The FPS and ping here are an example.
+Top left
+Top edge
+Top right
+Bottom left
+Bottom right
+Show it now
+Or press {0} in any game.
+Show the stats overlay
+In every game
+It stays away until the shortcut is pressed.
+Out of sight until the FPS drops, the graphics card gets hot or the ping jumps. Then only that number shows, for a few seconds.
+There from the start. It hides again when the game closes.
+If something's wrong
+Always
+Allow FPS
+FPS needs one OK from Windows. Press Allow, say yes, then restart the PC. The game is never touched.
+Restart the PC to finish
+Windows said yes. FPS shows up after the restart.
+Readings
+Just FPS
+FPS and ping
+The whole PC
+Slowest moments (1% low)
+Graphics card (GPU)
+Graphics card temperature
+Processor (CPU)
+Ping, with Lag guard on
+Time played so far
+Time
+One line
+Stacked
+Card
+Clicks go straight through it to the game. What this PC can't measure is left out.
+{0}% faster with Boost
+More than the game's own ups and downs, so it's real.
+{0}% slower with Boost
+It happens. Better off for this game.
+No difference
+The game holds one frame rate the whole time, so there was nothing to gain. A frame limit does that.
+No real difference
+The PC has enough to give this game either way. Leaving Boost on does no harm.
+Can't tell
+The game changed too much from round to round. Try again in one spot, such as a training map.
+Does it really help?
+Go back to {0}. The test starts by itself.
+Testing in {0}. Stay around the same spot.
+Get into a match, come back here and press Test. Boost's full power goes on and off for {0} minutes while the FPS is counted.
+Boost's full power goes on and off for {0} minutes while the FPS is counted.
+Allow counting FPS first
+Test in {0}
+{0} in slow moments
+Turn Boost off for this game
+Give or take {0}%. Closing apps isn't part of the test.
+More than two runs of the same scene usually differ, so it's real.
+What's left is just playing it a little differently. The PC gives this game enough either way.
+The two runs were too different. Try a scene that goes the same way every time.
+Before and after
+Play the same scene twice, {0} seconds each: once normal, once with Boost. Both runs land here side by side.
+Counting frames. Keep playing until the next note.
+In the game, go to the start of a scene and press {0}.
+Boost is on. Same scene again: press {0} at its start.
+The apps Boost closes were closed in both runs.
+Closed only for the second run: {0}.
+FPS over the scene, without Boost and with it
+Viewer
+Previous
+{0}p, {1} fps
+Close (Esc)
+Name
+Open in another app
+Delete (Del)
+That sound couldn't be played.
+Saved as a new clip
+Saved as a screenshot
+This clip can't be played here. Open it in another app.
+Mute (M)
+Back 5 seconds
+One frame back (,)
+Play or pause (Space)
+One frame forward (.)
+Forward 5 seconds
+Speed
+Repeat (L)
+Loop
+Save this frame as a screenshot (S)
+Leave full screen
+Full screen
+Full screen (F)
+Start the clip here (I)
+Start
+End
+End the clip here (O)
+End here
+{0} Playing everything.
+Whole clip
+{0} s picked
+Saves this part, with this sound, as a new clip
+Save as new clip
+Wide
+The whole picture
+Tall
+For phones
+A copy to share
+Made from the picked part. The clip stays as it is.
+Largest size
+Any
+As good as the clip, about {0}
+Making a copy…
+Make the copy
+Launchpad
+What can Crit do?
+Customize Crit
+Save a clip of the last moments
+Show or hide the stats overlay
+Volume of each app
+Check for news
+Search games, pages and actions…
+Nothing found. Try a game, a page or a setting.
+Go to
+Do
+ · {0} played
+ to choose
+ to play or open
+ for a game's page
+Back to the game
+Sound of each app
+It's still open. It may be asking something.
+Crit's menu
+Clip saved
+Getting ready
+Removing Crit
+Installing Crit
+Crit is removed
+Crit is ready
+The games are still on the PC.
+The games are waiting. Crit is in the Start menu too.
+Crit couldn't be removed
+Setup couldn't finish
+Update to {0}
+This PC has {0}. Games, playtime and settings stay as they are.
+Anti-Gravity is now Crit
+One press uninstalls the old version and installs Crit. Playtime and lists are kept and can come along.
+One press uninstalls the old version and installs Crit. Favorites, playtime and settings come along.
+All your games, one place
+Anti-Gravity is open. It gets closed first, and playtime is saved.
+Crit is open. It gets closed first, and playtime is saved.
+Uninstall and get Crit
+Install
+{0} games found on this PC, ready to play. No account needed.
+Free, with no account and nothing to sign in to.
+By installing, you agree to the {0}
+terms
+Setup options
+Install to
+Change…
+Desktop shortcut
+Crit is always in the Start menu.
+Remove Crit?
+The games stay. Only Crit and its shortcuts go.
+Also delete playtime, settings and pictures
+Leave it off and they're back if Crit ever returns.
+Delete the data
+Keep Crit
+Crit is open. It closes first, and playtime is saved.
+Nothing is being saved right now
+Another program holds Crit's files. Restart Crit, and it should save again.
+Make it look like anything
+Back (Alt+Left)
+Search games, pages and actions
+Crit {0} is here. Restart to install it.
+Console mode (F11)
+Restore
+Maximize
+Boost on: apps are open again
+Boost on: full power
+, {0} freed
+Boost on: {0} [[0|app|apps]] closed{1}
+Until the game closes
+: power plan {0}
+, closed {0}
+Starting…
+Just played
+Playtime starts counting as soon as it opens.
+Volume of your game and each app
+App volumes
+Back to game
+Show the whole bar
+Make this bar small
+Longest session this week
+{0} sessions today
+: power plan back to {0}
+, and 
+{0} opened again
+Boost is off, everything's back to normal
+ and freed {0}
+Boost closed {0} [[0|app|apps]]{1}
+Lag guard slowed {0}: {1} to {2} ms
+See where the lag came from
+Show it again
+ in total
+{0}% slower than usual, see why
+{0}% faster than usual, see why
+ on average
+ ping
+{0} saved
+Play again
+On its way.
+Its launcher is opening it.
+Tune-up
+Storage
+Startup apps
+Connection check
+Controller check
+Stutter check
+Accounts
+Gets the PC ready for a game, then puts it all back.
+Windows settings that help games, each easy to undo.
+See what fills the drives, clear old files, uninstall games.
+Choose which apps start with Windows.
+Ping, packet loss, speed and game servers.
+Test every button and stick.
+The PC's parts and how hard they're working.
+FPS, temperatures and more, on top of the game.
+A crosshair in the middle of the screen. Stays off in games with anti-cheat.
+Find what makes games stutter and how to fix it.
+Switch Steam accounts in one click.
+The phone as a second screen and a remote.
+Take a look
+They're open already
+the game
+Close {0}?
+Save first. Force close is for a game that's stuck: it ends right away, and anything not saved is lost.
+Closing {0}…
+{0} is closed.
+{0} is still open
+It may be asking something, or it's stuck. Force close ends it right away, and anything not saved is lost.
+Press Play in the Minecraft launcher for another window.
+{0} is already starting.
+Steam is still switching accounts.
+Steam will update {0} first ({1}), then start it.
+Steam will update {0} first, then start it.
+Switching Steam to {0}. The game starts after that.
+Steam is starting as {0}
+{0} added to Favorites
+{0} removed from Favorites
+{0} added to Play Later
+{0} removed from Play Later
+{0} hidden
+{0} back in Games
+{0} deleted. Its games are still here.
+{0} unpinned from Launchpad
+{0} pinned to Launchpad
+Screenshot saved
+Stats overlay on
+Stats overlay off
+Removed from Crit. The game itself is still on the PC.
+Uninstalling {0}…
+Playtime history cleared. A copy stays in the data folder.
+Recycle Bin emptied
+{0} moved to the Recycle Bin
+Moved to the Recycle Bin
+Looks
+Your colors
+Background color
+What's behind Crit
+Tint with the colors
+Blur it
+What floats in the light
+Corners
+Buttons
+Font
+Sizes
+Panels
+Animation when Crit opens
+Menu position
+Pages in the menu
+Below the game
+Start page
+Delete this look
+{0} deleted
+My look {0}
+{0} is this look now
+Shared look
+It's on the Crosshair page, with the one you had.
+That's not a look code. Copy the whole thing and try again.
+Yours
+By Crit
+Keep this look
+Name it
+Copy this look as a code
+Paste a code
+Code
+No game picture on screen to take colors from.
+Main
+Second
+Slide through every color
+Every color
+Use the game picture's colors
+Ready-made
+The game's art
+Your picture
+Plain
+Pick another picture
+Use the desktop background
+Sharp
+Soft
+Round
+Bubble
+Game covers
+Fit more on screen
+How solid
+Opening
+Show names
+Hidden pages still open from Search.
+Game updates
+Each one appears only when it has something to show.
+Drag to move
+Move {0}. Use the up and down arrows.
+Working
+Welcome
+Welcome to Crit
+All your games in one place. Closes other apps for a game, saves clips and finds what slows the PC down.
+No games found yet. Add them in Games.
+Get started
+No account. Everything stays on this PC.
+Bring the old stuff over?
+Crit used to be Anti-Gravity, and the playtime, favorites and covers from back then are still on this PC. The old files stay as they are.
+Playtime history
+Favorites and Play Later
+Hidden games
+Picked covers
+Added games
+Import
+{0} play [[0|session|sessions]]
+{0} [[0|favorite|favorites]]
+{0} in Play Later
+{0} added [[0|game|games]]
+{0} [[0|cover|covers]]
+{0} Steam [[0|library|libraries]]
+Nothing new to import
+Imported
+Pick a look
+Every part of it can change later in Customize.
+These are on this PC too. One less thing to start with Windows is one less thing running next to a game.
+Keeps the last {0} seconds, so {1} can save them.
+When you play
+These apps are open now. Pick the ones to close when a game starts. They open again after. Chrome brings its tabs back only if it's set to.
+Boost when a game starts
+Closes the picked apps and gives the game full power. Everything goes back after.
+Save clips
+So Boost, clips and playtime always work. It's just a small icon next to the clock.
+Start playing
+{0} [[0|game|games]] found on this PC.
+{0} [[0|game|games]] found, from {1} and more.
+{0} [[0|game|games]] found, from {1}.
+{0} [[0|game|games]] found, from {1} and {2}.
+Pull the FPS off the Crit bar and it comes along as a drop, then opens where it's put. Hold it close to the bar and it melts back in.
+Boost, Tune-up and Startup apps are one page now, and so are the stats overlay and the crosshair.
+The stats overlay sits right in a corner, see-through, and its numbers hold still. It can also wait until something's wrong.
+The Crit bar has your own buttons now, in any order, small or large. It's in Preferences, under Playing.
+Closing a game with the mouse brings console mode back on the whole screen, and the controller works right away.
+Crit says when a game is done updating, and when a drive is almost full. Never during a game.
+Lost? Press the question mark
+It's at the top of the window. It lists what Crit can do, by what it's for, and shows the way around.
+The Crit bar is alive
+It holds on to any edge of the screen, stands up at the sides or floats free. The clock, the song, the game's FPS, saved clips and the stats overlay all come out of it now.
+Console mode turns on
+Like a real console: its own start screen and its own sound. Press F11 and turn the volume up.
+Close a game from here
+Crit asks the game to close, like its own X does. Stuck? Force close ends it right away.
+Clips sound right
+Recording clips with the mic on doesn't turn the game and friends down anymore. A quiet mic is louder in clips, and so is the sound for a saved clip.
+The phone app updates itself
+Crit on Android updates itself from the PC now. Get it from the phone page one more time.
+Games fill the whole screen, made for a TV and a controller. Press F11, or the controller at the top of the window.
+A new stats overlay
+Now a card too, with the last minute of FPS and how low it drops in the slowest moments.
+What changed?
+When a game runs slower than usual, its page says what changed on the PC since it ran well. It learns while the stats overlay shows.
+Way more to customize
+New fonts, buttons, menus and layouts, more things that float in the light, and the game's picture in every look.
+Also new
+The Crit bar is at the top of the screen now.
+Improvements
+What's new in Crit {0}
+Try it
+Pages
+Updated and ready to play
+minute
+{0} [[0|second|seconds]]
+{0}½ minutes
+{0} [[0|minute|minutes]]
+Pick a part that's longer than that.
+This clip's picture couldn't be read.
+This clip's picture is too wide to change.
+That part is too long to look good at {0} MB. Pick up to {1}, or a larger size.
+{0} by {1}
+{0} at {1} fps, about {2}
+1 minute
+Cross
+Dot
+Circle
+Draw your own
+Use a picture
+Own launcher
+Added by you
+{0} of memory
+{0} of the graphics card's
+{0}% of the processor
+Windows kept its power plan
+{0} apps are still open
+Boost on · {0}
+Boost on
+Boost on · {0} [[0|app|apps]] closed, {1} freed
+Boost on · {0} [[0|app|apps]] closed
+Ignite
+Ion
+Aurora
+Nova
+Pulse
+Solar
+Moon
+Router
+Game server
+Internet
+The internet is steady. Still lagging? It's the game's own server.
+Steady all the way to the game.
+It's the home network. Use a cable, or move closer to the router.
+It's the internet. Something may be filling it, or the provider has trouble.
+Ping is high to everything, so it's the internet provider.
+The game's server is far away. Pick a closer one if the game has it.
+It's the game's own server. Everyone in it feels it.
+No sound
+{0} h
+{0} h {1} min
+just now
+{0} min ago
+{0} h ago
+yesterday
+{0} [[0|day|days]] ago
+{0} [[0|week|weeks]] ago
+{0} [[0|month|months]] ago
+a year ago
+{0} [[0|year|years]] ago
+Give the list a name.
+Keep the name to {0} letters or fewer.
+There's already a list called {0}.
+That's {0} lists already. Delete one first.
+My list
+A to Z
+Last played
+Biggest
+No groups
+By store
+By last played
+By letter
+Last 30 days
+Last 12 months
+Longer ago
+Other
+Ink
+Black
+Navy
+Plum
+Wine
+Forest
+Coffee
+Slate
+Indigo
+Teal
+Rose
+Graphite
+Windows
+Racing
+Terminal
+Story
+Comic
+Rounded
+Esports
+Bold
+Fantasy
+Pixel
+Dust
+Embers
+Petals
+Stars
+Bright
+Flat
+Glass
+Centered
+Cinema
+Big covers
+Allow in Crit
+Restart your PC
+Crit saves clips with one key, and cuts and shares them.
+Boost closes the apps that fill the memory, and opens them again after the game.
+The stats overlay shows FPS, temperatures and load over the game.
+Crit has its own crosshair, and a picture works too.
+Games from every store are already in Crit.
+Crit starts its games, and the store opens by itself when a game needs it.
+Clips with a link online stay its job.
+Fan curves and overclocking stay its job.
+Without it, friends see this PC as offline until a game starts.
+Its other tools stay its job.
+Steam's list of accounts couldn't be read.
+That account isn't on this PC anymore. Sign in to it once in Steam.
+Steam didn't close. Close it from its icon by the clock, then try again.
+That account isn't on this PC anymore.
+That picture is too large. Pick one under 12 MB.
+That file isn't a picture Crit can show (JPEG, PNG, WebP or BMP).
+The picture couldn't be saved.
+That picture can't be used.
+Couldn't get the picture. Check the connection and try again.
+Couldn't reach the stores. Check the connection and try again.
+That picture is too large. Pick one under 40 MB.
+This file isn't a Crit backup.
+This backup is damaged or from a newer Crit.
+Couldn't see the screens ({0}).
+No screen found.
+The screen couldn't be captured ({0}).
+The picture couldn't be read.
+The screenshot couldn't be saved ({0}).
+There's already one with that name.
+It couldn't be renamed ({0}).
+It couldn't be moved to the Recycle Bin ({0}).
+Some Epic games couldn't be read.
+Couldn't be read this time.
+Riot games couldn't be read.
+Some Steam games couldn't be read.
+Screen at its fastest, {0} Hz
+{0} runs at {1} Hz but can do {2} Hz
+It only matters for games played on that screen.
+{0} runs on the weak graphics card
+Last time it used {0}, not {1}. It takes one switch in Windows, from the game's next start.
+Use the strong one
+The screen is plugged into the motherboard
+Every frame takes a detour through the processor. Move the cable to a port on {0}, usually lower on the back of the PC.
+Boost frees the graphics card's memory for games
+{0}, {1} and {2} more
+{0} {1} on a hard drive
+Hard drives load game data slowly. An SSD helps most.
+See Storage
+Memory at full speed, {0} MT/s
+{0}% of the memory is in use
+Games stutter when memory runs full. Close a few things, or let Boost do it.
+{0} of memory free
+Boost closes the busy apps for games
+ and {0} more
+{0} is using {1}% of the processor{2}
+Nothing busy in the background
+Windows is on full power
+Windows is on {0} power
+The processor slows down to save power. Boost goes to full power just for games.
+Game Mode is off
+With it on, Windows holds back updates and background work while a game runs.
+The Windows drive is nearly full
+Only {0} left. Windows and games slow down when it runs out.
+Anti-Gravity is still open. Close it, then try again.
+Crit is installed, but the old version couldn't be removed. Remove Anti-Gravity in Settings, Apps.
+This setup is missing {0}. Download it again.
+{0} couldn't be written ({1}).
+{0} is in use and couldn't be replaced ({1}). Close Crit and try again.
+{0} couldn't be removed ({1}). Close Crit and try again.
+That isn't Crit's data folder.
+Some data couldn't be removed ({0}).
+The shortcut couldn't be made ({0}).
+Every game on the PC, one launchpad.
+This game can't be started from here anymore. Check for new games, or start it from its store.
+Only secure web links can be opened.
+That settings page isn't one Crit opens.
+That folder isn't there anymore.
+Web app
+Couldn't reach the internet. Check the cable or Wi-Fi and try again.
+The speed test couldn't finish. Try again in a moment.
+Another app is using the connection Crit needs. Restart your PC and try again.
+Press Allow on the PC
+The PC asks first, so only known phones get in.
+Type the numbers from the PC
+Open Crit on the PC and go to My PC, then Phone.
+Wrong numbers. The PC shows new ones.
+Open the Phone page in Crit on the PC, then try again.
+The PC said no. Try again?
+Can't reach the PC. It may be off, asleep or on another Wi-Fi.
+Jump back in
+Latest clips
+Still running:
+Nothing playing
+Starting on the PC…
+Not started yet. Look at the PC, its store may be asking something.
+Can't reach the PC
+Turn on FPS in Crit on the PC: My PC, then Stats overlay.
+Saving clip
+Turn on clips in Crit on the PC first.
+The whole phone saves clips
+Touch anywhere. Push down to go back.
+It's the PC, not the internet. FPS is low.
+The game closed.
+See it
+Put Crit on the phone
+Its own icon, the whole screen and no browser around it.
+Download the app
+Press Download the app
+Open the file and press Install. Android may ask to allow apps from the browser first.
+Come back here and press Open the app
+Open the app
+Get the newer app
+The one on this phone is older than the one on the PC.
+Just this once. After that it updates by itself.
+Open the file when it's here and press Install.
+The app didn't open. Is it installed?
+Not now
+Press Share in Safari, then Add to Home Screen.
+The game
+Nothing is making sound right now.
+Search games
+No game by that name.
+Not in favorites.
+Show all
+Games show up here once they're found.
+Pick for me
+Pick again
+Last times played
+Saved clips and screenshots show up here.
+Save to phone
+Send
+How big should it be?
+10 MB or less, so it fits in most chats
+Full quality
+Making a small copy
+Coming from the PC
+Ready to send
+The game's picture
+Trim
+Put the PC to sleep?
+The phone can't wake it up again.
+A game is running. Close it on the PC first.
+The PC is going to sleep.
+Turn animations on
+Turn animations off
+This phone asks apps to keep still. Battery saver does that too.
+Keep the screen on
+The screen stays on.
+The screen turns off as usual.
+The clip was closed.
+Without the mic
+Clips this long need {0} free on this disk, and {1} is left. Pick a shorter length or free up space.
+Crit couldn't make its recording folder ({0}).
+Nothing was recorded yet. Give it a few seconds.
+The screen couldn't be recorded ({0}).
+There isn't enough free space on this disk for a copy.
+The copy didn't come out whole, so it wasn't kept.
+It couldn't be made that small. Pick a shorter part or a larger size.
+Another copy is still being made.
+That's too long to fit in {0} MB. Trim it first, or send it in full quality.
+Pick a game's program file (.exe).
+This startup app can't be changed here.
+This startup app is protected. Change it in Task Manager.
+That startup app is no longer on this PC.
+NVIDIA OpenGL cache
+AMD graphics cache
+AMD compiler cache
+AMD Vulkan cache
+Windows didn't empty the Recycle Bin.
+The file is too large to be a settings file.
+Another program holds this file. Restart Crit to save again.
+The file is too large.
+This PC
+The screen can do {0} Hz
+It's set to {0} Hz. Turning it up makes every game feel smoother.
+Only {0} left. Games and Windows slow down when it runs out.
+Memory is almost all in use
+Close a few apps before the next game.
+The PC is ready
+Screen, drive and memory are fine.
+Epic Games opened. In Library, pick the three dots on the game, then Uninstall.
+Crit couldn't tell which app that game is, so nothing was removed.
+Windows couldn't start the removal ({0}).
+Windows says that game is already gone.
+Windows couldn't uninstall it. Close the game and the Xbox app, then try again.
+Couldn't reach the update server.
+The update server's answer was cut off.
+The update information didn't look right, so nothing was downloaded.
+The update information didn't look right.
+Couldn't make the updates folder ({0}).
+Couldn't download the update.
+Couldn't save the update ({0}).
+The download stopped. It will try again later.
+The download didn't match what was expected, so it was deleted.
+Update the game, then verify or repair its files in its store. Using mods? Try without them.
+It stopped responding
+This usually means the game got stuck loading or waiting for something.
+Keeps happening? Restart the PC. {0}
+This usually means a problem with the {0} graphics driver, or the game asking too much of it.
+It stopped while drawing
+This usually means a problem between the game and the graphics driver.
+It stopped in another app's overlay
+This usually means the {0} overlay and the game don't get along.
+Turn off the {0} overlay for this game and try again.
+A game file couldn't be read
+This usually means the drive had trouble reading, or was disconnected.
+Check that the game's drive is connected, then verify or repair the game in its store.
+It couldn't start
+This usually means a file the game needs is missing or damaged.
+Verify or repair the game in its store, then restart the PC.
+It asked for something the processor can't do
+This usually means the game needs a newer processor, or an overclock isn't stable.
+Check the game's requirements. Overclocked processor or memory? Try normal speeds.
+It ran out of memory
+This usually means other apps were using too much memory.
+Close other apps first. Boost can do that.
+The game closed with an error
+This usually means a bug in the game, a damaged file or a mod.
+Windows keeps the crash log.
+That screen isn't connected anymore.
+The screen didn't take it. Try it in Windows' display settings.
+The clip couldn't be saved
+Windows wouldn't go to sleep.
+Windows didn't turn off. Try it from Start.
+Windows couldn't open that. The store it belongs to may not be installed.
+Windows couldn't start it ({0}).
+Windows couldn't start the game's uninstaller.
+Windows couldn't ask for permission ({0}).
+Windows didn't make the change (code {0}).
+It couldn't be copied ({0}).
+{0} games are updated
+Installed and ready to play
+{0} is almost full
+{0} left. See what can go
+Back to {0}
+Customize the bar
+Turn this bar off
+Boost is on
+From the next game on
+“{0}” is already used by another shortcut.
+Windows didn't say which picture is on the desktop.
+Pick a background
+Pick a Crit backup
+The old app's data folder isn't on this PC.
+That game isn't in the library anymore.
+{0} is already running.
+Windows wouldn't switch to the game. Press Alt Tab to go back to it.
+Windows didn't let Crit close it. Press Ctrl Shift Esc and end it there.
+That game opens one window at a time.
+Steam isn't installed on this PC.
+Close {0} first. Switching accounts restarts Steam.
+Switch that store's account in its own app.
+Keep the name under 120 letters.
+This game's folder isn't known.
+This store has no page to open.
+Pick the game's program
+Pick a Steam library folder
+Only games added by hand can be removed here. Hide the others.
+Close {0} first, then uninstall it.
+{0} is uninstalled.
+Ubisoft Connect is asking about uninstalling {0}.
+Steam is asking about uninstalling {0}.
+{0}'s uninstaller is open. Follow its steps.
+Installed apps is open. Find {0} there and pick Uninstall.
+Pick a picture
+That day doesn't exist.
+Pick an app for Boost to close
+Windows didn't say where the pictures folder is.
+The video couldn't be made.
+Paste the report here with Ctrl V, then press Send.
+{0} is still running. Close it first.
+Off here: this game has {0}
+Windows didn't show the crosshair. Restart Crit and try again.
+A part of Crit is missing. Install Crit again.
+Windows downloads
+Something went wrong inside Crit ({0}).
+Crit couldn't open, even in safe mode.\n\n{0}\n\nRestarting the PC often fixes this. Open the folder with Crit's log?
+Crit couldn't open.\n\n{0}\n\nTry again in safe mode? It starts the screens fresh, without the graphics card.
+Crit needs Microsoft Edge WebView2, a free part of Windows that draws its screens. It isn't on this PC (or it was removed).\n\nOpen the download page now? Open Crit again once it's installed.
+Quit Crit
+Its screens didn't load.
+Windows said: {0}
+Start a game from Crit first.
+Windows' firewall is keeping phones out. Allow Crit and try again.
+The PC isn't on a home network. Put it on the same Wi-Fi or router as the phone.
+FPS is off in Crit
+The graphics card is at {0}. Give the PC some air.
+The game isn't running anymore.
+Crit Setup
+Uninstall Crit
+Choose where to install Crit
+This window removes Crit.
+Adding to Settings, Apps
+Replacing Anti-Gravity
+Setup stopped unexpectedly. Try again.
+This window installs Crit.
+Removing shortcuts
+Removing files
+Removing the data
+Removing stopped unexpectedly. Try again.
+Crit isn't installed yet.
+It couldn't be opened ({0}).
+“{0}” needs Ctrl, Alt or Shift with it, so typing in games doesn't set it off. F keys work on their own.
+“{0}” isn't a shortcut Crit understands.
+{0} is already used by another app.
+No screenshot
+Last {0}
+No clip
+Saved, but it couldn't be read back.
+The clip stopped unexpectedly.
+The screenshot stopped unexpectedly.
+Windows has to let Crit count frames first. That's on the Stats overlay page.
+Boost test done
+No real difference with Boost
+The game changed too much to tell
+The game closed before the test was done.
+The power plan was changed during the test.
+Windows already runs on its fastest power plan, and Crit leaves games with anti-cheat alone. There's nothing to compare.
+The game wasn't on the screen, so the test stopped.
+Boost test: {0} minutes. Stay around the same spot.
+Too few frames could be counted in this game.
+Another app holds the keys this test needs. Close it and try again.
+Both runs are in
+Boost has nothing to change for this game on this PC, so both runs would be the same.
+That run didn't count. Back to the start of the scene, then press {0}.
+Go to the start of a scene, then press {0} and play it for {1} seconds.
+Boost is on now. Play the same scene again and press {0} at its start.
+Nobody started the next run, so the test stopped.
+Close the game first. The update goes in after.
+There's no update ready yet.
+The update couldn't start ({0}).
+Cloudflare WARP couldn't connect.
